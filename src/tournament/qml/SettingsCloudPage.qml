@@ -14,9 +14,14 @@ FormCard.FormCardPage {
         title: "Cloud"
     }
     FormCard.FormCard {
-        FormCard.FormButtonDelegate {
-            text: "Upload tournament"
-            onClicked: Controller.uploadTournament()
+        FormCard.FormSwitchDelegate {
+            text: "Sync tournament to server"
+            checked: Controller.event.syncEnabled
+            onToggled: Controller.event.syncEnabled = checked
+        }
+        FormCard.FormTextDelegate {
+            text: Controller.event.syncStatusString
+            visible: Controller.event.syncEnabled
         }
     }
 }

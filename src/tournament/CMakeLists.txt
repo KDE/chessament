@@ -75,7 +75,9 @@ target_link_libraries(tournament PUBLIC
 
 if (BUILD_EXPERIMENTAL)
     kde_source_files_enable_exceptions(
+        ${CMAKE_CURRENT_SOURCE_DIR}/sync/account.cpp
         ${CMAKE_CURRENT_SOURCE_DIR}/sync/accountmanager.cpp
+        ${CMAKE_CURRENT_SOURCE_DIR}/sync/cloudengine.cpp
     )
 
     kconfig_target_kcfg_file(tournament

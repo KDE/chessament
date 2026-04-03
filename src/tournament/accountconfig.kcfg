@@ -17,5 +17,6 @@ SPDX-License-Identifier: LGPL-3.0-or-later
         </entry>
         <entry key="ServerUrl" type="String">
         </entry>
+        <entry key="TokenExpiresAt" type="DateTime" />
     </group>
 </kcfg>
