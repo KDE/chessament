@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-23 00:59+0000\n"
-"PO-Revision-Date: 2026-11-18 20:33+0100\n"
+"PO-Revision-Date: 2026-11-27 20:00+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
 "Language: fr\n"
@@ -343,12 +343,12 @@ msgstr "Masquer les parties terminées"
 #: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:132
 msgctxt "@title:menu"
 msgid "Tools"
-msgstr ""
+msgstr "Outils"
 
 #: qml/ChessamentActions.qml:95
 msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
-msgstr ""
+msgstr "Calculatrice des variations de classement"
 
 #: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:159
 msgctxt "@title:menu"
@@ -648,6 +648,8 @@ msgid ""
 "Retire players that have forfeited the previous round before pairing this "
 "round"
 msgstr ""
+"Retirer les joueurs ayant perdu le tour précédent avant de s'inscrire à "
+"cette session"
 
 #: qml/player/PlayerDetails.qml:17
 msgctxt "@title:window"
@@ -752,55 +754,52 @@ msgstr "%1 (%2)"
 #: qml/RatingCalculator.qml:15
 msgctxt "@title:window"
 msgid "Rating Variation Calculator"
-msgstr ""
+msgstr "Calculatrice des variations de classement"
 
 #: qml/RatingCalculator.qml:22
 msgctxt "@item Game result"
 msgid "Win"
-msgstr ""
+msgstr "Gagné"
 
 #: qml/RatingCalculator.qml:26
 msgctxt "@item Game result"
 msgid "Draw"
-msgstr ""
+msgstr "Dessiner"
 
 #: qml/RatingCalculator.qml:30
 msgctxt "@item Game result"
 msgid "Lost"
-msgstr ""
+msgstr "Perdu"
 
 #: qml/RatingCalculator.qml:55
 msgctxt "@label:spinbox"
 msgid "Player’s rating:"
-msgstr ""
+msgstr "Classement du joueur :"
 
 #: qml/RatingCalculator.qml:64
 msgctxt "@label:spinbox"
 msgid "Opponent’s rating:"
-msgstr ""
+msgstr "Classement de l'adversaire :"
 
 #: qml/RatingCalculator.qml:73
 msgctxt "@label:spinbox"
 msgid "K factor:"
-msgstr ""
+msgstr "Facteur K :"
 
 #: qml/RatingCalculator.qml:95
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "National rating"
 msgctxt "@label"
 msgid "Rating variation:"
-msgstr "Classement national"
+msgstr "Variation de classement"
 
 #: qml/RatingCalculator.qml:107
 msgctxt "@label"
 msgid "Expected score:"
-msgstr ""
+msgstr "Score prévu :"
 
 #: qml/RatingCalculator.qml:112
 msgctxt "@label"
 msgid "Rating difference:"
-msgstr ""
+msgstr "Différence de classement :"
 
 #: qml/ResultsFooter.qml:103
 msgctxt "@action:intoolbar Other game results"
@@ -968,12 +967,9 @@ msgid "Select file"
 msgstr "Sélectionner un fichier"
 
 #: settings/AddRatingListDialog.qml:112
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "File format not supported."
 msgctxt "@info"
 msgid "File not supported."
-msgstr "Format de fichier non pris en charge."
+msgstr "Fichier non pris en charge."
 
 #: settings/AddRatingListDialog.qml:117
 msgctxt "@label:listbox"
@@ -1418,12 +1414,10 @@ msgid "Average Buchholz of Opponents"
 msgstr "Système de Buchholz moyen des adversaires"
 
 #: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:556
-#, fuzzy, kde-format
-#| msgctxt "Tiebreak"
-#| msgid "Average Buchholz of Opponents"
+#, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
-msgstr "Système de Buchholz moyen des adversaires"
+msgstr "Classement moyen des adversaires"
 
 #: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:516
 #, kde-format
