@@ -87,6 +87,22 @@ FormCard.FormCardPage {
 
     FormCard.FormHeader {
         title: KI18n.i18nc("@title:group", "Tiebreaks")
+        actions: [
+            Kirigami.Action {
+                text: KI18n.i18nc("@action:button", "Add Tiebreak")
+                icon.name: "list-add-symbolic"
+                onTriggered: function (): void {
+                    const dialog = Qt.createComponent("org.kde.chessament.tournament", "AddTiebreakDialog").createObject(root, {
+                        "parent": root.Controls.Overlay.overlay,
+                        "tournament": root.tournament
+                    }) as AddTiebreakDialog;
+                    dialog.accepted.connect(() => {
+                        tiebreaks.addTiebreak(dialog.tiebreak);
+                    });
+                    dialog.open();
+                }
+            }
+        ]
     }
     FormCard.FormCard {
         FormCard.FormPlaceholderMessageDelegate {
@@ -111,23 +127,6 @@ FormCard.FormCardPage {
             TiebreakDelegate {
                 count: repeater.count
                 tiebreakModel: tiebreaks
-            }
-        }
-
-        FormCard.FormDelegateSeparator {}
-
-        FormCard.FormButtonDelegate {
-            text: KI18n.i18nc("@action:button", "Add Tiebreak")
-            icon.name: "list-add-symbolic"
-            onPressed: {
-                const dialog = Qt.createComponent("org.kde.chessament.tournament", "AddTiebreakDialog").createObject(root, {
-                    "parent": root.Controls.Overlay.overlay,
-                    "tournament": root.tournament
-                }) as AddTiebreakDialog;
-                dialog.accepted.connect(() => {
-                    tiebreaks.addTiebreak(dialog.tiebreak);
-                });
-                dialog.open();
             }
         }
     }
