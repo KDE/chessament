@@ -7,13 +7,14 @@ import QtQuick.Layouts
 
 import org.kde.ki18n
 import org.kde.kirigami as Kirigami
+import org.kde.kirigamiaddons.actions as Actions
 
 import org.kde.chessament
 
 Kirigami.OverlayDrawer {
     id: root
 
-    readonly property ApplicationWindow window: root.Controls.ApplicationWindow.window as Kirigami.ApplicationWindow
+    readonly property Actions.StatefulWindow window: root.Controls.ApplicationWindow.window as Actions.StatefulWindow
 
     modal: false
     edge: Application.layoutDirection === Qt.RightToLeft ? Qt.RightEdge : Qt.LeftEdge
