@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 00:59+0000\n"
+"POT-Creation-Date: 2026-12-05 01:00+0000\n"
 "PO-Revision-Date: 2026-11-23 09:46+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -834,19 +834,19 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr "Інше"
 
-#: qml/Sidebar.qml:49
+#: qml/Sidebar.qml:50
 msgid "Players"
 msgstr "Гравці"
 
-#: qml/Sidebar.qml:57
+#: qml/Sidebar.qml:58
 msgid "Pairings"
 msgstr "Поділ на пари"
 
-#: qml/Sidebar.qml:65
+#: qml/Sidebar.qml:66
 msgid "Standings"
 msgstr "Результати"
 
-#: qml/Sidebar.qml:84
+#: qml/Sidebar.qml:85
 msgctxt "@action:button"
 msgid "Settings"
 msgstr "Параметри"
@@ -1313,15 +1313,15 @@ msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "Тай-брейки"
 
-#: tournament/qml/SettingsFormatPage.qml:93
-msgctxt "@info:status"
-msgid "No tiebreaks set up yet."
-msgstr "Тай-брейків ще не налаштовано."
-
-#: tournament/qml/SettingsFormatPage.qml:120
+#: tournament/qml/SettingsFormatPage.qml:92
 msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Додати тай-брейк"
+
+#: tournament/qml/SettingsFormatPage.qml:109
+msgctxt "@info:status"
+msgid "No tiebreaks set up yet."
+msgstr "Тай-брейків ще не налаштовано."
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"

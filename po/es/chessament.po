@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 00:59+0000\n"
+"POT-Creation-Date: 2026-12-05 01:00+0000\n"
 "PO-Revision-Date: 2026-10-17 22:32+0100\n"
 "Last-Translator: Manuel Alcaraz Zambrano <manuel@alcarazzam.dev>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -831,19 +831,19 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr "Otros"
 
-#: qml/Sidebar.qml:49
+#: qml/Sidebar.qml:50
 msgid "Players"
 msgstr "Jugadores"
 
-#: qml/Sidebar.qml:57
+#: qml/Sidebar.qml:58
 msgid "Pairings"
 msgstr "Emparejamientos"
 
-#: qml/Sidebar.qml:65
+#: qml/Sidebar.qml:66
 msgid "Standings"
 msgstr "Clasificación"
 
-#: qml/Sidebar.qml:84
+#: qml/Sidebar.qml:85
 msgctxt "@action:button"
 msgid "Settings"
 msgstr "Preferencias"
@@ -1312,15 +1312,15 @@ msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "Desempates"
 
-#: tournament/qml/SettingsFormatPage.qml:93
-msgctxt "@info:status"
-msgid "No tiebreaks set up yet."
-msgstr "No hay desempates configurados aún."
-
-#: tournament/qml/SettingsFormatPage.qml:120
+#: tournament/qml/SettingsFormatPage.qml:92
 msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Añadir desempate"
+
+#: tournament/qml/SettingsFormatPage.qml:109
+msgctxt "@info:status"
+msgid "No tiebreaks set up yet."
+msgstr "No hay desempates configurados aún."
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"

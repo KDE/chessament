@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 00:59+0000\n"
+"POT-Creation-Date: 2026-12-05 01:00+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: none\n"
@@ -818,19 +818,19 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr "Iné"
 
-#: qml/Sidebar.qml:49
+#: qml/Sidebar.qml:50
 msgid "Players"
 msgstr "Hráči"
 
-#: qml/Sidebar.qml:57
+#: qml/Sidebar.qml:58
 msgid "Pairings"
 msgstr "Párovania"
 
-#: qml/Sidebar.qml:65
+#: qml/Sidebar.qml:66
 msgid "Standings"
 msgstr "Konečné skóre"
 
-#: qml/Sidebar.qml:84
+#: qml/Sidebar.qml:85
 msgctxt "@action:button"
 msgid "Settings"
 msgstr "Nastavenia"
@@ -1297,15 +1297,15 @@ msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "Rozstrely"
 
-#: tournament/qml/SettingsFormatPage.qml:93
-msgctxt "@info:status"
-msgid "No tiebreaks set up yet."
-msgstr "Zatiaľ nie sú nastavené žiadne pomocné hodnotenia."
-
-#: tournament/qml/SettingsFormatPage.qml:120
+#: tournament/qml/SettingsFormatPage.qml:92
 msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Pridať rozstrel"
+
+#: tournament/qml/SettingsFormatPage.qml:109
+msgctxt "@info:status"
+msgid "No tiebreaks set up yet."
+msgstr "Zatiaľ nie sú nastavené žiadne pomocné hodnotenia."
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"

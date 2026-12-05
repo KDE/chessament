@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 00:59+0000\n"
+"POT-Creation-Date: 2026-12-05 01:00+0000\n"
 "PO-Revision-Date: 2026-01-06 11:22+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -905,19 +905,19 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr ""
 
-#: qml/Sidebar.qml:49
+#: qml/Sidebar.qml:50
 msgid "Players"
 msgstr "Jokalariak"
 
-#: qml/Sidebar.qml:57
+#: qml/Sidebar.qml:58
 msgid "Pairings"
 msgstr "Parekatzea"
 
-#: qml/Sidebar.qml:65
+#: qml/Sidebar.qml:66
 msgid "Standings"
 msgstr "Sailkapena"
 
-#: qml/Sidebar.qml:84
+#: qml/Sidebar.qml:85
 msgctxt "@action:button"
 msgid "Settings"
 msgstr "Ezarpenak"
@@ -1446,18 +1446,18 @@ msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "Berdinketa-hausteak"
 
-#: tournament/qml/SettingsFormatPage.qml:93
+#: tournament/qml/SettingsFormatPage.qml:92
+msgctxt "@action:button"
+msgid "Add Tiebreak"
+msgstr "Gehitu berdinketa-haustea"
+
+#: tournament/qml/SettingsFormatPage.qml:109
 #, fuzzy
 #| msgctxt "@info:placeholder"
 #| msgid "No players yet"
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
 msgstr "Oraindik jokalaririk ez"
-
-#: tournament/qml/SettingsFormatPage.qml:120
-msgctxt "@action:button"
-msgid "Add Tiebreak"
-msgstr "Gehitu berdinketa-haustea"
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"

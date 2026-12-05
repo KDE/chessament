@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 00:59+0000\n"
+"POT-Creation-Date: 2026-12-05 01:00+0000\n"
 "PO-Revision-Date: 2026-09-05 10:00+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -875,19 +875,19 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr "Muu"
 
-#: qml/Sidebar.qml:49
+#: qml/Sidebar.qml:50
 msgid "Players"
 msgstr "Pelaajat"
 
-#: qml/Sidebar.qml:57
+#: qml/Sidebar.qml:58
 msgid "Pairings"
 msgstr "Paritukset"
 
-#: qml/Sidebar.qml:65
+#: qml/Sidebar.qml:66
 msgid "Standings"
 msgstr "Sijoitukset"
 
-#: qml/Sidebar.qml:84
+#: qml/Sidebar.qml:85
 msgctxt "@action:button"
 msgid "Settings"
 msgstr "Asetukset"
@@ -1376,18 +1376,18 @@ msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "Katkaisupelit"
 
-#: tournament/qml/SettingsFormatPage.qml:93
+#: tournament/qml/SettingsFormatPage.qml:92
+msgctxt "@action:button"
+msgid "Add Tiebreak"
+msgstr "Lisää katkaisupeli"
+
+#: tournament/qml/SettingsFormatPage.qml:109
 #, fuzzy
 #| msgctxt "@info:status"
 #| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
 msgstr "Tuomareita ei vielä ole."
-
-#: tournament/qml/SettingsFormatPage.qml:120
-msgctxt "@action:button"
-msgid "Add Tiebreak"
-msgstr "Lisää katkaisupeli"
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"

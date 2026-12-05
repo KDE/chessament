@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-23 00:59+0000\n"
+"POT-Creation-Date: 2026-12-05 01:00+0000\n"
 "PO-Revision-Date: 2026-11-23 16:56+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -807,19 +807,19 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr "Diğer"
 
-#: qml/Sidebar.qml:49
+#: qml/Sidebar.qml:50
 msgid "Players"
 msgstr "Oyuncular"
 
-#: qml/Sidebar.qml:57
+#: qml/Sidebar.qml:58
 msgid "Pairings"
 msgstr "Eşleşmeler"
 
-#: qml/Sidebar.qml:65
+#: qml/Sidebar.qml:66
 msgid "Standings"
 msgstr "Puan Durumu"
 
-#: qml/Sidebar.qml:84
+#: qml/Sidebar.qml:85
 msgctxt "@action:button"
 msgid "Settings"
 msgstr "Ayarlar"
@@ -1281,15 +1281,15 @@ msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "Eşitlik Bozmalar"
 
-#: tournament/qml/SettingsFormatPage.qml:93
-msgctxt "@info:status"
-msgid "No tiebreaks set up yet."
-msgstr "Henüz bir eşitliği bozan set olmadı."
-
-#: tournament/qml/SettingsFormatPage.qml:120
+#: tournament/qml/SettingsFormatPage.qml:92
 msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Eşitlik Bozma Ekle"
+
+#: tournament/qml/SettingsFormatPage.qml:109
+msgctxt "@info:status"
+msgid "No tiebreaks set up yet."
+msgstr "Henüz bir eşitliği bozan set olmadı."
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"
