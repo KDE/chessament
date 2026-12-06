@@ -52,12 +52,13 @@ ecm_add_qml_module(chessament_static
         QtQuick
     SOURCES
         arbitersmodel.cpp
-        controller.cpp
         byesmodel.cpp
+        controller.cpp
         document.cpp
         documents.cpp
-        playersmodel.cpp
+        listingsmodel.cpp
         pairingmodel.cpp
+        playersmodel.cpp
         ratinglistmodel.cpp
         roundmodel.cpp
         searchplayersmodel.cpp

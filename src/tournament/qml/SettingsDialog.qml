@@ -48,6 +48,18 @@ KirigamiSettings.ConfigurationView {
             }
         },
         KirigamiSettings.ConfigurationModule {
+            moduleId: "listings"
+            text: KI18n.i18nc("@action:button", "Listings")
+            icon.name: "view-list-details-symbolic"
+            visible: Controller.experimental
+            page: () => Qt.createComponent("org.kde.chessament.tournament", "SettingsListingsPage")
+            initialProperties: () => {
+                return {
+                    "tournament": root.tournament
+                };
+            }
+        },
+        KirigamiSettings.ConfigurationModule {
             moduleId: "cloud"
             text: "Cloud"
             icon.name: "cloudstatus-symbolic"

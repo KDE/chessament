@@ -8,6 +8,7 @@ target_sources(tournament PRIVATE
     elo.cpp
     elotables.cpp
     event.cpp
+    listing.cpp
     pairing.cpp
     pairingengine.cpp
     player.cpp
@@ -40,8 +41,10 @@ ecm_add_qml_module(tournament
         qml/SettingsCloudPage.qml
         qml/SettingsInformationPage.qml
         qml/SettingsFormatPage.qml
+        qml/SettingsListingsPage.qml
 
         qml/AddTiebreakDialog.qml
+        qml/CustomizeListingPage.qml
         qml/TiebreakDialog.qml
     IMPORTS
         QtCore

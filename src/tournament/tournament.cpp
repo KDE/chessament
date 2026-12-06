@@ -13,6 +13,7 @@
 
 #include "db.h"
 #include "event.h"
+#include "listing.h"
 #include "pairing.h"
 #include "ratinglists/ratinglistsmanager.h"
 #include "state.h"
@@ -27,6 +28,7 @@ Tournament::Tournament(Event *event)
     , m_timeControl({TimeControlPeriod{std::nullopt, 5400, 30}})
 {
     m_tiebreaks.addTiebreak(std::make_unique<Points>());
+    m_listings = Listings::defaultListings();
 }
 
 QString Tournament::id() const
@@ -1138,6 +1140,20 @@ void Tournament::saveTiebreaks()
     setOption("tiebreaks"_L1, text);
 }
 
+Listings &Tournament::listings()
+{
+    return m_listings;
+}
+
+void Tournament::saveListings()
+{
+    const auto text = QJsonDocument{m_listings.toJson()}.toJson(QJsonDocument::JsonFormat::Compact);
+
+    qDebug() << m_listings.toJson();
+
+    setOption("listings"_L1, text);
+}
+
 QVariant Tournament::option(const QString &name)
 {
     return m_options.value(name);
@@ -1308,6 +1324,9 @@ std::expected<void, QString> Tournament::loadTournament(const QString &id)
         return ok;
     }
     if (const auto ok = loadTimeControl(); !ok) {
+        return ok;
+    }
+    if (const auto ok = loadListings(); !ok) {
         return ok;
     }
 
@@ -1489,6 +1508,14 @@ std::expected<void, QString> Tournament::loadTimeControl()
 {
     const auto json = QJsonDocument::fromJson(option("time_control"_L1).toByteArray());
     m_timeControl = TimeControl::fromJson(json.object());
+
+    return {};
+}
+
+std::expected<void, QString> Tournament::loadListings()
+{
+    const auto json = QJsonDocument::fromJson(option("listings"_L1).toByteArray());
+    m_listings = Listings::fromJson(json.object());
 
     return {};
 }

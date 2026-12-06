@@ -17,6 +17,7 @@
 #include <expected>
 
 #include "arbiter.h"
+#include "listing.h"
 #include "pairingengine.h"
 #include "player.h"
 #include "round.h"
@@ -336,6 +337,10 @@ public:
 
     void saveTiebreaks();
 
+    Listings &listings();
+
+    void saveListings();
+
     /*!
      * Returns the value of the option \a name
      *
@@ -445,6 +450,7 @@ private:
     std::expected<void, QString> loadTiebreaks();
     std::expected<void, QString> loadArbiters();
     std::expected<void, QString> loadTimeControl();
+    std::expected<void, QString> loadListings();
 
     Event *m_event;
 
@@ -458,6 +464,7 @@ private:
     int m_currentRound = 0;
     QVariantMap m_options;
     Tiebreaks m_tiebreaks;
+    Listings m_listings;
 
     std::vector<std::unique_ptr<Player>> m_players;
     std::vector<std::unique_ptr<Round>> m_rounds;
