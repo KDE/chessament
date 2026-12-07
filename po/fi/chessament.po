@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-21 03:19+0000\n"
-"PO-Revision-Date: 2026-09-05 10:00+0300\n"
+"PO-Revision-Date: 2026-11-06 13:45+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -24,8 +24,7 @@ msgid "%1 · %2"
 msgstr "%1 · %2"
 
 #: controller.cpp:200
-#, fuzzy, kde-format
-#| msgid "Couldn't export tournament."
+#, kde-format
 msgid "Couldn’t export tournament."
 msgstr "Turnausta ei voitu viedä."
 
@@ -36,9 +35,7 @@ msgid "Starting Rank"
 msgstr "Alkuvahvuusluku"
 
 #: documents.cpp:62
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Round %1 Pairings"
+#, kde-format
 msgctxt "@title %1 is a number"
 msgid "Round %1 Pairings"
 msgid_plural "Round %1 Pairings"
@@ -46,9 +43,7 @@ msgstr[0] "%1. kierroksen parit"
 msgstr[1] "%1. kierroksen parit"
 
 #: documents.cpp:103
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Standings After Round %1"
+#, kde-format
 msgctxt "@title"
 msgid "Standings After Round %1"
 msgid_plural "Standings After Round %1"
@@ -56,9 +51,7 @@ msgstr[0] "Sijoitukset %1. kierroksen jälkeen"
 msgstr[1] "Sijoitukset %1. kierroksen jälkeen"
 
 #: documents.cpp:105
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Provisional Standings After Round %1"
+#, kde-format
 msgctxt "@title"
 msgid "Provisional Standings After Round %1"
 msgid_plural "Provisional Standings After Round %1"
@@ -127,13 +120,13 @@ msgstr "Avattava tapahtuma."
 #, kde-format
 msgctxt "@info:shell"
 msgid "Error: Can’t open an event when importing a TRF"
-msgstr ""
+msgstr "Virhe: tapahtumaa ei voi avata TRF:ää tuotaessa"
 
 #: main.cpp:109
 #, kde-format
 msgctxt "@info:shell"
 msgid "Error: Can’t open more than one event"
-msgstr ""
+msgstr "Virhe: ei voida avata useampia tapahtumia"
 
 #: pairingmodel.cpp:108
 #, kde-format
@@ -259,12 +252,9 @@ msgid "Export tournament report…"
 msgstr "Vie turnausraportti…"
 
 #: qml/ActionCollection.qml:49 qml/components/MenuBar.qml:120
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Tournament name"
 msgctxt "@action:menu"
 msgid "Tournament"
-msgstr "Turnauksen nimi"
+msgstr "Turnaus"
 
 #: qml/ActionCollection.qml:54
 msgctxt "@action:intoolbar"
@@ -282,8 +272,6 @@ msgid "Update ratings…"
 msgstr "Päivitä vahvuusluvut…"
 
 #: qml/ActionCollection.qml:74
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@action:menu"
 msgid "Pairings"
 msgstr "Paritukset"
@@ -335,12 +323,9 @@ msgid "Optional"
 msgstr "Valinnainen"
 
 #: qml/AddPlayerDialog.qml:116
-#, fuzzy
-#| msgctxt "@title:column Player National Rating"
-#| msgid "National Rating"
 msgctxt "@label:textbox Player National ID"
 msgid "National ID"
-msgstr "Kansallinen vahvuusluku"
+msgstr "Maatunniste"
 
 #: qml/AddPlayerDialog.qml:122
 msgctxt "@label:textbox"
@@ -360,7 +345,7 @@ msgstr "Alkuperä"
 #: qml/AddPlayerDialog.qml:140
 msgctxt "@label:textbox Player Gender"
 msgid "Gender"
-msgstr ""
+msgstr "Sukupuoli"
 
 #: qml/components/ArbiterDelegate.qml:34
 msgctxt "@item:inlistbox Chief Arbiter"
@@ -495,12 +480,9 @@ msgid "Delete Player"
 msgstr "Poista pelaaja"
 
 #: qml/DeletePlayerDialog.qml:20
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Details of player \"%1\""
 msgctxt "@label"
 msgid "Permanently delete player “%1”?"
-msgstr "Pelaajan ”%1” tiedot"
+msgstr "Poistetaanko pelaaja ”%1” pysyvästi?"
 
 #: qml/DeletePlayerDialog.qml:26
 msgctxt "@action:button Delete Player"
@@ -558,8 +540,6 @@ msgid "Export as PDF…"
 msgstr "Vie PDF:ksi…"
 
 #: qml/PairingsPage.qml:87 qml/PairingsPage.qml:92
-#, fuzzy
-#| msgid "Round %1"
 msgid "Round %1"
 msgid_plural "Round %1"
 msgstr[0] "%1. kierros"
@@ -571,17 +551,11 @@ msgid "Remove pairings of this and following rounds…"
 msgstr "Poista tämän ja seuraavien kierrosten paritukset…"
 
 #: qml/PairingsPage.qml:118
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "The tournament hasn't started yet."
 msgctxt "@info"
 msgid "The tournament hasn’t started yet."
 msgstr "Turnaus ei ole vielä alkanut."
 
 #: qml/PairingsPage.qml:118
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "Round %1 has finished."
 msgctxt "@info"
 msgid "Round %1 has finished."
 msgid_plural "Round %1 has finished."
@@ -589,9 +563,6 @@ msgstr[0] "%1. kierros on päättynyt."
 msgstr[1] "%1. kierros on päättynyt."
 
 #: qml/PairingsPage.qml:122
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Pair Round %1…"
 msgctxt "@action:button"
 msgid "Pair Round %1…"
 msgid_plural "Pair Round %1…"
@@ -599,9 +570,6 @@ msgstr[0] "Parita %1. kierros…"
 msgstr[1] "Parita %1. kierros…"
 
 #: qml/PairingsPage.qml:166
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No pairings for round %1 yet"
 msgctxt "@info:placeholder"
 msgid "No pairings for Round %1 yet"
 msgid_plural "No pairings for Round %1 yet"
@@ -609,9 +577,6 @@ msgstr[0] "Kierrokselle %1 ei vielä parituksia"
 msgstr[1] "Kierrokselle %1 ei vielä parituksia"
 
 #: qml/PairingsPage.qml:168
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "All games of round %1 have finished"
 msgctxt "@info:placeholder"
 msgid "All games of Round %1 have finished"
 msgid_plural "All games of Round %1 have finished"
@@ -619,9 +584,6 @@ msgstr[0] "Kaikki %1. kierroksen pelit ovat päättyneet"
 msgstr[1] "Kaikki %1. kierroksen pelit ovat päättyneet"
 
 #: qml/PairRoundDialog.qml:21
-#, fuzzy
-#| msgctxt "@title %1 is a number >= 1"
-#| msgid "Pair Round %1"
 msgctxt "@title %1 is a number >= 1"
 msgid "Pair Round %1"
 msgid_plural "Pair Round %1"
@@ -634,10 +596,6 @@ msgid "All players will be paired."
 msgstr "Kaikki pelaajat paritetaan."
 
 #: qml/PairRoundDialog.qml:29
-#, fuzzy
-#| msgctxt "@info %1 is a number"
-#| msgid "The following player won't be paired: %2"
-#| msgid_plural "The following %1 players won't be paired: %2"
 msgctxt "@info %1 is a number"
 msgid "The following player won’t be paired: %2"
 msgid_plural "The following %1 players won’t be paired: %2"
@@ -672,9 +630,6 @@ msgid "Black"
 msgstr "Musta"
 
 #: qml/player/PlayerDetails.qml:17
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Details of player \"%1\""
 msgctxt "@title:window"
 msgid "Details of player “%1”"
 msgstr "Pelaajan ”%1” tiedot"
@@ -690,19 +645,13 @@ msgid "Pairings"
 msgstr "Paritukset"
 
 #: qml/player/PlayerPairingsPage.qml:26
-#, fuzzy
-#| msgctxt "@title:column Name of the White Player"
-#| msgid "White Player"
 msgctxt ""
 "@action:button Removes all the voluntary byes of the player for the upcoming "
 "rounds"
 msgid "Reinstate Player"
-msgstr "Valkoinen pelaaja"
+msgstr "Palauta pelaaja"
 
 #: qml/player/PlayerPairingsPage.qml:35
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Retire player"
 msgctxt ""
 "@action:button Sets a zero-point bye for all remaining rounds for the player"
 msgid "Retire Player"
@@ -720,9 +669,6 @@ msgid "Pairings"
 msgstr "Paritukset"
 
 #: qml/player/PlayerPairingsPage.qml:117
-#, fuzzy
-#| msgctxt "@info:label"
-#| msgid "Round %1"
 msgctxt "@info:label"
 msgid "Round %1"
 msgid_plural "Round %1"
@@ -825,9 +771,6 @@ msgid "Final Standings"
 msgstr "Loppusijoitukset"
 
 #: qml/StandingsPage.qml:85 qml/StandingsPage.qml:95
-#, fuzzy
-#| msgctxt "@item:inlistbox Standings After Round %1"
-#| msgid "After Round %1"
 msgctxt "@item:inlistbox Standings After Round %1"
 msgid "After Round %1"
 msgid_plural "After Round %1"
@@ -845,9 +788,6 @@ msgid "Update Ratings"
 msgstr "Päivitä vahvuusluvut"
 
 #: qml/UpdateRatingsDialog.qml:26
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No rating lists yet."
 msgctxt "@info"
 msgid "No rating lists available."
 msgstr "Ei vielä vahvuuslukuluetteloja."
@@ -980,12 +920,9 @@ msgid "Delete Rating List"
 msgstr "Poista vahvuuslukuluettelo"
 
 #: settings/DeleteRatingListDialog.qml:53
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Details of player \"%1\""
 msgctxt "@label"
 msgid "Permanently delete rating list “%1”?"
-msgstr "Pelaajan ”%1” tiedot"
+msgstr "Poistetaanko vahvuuslukuluettelo ”%1” pysyvästi?"
 
 #: settings/DeleteRatingListDialog.qml:62
 msgctxt "@action:button Delete Rating List"
@@ -1008,12 +945,9 @@ msgid "Automatically open exported PDF files"
 msgstr "Avaa tuodut PDF-tiedostot automaattisesti"
 
 #: settings/GeneralPage.qml:32
-#, fuzzy
-#| msgctxt "@title:column Game Result"
-#| msgid "Result"
 msgctxt "@title:group"
 msgid "Result Entry"
-msgstr "Tulos"
+msgstr "Tulostietue"
 
 #: settings/GeneralPage.qml:37
 msgctxt "@option:radio"
@@ -1121,7 +1055,7 @@ msgctxt ""
 "@item Game result. %1 is the points obtained, but the game is unrated. The "
 "'U' is the initial for 'Unrated'"
 msgid "%1U"
-msgstr ""
+msgstr "%1U"
 
 #: tournament/pairing.h:325 tournament/pairing.h:329
 #, kde-format
@@ -1129,7 +1063,7 @@ msgctxt ""
 "@item Game result: %1 is the points obtained, but the game is unrated. The "
 "'U' is the initial for 'Unrated'"
 msgid "%1U"
-msgstr ""
+msgstr "%1U"
 
 #: tournament/pairing.h:333 tournament/pairing.h:337 tournament/pairing.h:341
 #, kde-format
@@ -1169,16 +1103,14 @@ msgid "bbpPairings terminated with a non zero exit code: %1"
 msgstr "bbpPairings päättyi ei-nollaan paluukoodiin: %1"
 
 #: tournament/pairingengine.cpp:81 tournament/trf/reader.cpp:243
-#, fuzzy, kde-format
-#| msgid "Invalid pairing \"%1\"."
+#, kde-format
 msgid "Invalid pairing “%1”."
 msgstr "Virheellinen paritus ”%1”."
 
 #: tournament/pairingengine.cpp:87 tournament/pairingengine.cpp:91
 #: tournament/pairingengine.cpp:95 tournament/pairingengine.cpp:99
 #: tournament/trf/reader.cpp:256
-#, fuzzy, kde-format
-#| msgid "Invalid player \"%1\" on pairing \"%2\"."
+#, kde-format
 msgid "Invalid player “%1” on pairing “%2”."
 msgstr "Virheellinen pelaaja ”%1” parissa ”%2”."
 
@@ -1193,9 +1125,6 @@ msgid "Calendar"
 msgstr "Kalenteri"
 
 #: tournament/qml/SettingsCalendarPage.qml:32
-#, fuzzy
-#| msgctxt "round number"
-#| msgid "Round %1"
 msgctxt "round number"
 msgid "Round %1"
 msgid_plural "Round %1"
@@ -1259,12 +1188,9 @@ msgid "Tiebreaks"
 msgstr "Katkaisupelit"
 
 #: tournament/qml/SettingsFormatPage.qml:93
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
-msgstr "Tuomareita ei vielä ole."
+msgstr "Katkaisupelejä ei ole vielä asetettu."
 
 #: tournament/qml/SettingsFormatPage.qml:120
 msgctxt "@action:button"
@@ -1287,12 +1213,9 @@ msgid "Tournament name"
 msgstr "Turnauksen nimi"
 
 #: tournament/qml/SettingsInformationPage.qml:35
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Information"
 msgctxt "@label:textbox"
 msgid "Location"
-msgstr "Tietoa"
+msgstr "Sijainti"
 
 #: tournament/qml/SettingsInformationPage.qml:53
 msgctxt "@title:group"
@@ -1330,11 +1253,10 @@ msgstr[0] "Tuotiin yksi pelaaja."
 msgstr[1] "Tuotiin %1 pelaajaa."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:225
-#, fuzzy, kde-format
-#| msgid "Couldn't open file"
+#, kde-format
 msgctxt "@info"
 msgid "Could not open file: the file does not exist."
-msgstr "Tiedostoa ei voitu avata"
+msgstr "Tiedostoa ei voitu avata: sitä ei ole olemassa."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:246
 #, kde-format
@@ -1401,9 +1323,7 @@ msgid "Buchholz"
 msgstr "Buchholz"
 
 #: tournament/tiebreaks/buchholz.h:27
-#, fuzzy, kde-format
-#| msgctxt "Buchholz N tiebreak, N is a number < 0"
-#| msgid "Buchholz %1"
+#, kde-format
 msgctxt "Buchholz N tiebreak, N is a number < 0"
 msgid "Buchholz %1"
 msgid_plural "Buchholz %1"
@@ -1411,9 +1331,7 @@ msgstr[0] "Buchholz %1"
 msgstr[1] "Buchholz %1"
 
 #: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:536
-#, fuzzy, kde-format
-#| msgctxt "Number of Games Played with Black (over the board) tiebreak"
-#| msgid "Number of Games Played with Black (over the board)"
+#, kde-format
 msgctxt "Tiebreak"
 msgid "Number of Games Won with Black (over the board)"
 msgstr "Mustalla pelattujen pelien määrä (yleisesti)"
@@ -1462,9 +1380,7 @@ msgid "Exclude the lowest scores:"
 msgstr "Jätä pois alimmat pisteet:"
 
 #: tournament/tiebreaks/sb.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Unsupported tiebreak option \"%1\""
+#, kde-format
 msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
 msgstr "Ei-tuettu katkaisupelivalinta ”%1”"
@@ -1473,15 +1389,15 @@ msgstr "Ei-tuettu katkaisupelivalinta ”%1”"
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
-msgstr ""
+msgstr "Sonneborn-Berger"
 
 #: tournament/tiebreaks/sb.h:60
 #, kde-format
 msgctxt "Tiebreak modifier, N is a number < 0"
 msgid "Sonneborn-Berger %1"
 msgid_plural "Sonneborn-Berger %1"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Sonneborn-Berger %1"
+msgstr[1] "Sonneborn-Berger %1"
 
 #: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:527
 #, kde-format
@@ -1497,40 +1413,33 @@ msgid "An error ocurred while pairing the round: %1"
 msgstr "Tapahtui virhe paritettaessa kierrosta: %1"
 
 #: tournament/tournament.cpp:1202
-#, fuzzy, kde-format
-#| msgid "Couldn't open file"
+#, kde-format
 msgid "Couldn’t open file"
 msgstr "Tiedostoa ei voitu avata"
 
 #: tournament/trf/reader.cpp:54 tournament/trf/reader.cpp:61
-#, fuzzy, kde-format
-#| msgid "Player \"%1\" not found."
+#, kde-format
 msgid "Player “%1” not found."
 msgstr "Pelaajaa ”%1” ei löytynyt."
 
 #: tournament/trf/reader.cpp:67
-#, fuzzy, kde-format
-#| msgid "Unknown result on pairing \"%1\" with \"%2\"."
+#, kde-format
 msgid "Unknown result on pairing “%1” with “%2”."
 msgstr "Tuntematon tulos paritettaessa pelaajia ”%1” ja ”%2”."
 
 #: tournament/trf/reader.cpp:189
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Date \"%1\" is invalid."
+#, kde-format
 msgctxt "@info"
 msgid "Date “%1” is invalid."
 msgstr "Päiväys ”%1” on virheellinen."
 
 #: tournament/trf/reader.cpp:263
-#, fuzzy, kde-format
-#| msgid "Unknown result \"%1\" on pairing \"%2\"."
+#, kde-format
 msgid "Unknown result “%1” on pairing “%2”."
 msgstr "Tuntematon tulos ”%1” parissa ”%2”."
 
 #: tournament/trf/reader.cpp:266
-#, fuzzy, kde-format
-#| msgid "Pairing \"%1\" has no opponent."
+#, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr "Parituksessa ”%1” ei ole vastapelaajaa."
 
