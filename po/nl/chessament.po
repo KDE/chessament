@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:56+0000\n"
 "PO-Revision-Date: 2026-11-24 23:08+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -23,7 +23,7 @@ msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
 msgstr "%1 · %2"
 
-#: controller.cpp:200
+#: controller.cpp:197
 #, kde-format
 msgid "Couldn’t export tournament."
 msgstr "Kon toernooi niet exporteren."
@@ -907,12 +907,20 @@ msgctxt "@title:group"
 msgid "Accounts"
 msgstr "Accounts"
 
-#: settings/AccountsPage.qml:43
+#: settings/AccountsPage.qml:27
+#, fuzzy
+#| msgctxt "@info:status"
+#| msgid "No arbiters yet."
+msgctxt "@info:status"
+msgid "No accounts yet."
+msgstr "Nog geen scheidsrechters."
+
+#: settings/AccountsPage.qml:49
 msgctxt "@action:button"
 msgid "Logout"
 msgstr "Afmelden"
 
-#: settings/AccountsPage.qml:54
+#: settings/AccountsPage.qml:60
 msgctxt "@action:button"
 msgid "Add Account"
 msgstr "Account toevoegen"
@@ -922,12 +930,17 @@ msgctxt "@title"
 msgid "Add Account"
 msgstr "Account toevoegen"
 
-#: settings/AddAccountDialog.qml:24
+#: settings/AddAccountDialog.qml:34
 msgctxt "@label:textbox"
 msgid "Server URL"
 msgstr "URL van server"
 
-#: settings/AddAccountDialog.qml:35
+#: settings/AddAccountDialog.qml:44
+msgctxt "@info"
+msgid "Follow the instructions in you web browser."
+msgstr ""
+
+#: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
 msgid "Continue"
 msgstr "Doorgaan"
@@ -1106,7 +1119,7 @@ msgctxt "@info"
 msgid "The time control is Standard."
 msgstr "De tijdcontrole is Standaard."
 
-#: tournament/event.cpp:166 tournament/event.cpp:175
+#: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
@@ -1406,19 +1419,45 @@ msgid_plural "Saved %1 players."
 msgstr[0] "1 speler opgeslagen."
 msgstr[1] "%1 spelers opgeslagen."
 
-#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:540
+#: tournament/sync/syncengine.h:26
+#, kde-format
+msgctxt "@info:status"
+msgid "Offline"
+msgstr ""
+
+#: tournament/sync/syncengine.h:28
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Connect Account"
+msgctxt "@info:status"
+msgid "Connecting"
+msgstr "Account verbinden"
+
+#: tournament/sync/syncengine.h:30
+#, kde-format
+msgctxt "@info:status"
+msgid "Online"
+msgstr ""
+
+#: tournament/sync/syncengine.h:32
+#, kde-format
+msgctxt "@info:status"
+msgid "Warning"
+msgstr ""
+
+#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Buchholz of Opponents"
 msgstr "Gemiddelde Buchholz van tegenstanders"
 
-#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:556
+#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:558
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
 msgstr "Gemiddelde rating van tegenstanders"
 
-#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:516
+#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:518
 #, kde-format
 msgctxt "Buchholz tiebreak"
 msgid "Buchholz"
@@ -1432,7 +1471,7 @@ msgid_plural "Buchholz %1"
 msgstr[0] "Buchholz %1"
 msgstr[1] "Buchholz %1"
 
-#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:536
+#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:538
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Number of Games Won with Black (over the board)"
@@ -1444,32 +1483,32 @@ msgctxt "@info"
 msgid "Unsupported tiebreak"
 msgstr "Niet ondersteunde remise"
 
-#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:520
+#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:522
 #, kde-format
 msgctxt "Number of Wins tiebreak"
 msgid "Number of Wins"
 msgstr "Aantal winsten"
 
-#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:532
+#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:534
 #, kde-format
 msgctxt "Number of Games Played with Black (over the board) tiebreak"
 msgid "Number of Games Played with Black (over the board)"
 msgstr "Aantal spellen gespeeld met zwart (op het bord)"
 
 #: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
-#: tournament/tournament.cpp:512
+#: tournament/tournament.cpp:514
 #, kde-format
 msgctxt "Game points"
 msgid "Points"
 msgstr "Punten"
 
-#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:544
+#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:546
 #, kde-format
 msgctxt "Progressive Scores tiebreak"
 msgid "Progressive"
 msgstr "Progressief"
 
-#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:552
+#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:554
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Rounds one Elected to Play"
@@ -1487,7 +1526,7 @@ msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
 msgstr "Niet ondersteunde optie “%1” voor remise"
 
-#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:548
+#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:550
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
@@ -1501,7 +1540,7 @@ msgid_plural "Sonneborn-Berger %1"
 msgstr[0] "Sonneborn-Berger %1"
 msgstr[1] "Sonneborn-Berger %1"
 
-#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:527
+#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:529
 #, kde-format
 msgctxt ""
 "Number of Games Won (over the board) tiebreak. Different from the 'Number of "
@@ -1509,12 +1548,12 @@ msgctxt ""
 msgid "Number of Games Won (over the board)"
 msgstr "Aantal gewonnen spellen (op het bord)"
 
-#: tournament/tournament.cpp:1000
+#: tournament/tournament.cpp:1014
 #, kde-format
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Er deed zich een fout voor tijdens paring van ronde: %1"
 
-#: tournament/tournament.cpp:1225
+#: tournament/tournament.cpp:1242
 #, kde-format
 msgid "Couldn’t open file"
 msgstr "Kon bestand niet openen"
@@ -1649,10 +1688,6 @@ msgstr "Paring “%1” heeft geen tegenstander."
 #~ msgctxt "@label:textbox"
 #~ msgid "Sex"
 #~ msgstr "Sex"
-
-#~ msgctxt "@action:button"
-#~ msgid "Connect Account"
-#~ msgstr "Account verbinden"
 
 #~ msgid "Logged in as %1"
 #~ msgstr "Aangemeld als %1"

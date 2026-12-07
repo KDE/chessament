@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:56+0000\n"
 "PO-Revision-Date: 2026-11-23 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -24,7 +24,7 @@ msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
 msgstr "%1 · %2"
 
-#: controller.cpp:200
+#: controller.cpp:197
 #, kde-format
 msgid "Couldn’t export tournament."
 msgstr "Не удалось экспортировать турнир."
@@ -936,12 +936,20 @@ msgctxt "@title:group"
 msgid "Accounts"
 msgstr "Учётные записи"
 
-#: settings/AccountsPage.qml:43
+#: settings/AccountsPage.qml:27
+#, fuzzy
+#| msgctxt "@info:status"
+#| msgid "No arbiters yet."
+msgctxt "@info:status"
+msgid "No accounts yet."
+msgstr "Арбитров пока нет."
+
+#: settings/AccountsPage.qml:49
 msgctxt "@action:button"
 msgid "Logout"
 msgstr "Выйти"
 
-#: settings/AccountsPage.qml:54
+#: settings/AccountsPage.qml:60
 msgctxt "@action:button"
 msgid "Add Account"
 msgstr "Добавить учётную запись"
@@ -951,12 +959,17 @@ msgctxt "@title"
 msgid "Add Account"
 msgstr "Добавление учётной записи"
 
-#: settings/AddAccountDialog.qml:24
+#: settings/AddAccountDialog.qml:34
 msgctxt "@label:textbox"
 msgid "Server URL"
 msgstr "Адрес сервера"
 
-#: settings/AddAccountDialog.qml:35
+#: settings/AddAccountDialog.qml:44
+msgctxt "@info"
+msgid "Follow the instructions in you web browser."
+msgstr ""
+
+#: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
 msgid "Continue"
 msgstr "Продолжить"
@@ -1135,7 +1148,7 @@ msgctxt "@info"
 msgid "The time control is Standard."
 msgstr "Контроль времени: классика."
 
-#: tournament/event.cpp:166 tournament/event.cpp:175
+#: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
@@ -1440,19 +1453,43 @@ msgstr[1] "Сохранено %1 игрока."
 msgstr[2] "Сохранено %1 игроков."
 msgstr[3] "Сохранён один игрок."
 
-#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:540
+#: tournament/sync/syncengine.h:26
+#, kde-format
+msgctxt "@info:status"
+msgid "Offline"
+msgstr ""
+
+#: tournament/sync/syncengine.h:28
+#, kde-format
+msgctxt "@info:status"
+msgid "Connecting"
+msgstr ""
+
+#: tournament/sync/syncengine.h:30
+#, kde-format
+msgctxt "@info:status"
+msgid "Online"
+msgstr ""
+
+#: tournament/sync/syncengine.h:32
+#, kde-format
+msgctxt "@info:status"
+msgid "Warning"
+msgstr ""
+
+#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Buchholz of Opponents"
 msgstr "Средний коэффициент Бухгольца соперников"
 
-#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:556
+#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:558
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
 msgstr "Средний рейтинг соперников"
 
-#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:516
+#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:518
 #, kde-format
 msgctxt "Buchholz tiebreak"
 msgid "Buchholz"
@@ -1468,7 +1505,7 @@ msgstr[1] "Бухгольц %1"
 msgstr[2] "Бухгольц %1"
 msgstr[3] "Бухгольц %1"
 
-#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:536
+#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:538
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Number of Games Won with Black (over the board)"
@@ -1480,32 +1517,32 @@ msgctxt "@info"
 msgid "Unsupported tiebreak"
 msgstr "Неподдерживаемый дополнительный показатель"
 
-#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:520
+#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:522
 #, kde-format
 msgctxt "Number of Wins tiebreak"
 msgid "Number of Wins"
 msgstr "Число побед"
 
-#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:532
+#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:534
 #, kde-format
 msgctxt "Number of Games Played with Black (over the board) tiebreak"
 msgid "Number of Games Played with Black (over the board)"
 msgstr "Число партий, сыгранных чёрными (за доской)"
 
 #: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
-#: tournament/tournament.cpp:512
+#: tournament/tournament.cpp:514
 #, kde-format
 msgctxt "Game points"
 msgid "Points"
 msgstr "Очки"
 
-#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:544
+#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:546
 #, kde-format
 msgctxt "Progressive Scores tiebreak"
 msgid "Progressive"
 msgstr "Прогресс"
 
-#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:552
+#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:554
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Rounds one Elected to Play"
@@ -1523,7 +1560,7 @@ msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
 msgstr "Неподдерживаемый параметр дополнительного показателя «%1»"
 
-#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:548
+#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:550
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
@@ -1539,7 +1576,7 @@ msgstr[1] "Зоннеборн — Бергер %1"
 msgstr[2] "Зоннеборн — Бергер %1"
 msgstr[3] "Зоннеборн — Бергер %1"
 
-#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:527
+#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:529
 #, kde-format
 msgctxt ""
 "Number of Games Won (over the board) tiebreak. Different from the 'Number of "
@@ -1547,12 +1584,12 @@ msgctxt ""
 msgid "Number of Games Won (over the board)"
 msgstr "Число выигранных партий (за доской)"
 
-#: tournament/tournament.cpp:1000
+#: tournament/tournament.cpp:1014
 #, kde-format
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Ошибка жеребьёвки тура: %1"
 
-#: tournament/tournament.cpp:1225
+#: tournament/tournament.cpp:1242
 #, kde-format
 msgid "Couldn’t open file"
 msgstr "Не удалось открыть файл"

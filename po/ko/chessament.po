@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:56+0000\n"
 "PO-Revision-Date: 2025-07-21 00:46+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -23,7 +23,7 @@ msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
 msgstr ""
 
-#: controller.cpp:200
+#: controller.cpp:197
 #, kde-format
 msgid "Couldn’t export tournament."
 msgstr ""
@@ -947,14 +947,19 @@ msgctxt "@title:group"
 msgid "Accounts"
 msgstr "계정 연결"
 
-#: settings/AccountsPage.qml:43
+#: settings/AccountsPage.qml:27
+msgctxt "@info:status"
+msgid "No accounts yet."
+msgstr ""
+
+#: settings/AccountsPage.qml:49
 #, fuzzy
 #| msgid "Logout"
 msgctxt "@action:button"
 msgid "Logout"
 msgstr "로그아웃"
 
-#: settings/AccountsPage.qml:54
+#: settings/AccountsPage.qml:60
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "Connect account"
@@ -970,12 +975,17 @@ msgctxt "@title"
 msgid "Add Account"
 msgstr "계정 연결"
 
-#: settings/AddAccountDialog.qml:24
+#: settings/AddAccountDialog.qml:34
 msgctxt "@label:textbox"
 msgid "Server URL"
 msgstr ""
 
-#: settings/AddAccountDialog.qml:35
+#: settings/AddAccountDialog.qml:44
+msgctxt "@info"
+msgid "Follow the instructions in you web browser."
+msgstr ""
+
+#: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
 msgid "Continue"
 msgstr ""
@@ -1166,7 +1176,7 @@ msgctxt "@info"
 msgid "The time control is Standard."
 msgstr ""
 
-#: tournament/event.cpp:166 tournament/event.cpp:175
+#: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
@@ -1464,19 +1474,43 @@ msgid "Saved 1 player."
 msgid_plural "Saved %1 players."
 msgstr[0] ""
 
-#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:540
+#: tournament/sync/syncengine.h:26
+#, kde-format
+msgctxt "@info:status"
+msgid "Offline"
+msgstr ""
+
+#: tournament/sync/syncengine.h:28
+#, kde-format
+msgctxt "@info:status"
+msgid "Connecting"
+msgstr ""
+
+#: tournament/sync/syncengine.h:30
+#, kde-format
+msgctxt "@info:status"
+msgid "Online"
+msgstr ""
+
+#: tournament/sync/syncengine.h:32
+#, kde-format
+msgctxt "@info:status"
+msgid "Warning"
+msgstr ""
+
+#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Buchholz of Opponents"
 msgstr ""
 
-#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:556
+#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:558
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
 msgstr ""
 
-#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:516
+#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:518
 #, kde-format
 msgctxt "Buchholz tiebreak"
 msgid "Buchholz"
@@ -1489,7 +1523,7 @@ msgid "Buchholz %1"
 msgid_plural "Buchholz %1"
 msgstr[0] ""
 
-#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:536
+#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:538
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Number of Games Won with Black (over the board)"
@@ -1501,32 +1535,32 @@ msgctxt "@info"
 msgid "Unsupported tiebreak"
 msgstr ""
 
-#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:520
+#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:522
 #, kde-format
 msgctxt "Number of Wins tiebreak"
 msgid "Number of Wins"
 msgstr ""
 
-#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:532
+#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:534
 #, kde-format
 msgctxt "Number of Games Played with Black (over the board) tiebreak"
 msgid "Number of Games Played with Black (over the board)"
 msgstr ""
 
 #: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
-#: tournament/tournament.cpp:512
+#: tournament/tournament.cpp:514
 #, kde-format
 msgctxt "Game points"
 msgid "Points"
 msgstr ""
 
-#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:544
+#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:546
 #, kde-format
 msgctxt "Progressive Scores tiebreak"
 msgid "Progressive"
 msgstr ""
 
-#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:552
+#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:554
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Rounds one Elected to Play"
@@ -1544,7 +1578,7 @@ msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
 msgstr ""
 
-#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:548
+#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:550
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
@@ -1557,7 +1591,7 @@ msgid "Sonneborn-Berger %1"
 msgid_plural "Sonneborn-Berger %1"
 msgstr[0] ""
 
-#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:527
+#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:529
 #, kde-format
 msgctxt ""
 "Number of Games Won (over the board) tiebreak. Different from the 'Number of "
@@ -1565,12 +1599,12 @@ msgctxt ""
 msgid "Number of Games Won (over the board)"
 msgstr ""
 
-#: tournament/tournament.cpp:1000
+#: tournament/tournament.cpp:1014
 #, kde-format
 msgid "An error ocurred while pairing the round: %1"
 msgstr ""
 
-#: tournament/tournament.cpp:1225
+#: tournament/tournament.cpp:1242
 #, fuzzy, kde-format
 #| msgid "Could not create temporary file."
 msgid "Couldn’t open file"

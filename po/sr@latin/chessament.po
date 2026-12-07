@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 01:00+0000\n"
+"POT-Creation-Date: 2026-12-07 00:56+0000\n"
 "PO-Revision-Date: 2026-11-15 10:40+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -23,7 +23,7 @@ msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
 msgstr "%1 · %2"
 
-#: controller.cpp:200
+#: controller.cpp:197
 #, kde-format
 msgid "Couldn’t export tournament."
 msgstr "Ne mogu da izvezem turnir."
@@ -936,12 +936,20 @@ msgctxt "@title:group"
 msgid "Accounts"
 msgstr "Nalozi"
 
-#: settings/AccountsPage.qml:43
+#: settings/AccountsPage.qml:27
+#, fuzzy
+#| msgctxt "@info:status"
+#| msgid "No arbiters yet."
+msgctxt "@info:status"
+msgid "No accounts yet."
+msgstr "Još nema sudija."
+
+#: settings/AccountsPage.qml:49
 msgctxt "@action:button"
 msgid "Logout"
 msgstr "Odjavi se"
 
-#: settings/AccountsPage.qml:54
+#: settings/AccountsPage.qml:60
 msgctxt "@action:button"
 msgid "Add Account"
 msgstr "Dodaj nalog"
@@ -951,12 +959,17 @@ msgctxt "@title"
 msgid "Add Account"
 msgstr "Dodavanje naloga"
 
-#: settings/AddAccountDialog.qml:24
+#: settings/AddAccountDialog.qml:34
 msgctxt "@label:textbox"
 msgid "Server URL"
 msgstr "URL servera"
 
-#: settings/AddAccountDialog.qml:35
+#: settings/AddAccountDialog.qml:44
+msgctxt "@info"
+msgid "Follow the instructions in you web browser."
+msgstr ""
+
+#: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
 msgid "Continue"
 msgstr "Nastavi"
@@ -1138,7 +1151,7 @@ msgctxt "@info"
 msgid "The time control is Standard."
 msgstr "Vremenska kontrola je standardna."
 
-#: tournament/event.cpp:166 tournament/event.cpp:175
+#: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
@@ -1442,13 +1455,37 @@ msgstr[1] "Sačuvana su %1 igrača."
 msgstr[2] "Sačuvano je %1 igrača."
 msgstr[3] "Sačuvan je jedan igrač."
 
-#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:540
+#: tournament/sync/syncengine.h:26
+#, kde-format
+msgctxt "@info:status"
+msgid "Offline"
+msgstr ""
+
+#: tournament/sync/syncengine.h:28
+#, kde-format
+msgctxt "@info:status"
+msgid "Connecting"
+msgstr ""
+
+#: tournament/sync/syncengine.h:30
+#, kde-format
+msgctxt "@info:status"
+msgid "Online"
+msgstr ""
+
+#: tournament/sync/syncengine.h:32
+#, kde-format
+msgctxt "@info:status"
+msgid "Warning"
+msgstr ""
+
+#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Buchholz of Opponents"
 msgstr "Prosečni Buholc protivnika"
 
-#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:556
+#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:558
 #, fuzzy, kde-format
 #| msgctxt "Tiebreak"
 #| msgid "Average Buchholz of Opponents"
@@ -1456,7 +1493,7 @@ msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
 msgstr "Prosečni Buholc protivnika"
 
-#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:516
+#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:518
 #, kde-format
 msgctxt "Buchholz tiebreak"
 msgid "Buchholz"
@@ -1472,7 +1509,7 @@ msgstr[1] "Buholc %1"
 msgstr[2] "Buholc %1"
 msgstr[3] "Buholc %1"
 
-#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:536
+#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:538
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Number of Games Won with Black (over the board)"
@@ -1484,32 +1521,32 @@ msgctxt "@info"
 msgid "Unsupported tiebreak"
 msgstr "Nepodržan dodatni kriterijum"
 
-#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:520
+#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:522
 #, kde-format
 msgctxt "Number of Wins tiebreak"
 msgid "Number of Wins"
 msgstr "Broj pobeda"
 
-#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:532
+#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:534
 #, kde-format
 msgctxt "Number of Games Played with Black (over the board) tiebreak"
 msgid "Number of Games Played with Black (over the board)"
 msgstr "Broj odigranih partija crnim figurama (za tablom)"
 
 #: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
-#: tournament/tournament.cpp:512
+#: tournament/tournament.cpp:514
 #, kde-format
 msgctxt "Game points"
 msgid "Points"
 msgstr "Poeni"
 
-#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:544
+#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:546
 #, kde-format
 msgctxt "Progressive Scores tiebreak"
 msgid "Progressive"
 msgstr "Progresivni"
 
-#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:552
+#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:554
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Rounds one Elected to Play"
@@ -1527,7 +1564,7 @@ msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
 msgstr "Nepodržana opcija dodatnog kriterijuma „%1“"
 
-#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:548
+#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:550
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
@@ -1543,7 +1580,7 @@ msgstr[1] "Soneborn-Berger %1"
 msgstr[2] "Soneborn-Berger %1"
 msgstr[3] "Soneborn-Berger %1"
 
-#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:527
+#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:529
 #, kde-format
 msgctxt ""
 "Number of Games Won (over the board) tiebreak. Different from the 'Number of "
@@ -1551,12 +1588,12 @@ msgctxt ""
 msgid "Number of Games Won (over the board)"
 msgstr "Broj dobijenih partija (za tablom)"
 
-#: tournament/tournament.cpp:1000
+#: tournament/tournament.cpp:1014
 #, kde-format
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Greška pri parovanju kola: %1"
 
-#: tournament/tournament.cpp:1225
+#: tournament/tournament.cpp:1242
 #, kde-format
 msgid "Couldn’t open file"
 msgstr "Ne mogu da otvorim fajl"
