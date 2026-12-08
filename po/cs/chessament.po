@@ -1439,15 +1439,13 @@ msgstr[2] "Uloženo %1 hráčů."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Odpojen"
 
 #: tournament/sync/syncengine.h:28
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Account"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr "Účet"
+msgstr "Navazuji spojení"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format

@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-24 23:08+0100\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-07 17:40+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.04.1\n"
 
 #: byesmodel.cpp:85
 #, kde-format
@@ -908,12 +908,9 @@ msgid "Accounts"
 msgstr "Accounts"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Nog geen scheidsrechters."
+msgstr "Nog geen accounts."
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -938,7 +935,7 @@ msgstr "URL van server"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Volg de instructies in uw webbrowser."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -1423,27 +1420,25 @@ msgstr[1] "%1 spelers opgeslagen."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Offline"
 
 #: tournament/sync/syncengine.h:28
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Connect Account"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr "Account verbinden"
+msgstr "Bezig met verbinden"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Waarschuwing"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format

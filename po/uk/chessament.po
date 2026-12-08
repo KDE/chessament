@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-23 09:46+0200\n"
+"PO-Revision-Date: 2026-12-07 08:15+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -937,12 +937,9 @@ msgid "Accounts"
 msgstr "Облікові записи"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Судей ще немає."
+msgstr "Ще немає облікових записів."
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -967,7 +964,7 @@ msgstr "Адреса сервера"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Виконайте настанови у вашій програмі для перегляду інтернету."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -1457,27 +1454,25 @@ msgstr[3] "Збережено дані гравця."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Поза мережею"
 
 #: tournament/sync/syncengine.h:28
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Connect Account"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr "З'єднати обліковий запис"
+msgstr "Встановлення з’єднання"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "У мережі"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Попередження"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format

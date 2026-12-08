@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-23 16:56+0300\n"
+"PO-Revision-Date: 2026-12-07 17:11+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -908,12 +908,9 @@ msgid "Accounts"
 msgstr "Hesaplar"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Henüz hakem yok"
+msgstr "Henüz hesap yok"
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -938,7 +935,7 @@ msgstr "Sunucu URL’si"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Web tarayıcınızdaki yönergeleri izleyin."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -1422,27 +1419,25 @@ msgstr[1] "%1 oyuncu kaydedildi."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Çevrim dışı"
 
 #: tournament/sync/syncengine.h:28
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Connect Account"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr "Hesap Bağla"
+msgstr "Bağlanıyor…"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "Çevrim içi"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Uyarı"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-23 07:49+0200\n"
+"PO-Revision-Date: 2026-12-07 07:43+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -937,12 +937,9 @@ msgid "Accounts"
 msgstr "Учётные записи"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Арбитров пока нет."
+msgstr "Учётных записей пока нет."
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -967,7 +964,7 @@ msgstr "Адрес сервера"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Следуйте инструкциям в браузере."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -1457,25 +1454,25 @@ msgstr[3] "Сохранён один игрок."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Не в сети"
 
 #: tournament/sync/syncengine.h:28
 #, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr ""
+msgstr "Подключение"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "В сети"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Предупреждение"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format

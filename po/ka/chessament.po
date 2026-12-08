@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-25 15:27+0100\n"
+"PO-Revision-Date: 2026-12-07 09:19+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -909,12 +909,9 @@ msgid "Accounts"
 msgstr "ანგარიშები"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "ჯერ არბიტრები არაა."
+msgstr "ჯერ ანგარიშები დამატებული არაა."
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -939,7 +936,7 @@ msgstr "სერვერის URL"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "მიჰყევით ინსტრუქციებს თქვენს ბრაუზერში."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -1422,27 +1419,25 @@ msgstr[1] "შენახულია %1 მოთამაშე."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "ხაზგარეშე"
 
 #: tournament/sync/syncengine.h:28
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Connect Account"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr "ანგარიშის დაკავშირება"
+msgstr "დაკავშირება"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "ხაზზე"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "გაფრთხილება"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format

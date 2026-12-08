@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-23 10:55+0100\n"
+"PO-Revision-Date: 2026-12-07 08:40+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -910,12 +910,9 @@ msgid "Accounts"
 msgstr "Comptes"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Encara no hi ha cap àrbitre."
+msgstr "Encara no hi ha cap compte."
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -940,7 +937,7 @@ msgstr "URL del servidor"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Seguiu les instruccions en el navegador web."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -1427,25 +1424,25 @@ msgstr[1] "S'han desat %1 jugadors."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Fora de línia"
 
 #: tournament/sync/syncengine.h:28
 #, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr ""
+msgstr "S'està connectant"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "En línia"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Avís"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format
