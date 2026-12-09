@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:56+0000\n"
-"PO-Revision-Date: 2026-11-23 13:31+0100\n"
+"PO-Revision-Date: 2026-12-08 01:06+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -925,12 +925,9 @@ msgid "Accounts"
 msgstr "Účty"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Zatím není žádný rozhodčí."
+msgstr "Zatím žádné účty."
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -955,7 +952,7 @@ msgstr "URL serveru"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Postupujte podle pokynů zobrazených ve vašem webovém prohlížeči."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -1445,19 +1442,19 @@ msgstr "Odpojen"
 #, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr "Navazuji spojení"
+msgstr "Připojování"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Varování"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format
