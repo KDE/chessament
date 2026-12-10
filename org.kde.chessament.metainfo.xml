@@ -219,6 +219,7 @@
         <p>This release fixes some issues importing certain rating lists and opening the handbook inside a Flatpak.</p>
         <p xml:lang="ca">Aquest llançament corregeix alguns problemes en importar certes llistes de puntuació i obrir el manual dins d'un Flatpak.</p>
         <p xml:lang="cs">Tato verze opravuje některé problémy s importem určitých žebříčků a s otevíráním příručky v rámci Flatpaku.</p>
+        <p xml:lang="it">Questo rilascio corregge alcuni problemi di importazione di determinati elenchi e di apertura del manuale all'interno di un file Flatpak.</p>
         <p xml:lang="ka">ამ გამოცემაში გასწორდა ზოგიერთი რეიტინგის სიების შემოტანისა და წიგნის Flatpak-ში გახსნის შეცდომა.</p>
         <p xml:lang="nl">Deze uitgave lost enkele problemen op bij het importeren van bepaalde beoordelingslijsten en het openen van het handboek binnen een Flatpak.</p>
         <p xml:lang="pt-BR">Esta versão corrige alguns problemas na importação de determinadas listas de classificação e na abertura do manual dentro de um Flatpak.</p>
