@@ -226,6 +226,10 @@
         <p xml:lang="pt-BR">Esta versão corrige alguns problemas na importação de determinadas listas de classificação e na abertura do manual dentro de um Flatpak.</p>
         <p xml:lang="ru">В этом выпуске исправлены ошибки импорта некоторых списков рейтингов и открытия руководства пользователя в пакете Flatpak.</p>
         <p xml:lang="sl">Ta izdaja odpravlja nekatere težave pri uvozu določenih seznamov ocen in odpiranju priročnika znotraj okolja Flatpak.</p>
+        <p xml:lang="sr">Ово издање исправља неке проблеме при увозу појединих спискова рејтинга и отварању приручника унутар флатпака.</p>
+        <p xml:lang="sr-Latn">Ovo izdanje ispravlja neke probleme pri uvozu pojedinih spiskova rejtinga i otvaranju priručnika unutar Flatpaka.</p>
+        <p xml:lang="sr-ijekavian">Ово издање исправља неке проблеме при увозу појединих спискова рејтинга и отварању приручника унутар флатпака.</p>
+        <p xml:lang="sr-ijekavianlatin">Ovo izdanje ispravlja neke probleme pri uvozu pojedinih spiskova rejtinga i otvaranju priručnika unutar Flatpaka.</p>
         <p xml:lang="tr">Bu yayım, belirli derecelendirme listelerini içe aktarırken ve el kitabını Flatpak içinde açarken bazı sorunları giderir.</p>
         <p xml:lang="uk">У цьому випуску виправлено деякі проблеми з імпортом певних списків рейтингів та відкриттям довідника у Flatpak.</p>
       </description>
