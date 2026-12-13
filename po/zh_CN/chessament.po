@@ -890,12 +890,9 @@ msgid "Accounts"
 msgstr ""
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No standings yet"
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "暂无排名"
+msgstr ""
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"

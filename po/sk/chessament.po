@@ -659,6 +659,8 @@ msgid ""
 "Retire players that have forfeited the previous round before pairing this "
 "round"
 msgstr ""
+"Pred párovaním tohto kola vyradiť hráčov, ktorí v predchádzajúcom kole "
+"prehrali kontumačne"
 
 #: qml/player/PlayerDetails.qml:17
 msgctxt "@title:window"
@@ -920,12 +922,9 @@ msgid "Accounts"
 msgstr "Kontá"
 
 #: settings/AccountsPage.qml:27
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Zatiaľ žiadni rozhodcovia."
+msgstr "Zatiaľ žiadne účty."
 
 #: settings/AccountsPage.qml:49
 msgctxt "@action:button"
@@ -950,7 +949,7 @@ msgstr "URL servera"
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Postupujte podľa pokynov vo webovom prehliadači."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
@@ -993,12 +992,9 @@ msgid "Select file"
 msgstr "Vybrať súbor"
 
 #: settings/AddRatingListDialog.qml:112
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "File format not supported."
 msgctxt "@info"
 msgid "File not supported."
-msgstr "Nepodporovaný formát súboru."
+msgstr "Súbor nie je podporovaný."
 
 #: settings/AddRatingListDialog.qml:117
 msgctxt "@label:listbox"
@@ -1440,25 +1436,25 @@ msgstr[2] "Uložených %1 hráčov."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Offline"
 
 #: tournament/sync/syncengine.h:28
 #, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr ""
+msgstr "Pripája sa"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "Pripojený"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Upozornenie"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
 #, kde-format
@@ -1467,12 +1463,10 @@ msgid "Average Buchholz of Opponents"
 msgstr "Priemerný Buchholz súperov"
 
 #: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:558
-#, fuzzy, kde-format
-#| msgctxt "Tiebreak"
-#| msgid "Average Buchholz of Opponents"
+#, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
-msgstr "Priemerný Buchholz súperov"
+msgstr "Priemerný rating súperov"
 
 #: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:518
 #, kde-format
