@@ -48,6 +48,8 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         Layout.topMargin: Kirigami.Units.largeSpacing
 
         FormCard.FormSpinBoxDelegate {
@@ -89,6 +91,8 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         Layout.topMargin: Kirigami.Units.largeSpacing
 
         FormCard.FormTextDelegate {

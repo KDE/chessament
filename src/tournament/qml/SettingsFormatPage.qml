@@ -23,6 +23,8 @@ FormCard.FormCardPage {
         title: KI18n.i18nc("@title:group", "Format")
     }
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormTextDelegate {
             text: KI18n.i18n("Swiss system")
         }
@@ -63,6 +65,8 @@ FormCard.FormCardPage {
         ]
     }
     FormCard.FormCard {
+        autoSeparators: true
+
         Repeater {
             id: timeControlRepeater
 
@@ -77,8 +81,6 @@ FormCard.FormCardPage {
                 count: timeControlRepeater.count
             }
         }
-
-        FormCard.FormDelegateSeparator {}
 
         FormCard.FormTextDelegate {
             text: timeControl.format
@@ -105,6 +107,8 @@ FormCard.FormCardPage {
         ]
     }
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormPlaceholderMessageDelegate {
             text: KI18n.i18nc("@info:status", "No tiebreaks set up yet.")
             icon.name: "view-list-details-symbolic"

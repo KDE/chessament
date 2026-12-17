@@ -23,6 +23,8 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormPlaceholderMessageDelegate {
             text: KI18n.i18nc("@info:status", "No rating lists yet.")
             icon.name: "view-list-details-symbolic"
@@ -36,13 +38,13 @@ FormCard.FormCardPage {
                 id: listsModel
             }
 
-            delegate: FormTextDelegate {
+            delegate: FormCard.FormTextDelegate {
                 id: listDelegate
 
                 required property string name
                 required property int row
 
-                text: name
+                text: listDelegate.name
                 trailing: Controls.Button {
                     text: KI18n.i18nc("@action:button", "Delete Rating List")
                     icon.name: "list-remove-symbolic"
@@ -62,8 +64,6 @@ FormCard.FormCardPage {
                 }
             }
         }
-
-        FormCard.FormDelegateSeparator {}
 
         FormCard.FormButtonDelegate {
             text: KI18n.i18nc("@action:button", "Add rating list")

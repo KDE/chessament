@@ -14,6 +14,8 @@ FormCard.FormCardPage {
         title: "Cloud"
     }
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormSwitchDelegate {
             text: "Sync tournament to server"
             checked: Controller.event.syncEnabled

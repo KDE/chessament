@@ -33,6 +33,8 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormRadioDelegate {
             text: KI18n.i18nc("@option:radio", "Use 1-2-3 keys")
             checked: Config.resultEntry === 0

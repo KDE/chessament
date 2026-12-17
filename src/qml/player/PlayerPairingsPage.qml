@@ -92,6 +92,8 @@ FormCard.FormCardPage {
         title: KI18n.i18nc("@title:group", "Pairings")
     }
     FormCard.FormCard {
+        autoSeparators: true
+
         Repeater {
             id: repeater
 

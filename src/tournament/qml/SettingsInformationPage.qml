@@ -22,6 +22,8 @@ FormCard.FormCardPage {
         title: KI18n.i18nc("@title:group", "Basic details")
     }
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormTextFieldDelegate {
             id: name
             label: KI18n.i18nc("@label:textbox", "Tournament name")
@@ -60,6 +62,8 @@ FormCard.FormCardPage {
         ]
     }
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormPlaceholderMessageDelegate {
             text: KI18n.i18nc("@info:status", "No arbiters yet.")
             icon.name: "view-list-details-symbolic"

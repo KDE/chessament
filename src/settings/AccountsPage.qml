@@ -23,6 +23,8 @@ FormCard.FormCardPage {
     }
 
     FormCard.FormCard {
+        autoSeparators: true
+
         FormCard.FormPlaceholderMessageDelegate {
             text: KI18n.i18nc("@info:status", "No accounts yet.")
             icon.name: "system-users-symbolic"
@@ -52,8 +54,6 @@ FormCard.FormCardPage {
                 }
             }
         }
-
-        FormCard.FormDelegateSeparator {}
 
         FormCard.FormButtonDelegate {
             icon.name: "list-add-user-symbolic"
