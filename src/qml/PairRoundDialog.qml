@@ -16,7 +16,7 @@ FormCard.FormCardDialog {
     id: root
 
     readonly property list<Player> byes: Controller.tournament.voluntaryByes(Controller.tournament.currentRound + 1)
-    readonly property list<Player> forfeits: Controller.tournament.forfeits(Controller.tournament.currentRound)
+    readonly property list<Player> forfeits: Controller.tournament.currentRound > 0 ? Controller.tournament.forfeits(Controller.tournament.currentRound) : []
     readonly property list<Player> unpaired: retirePlayers.checked ? byes.concat(forfeits) : byes
     readonly property string players: "\n<ul>" + unpaired.map(p => "<li>" + p.safeName() + "</li>").join("\n") + "</ul>"
 
