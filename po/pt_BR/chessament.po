@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
+"POT-Creation-Date: 2026-12-23 01:01+0000\n"
 "PO-Revision-Date: 2026-12-07 10:30-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -277,7 +277,7 @@ msgctxt "@label:textbox"
 msgid "Birth date"
 msgstr "Data de nascimento"
 
-#: qml/AddPlayerDialog.qml:128 tournament/qml/SettingsInformationPage.qml:44
+#: qml/AddPlayerDialog.qml:128 tournament/qml/SettingsInformationPage.qml:46
 msgctxt "@label:textbox"
 msgid "Federation"
 msgstr "Federação"
@@ -687,12 +687,12 @@ msgid "Available"
 msgstr "Disponível"
 
 #: qml/player/PlayerPairingsPage.qml:92
-#: tournament/qml/SettingsFormatPage.qml:45
+#: tournament/qml/SettingsFormatPage.qml:47
 msgctxt "@title:group"
 msgid "Pairings"
 msgstr "Pares"
 
-#: qml/player/PlayerPairingsPage.qml:117
+#: qml/player/PlayerPairingsPage.qml:119
 msgctxt "@info:label"
 msgid "Round %1"
 msgid_plural "Round %1"
@@ -773,32 +773,32 @@ msgctxt "@item Game result"
 msgid "Lost"
 msgstr "Derrota"
 
-#: qml/RatingCalculator.qml:55
+#: qml/RatingCalculator.qml:57
 msgctxt "@label:spinbox"
 msgid "Player’s rating:"
 msgstr "Classificação do jogador:"
 
-#: qml/RatingCalculator.qml:64
+#: qml/RatingCalculator.qml:66
 msgctxt "@label:spinbox"
 msgid "Opponent’s rating:"
 msgstr "Classificação do adversário:"
 
-#: qml/RatingCalculator.qml:73
+#: qml/RatingCalculator.qml:75
 msgctxt "@label:spinbox"
 msgid "K factor:"
 msgstr "Fator K:"
 
-#: qml/RatingCalculator.qml:95
+#: qml/RatingCalculator.qml:99
 msgctxt "@label"
 msgid "Rating variation:"
 msgstr "Variação da classificação:"
 
-#: qml/RatingCalculator.qml:107
+#: qml/RatingCalculator.qml:111
 msgctxt "@label"
 msgid "Expected score:"
 msgstr "Pontuação esperada:"
 
-#: qml/RatingCalculator.qml:112
+#: qml/RatingCalculator.qml:116
 msgctxt "@label"
 msgid "Rating difference:"
 msgstr "Diferença de classificação:"
@@ -908,12 +908,12 @@ msgctxt "@title:group"
 msgid "Accounts"
 msgstr "Contas"
 
-#: settings/AccountsPage.qml:27
+#: settings/AccountsPage.qml:29
 msgctxt "@info:status"
 msgid "No accounts yet."
 msgstr "Nenhuma conta ainda."
 
-#: settings/AccountsPage.qml:49
+#: settings/AccountsPage.qml:51
 msgctxt "@action:button"
 msgid "Logout"
 msgstr "Sair"
@@ -1058,12 +1058,12 @@ msgctxt "@title:group"
 msgid "Result Entry"
 msgstr "Entrada do resultado"
 
-#: settings/GeneralPage.qml:37
+#: settings/GeneralPage.qml:39
 msgctxt "@option:radio"
 msgid "Use 1-2-3 keys"
 msgstr "Usar chaves 1-2-3"
 
-#: settings/GeneralPage.qml:48
+#: settings/GeneralPage.qml:50
 msgctxt "@option:radio"
 msgid "Use 1-5-0 keys"
 msgstr "Usar chaves 1-5-0"
@@ -1073,17 +1073,17 @@ msgctxt "@title"
 msgid "Rating Lists"
 msgstr "Listas de classificação"
 
-#: settings/RatingListsPage.qml:27
+#: settings/RatingListsPage.qml:29
 msgctxt "@info:status"
 msgid "No rating lists yet."
 msgstr "Nenhuma lista classificação ainda."
 
-#: settings/RatingListsPage.qml:47
+#: settings/RatingListsPage.qml:49
 msgctxt "@action:button"
 msgid "Delete Rating List"
 msgstr "Excluir lista de classificação"
 
-#: settings/RatingListsPage.qml:59
+#: settings/RatingListsPage.qml:61
 msgctxt "@action:button"
 msgid "Delete rating list"
 msgstr "Excluir lista de classificação"
@@ -1262,43 +1262,43 @@ msgctxt "@title:group"
 msgid "Format"
 msgstr "Formato"
 
-#: tournament/qml/SettingsFormatPage.qml:27
+#: tournament/qml/SettingsFormatPage.qml:29
 msgid "Swiss system"
 msgstr "Sistema suíço"
 
-#: tournament/qml/SettingsFormatPage.qml:31
+#: tournament/qml/SettingsFormatPage.qml:33
 msgid "Rounds"
 msgstr "Rodadas"
 
-#: tournament/qml/SettingsFormatPage.qml:49
+#: tournament/qml/SettingsFormatPage.qml:51
 msgid "Pairing engine"
 msgstr "Motor de pareamento"
 
-#: tournament/qml/SettingsFormatPage.qml:50
+#: tournament/qml/SettingsFormatPage.qml:52
 msgid "bbpPairings"
 msgstr "bbpPairings"
 
-#: tournament/qml/SettingsFormatPage.qml:56
+#: tournament/qml/SettingsFormatPage.qml:58
 msgctxt "@title:group"
 msgid "Time Control"
 msgstr "Controle do tempo"
 
-#: tournament/qml/SettingsFormatPage.qml:60
+#: tournament/qml/SettingsFormatPage.qml:62
 msgctxt "@action:button Add time control period"
 msgid "Add Period"
 msgstr "Adicionar período"
 
-#: tournament/qml/SettingsFormatPage.qml:89
+#: tournament/qml/SettingsFormatPage.qml:91
 msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "Desempates"
 
-#: tournament/qml/SettingsFormatPage.qml:92
+#: tournament/qml/SettingsFormatPage.qml:94
 msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Adicionar desempate"
 
-#: tournament/qml/SettingsFormatPage.qml:109
+#: tournament/qml/SettingsFormatPage.qml:113
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
 msgstr "Nenhum desempate configurado ainda."
@@ -1313,27 +1313,27 @@ msgctxt "@title:group"
 msgid "Basic details"
 msgstr "Detalhes básicos"
 
-#: tournament/qml/SettingsInformationPage.qml:27
+#: tournament/qml/SettingsInformationPage.qml:29
 msgctxt "@label:textbox"
 msgid "Tournament name"
 msgstr "Nome do torneio"
 
-#: tournament/qml/SettingsInformationPage.qml:35
+#: tournament/qml/SettingsInformationPage.qml:37
 msgctxt "@label:textbox"
 msgid "Location"
 msgstr "Localização"
 
-#: tournament/qml/SettingsInformationPage.qml:53
+#: tournament/qml/SettingsInformationPage.qml:55
 msgctxt "@title:group"
 msgid "Arbiters"
 msgstr "Árbitros"
 
-#: tournament/qml/SettingsInformationPage.qml:57
+#: tournament/qml/SettingsInformationPage.qml:59
 msgctxt "@action:button"
 msgid "Add Arbiter"
 msgstr "Adicionar árbitro"
 
-#: tournament/qml/SettingsInformationPage.qml:64
+#: tournament/qml/SettingsInformationPage.qml:68
 msgctxt "@info:status"
 msgid "No arbiters yet."
 msgstr "Nenhum árbitro ainda."

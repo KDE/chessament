@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 00:56+0000\n"
+"POT-Creation-Date: 2026-12-23 01:01+0000\n"
 "PO-Revision-Date: 2026-12-10 09:46+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -289,7 +289,7 @@ msgctxt "@label:textbox"
 msgid "Birth date"
 msgstr "تاريخ الميلاد"
 
-#: qml/AddPlayerDialog.qml:128 tournament/qml/SettingsInformationPage.qml:44
+#: qml/AddPlayerDialog.qml:128 tournament/qml/SettingsInformationPage.qml:46
 msgctxt "@label:textbox"
 msgid "Federation"
 msgstr "اتحاد"
@@ -726,12 +726,12 @@ msgid "Available"
 msgstr "متوفّرة"
 
 #: qml/player/PlayerPairingsPage.qml:92
-#: tournament/qml/SettingsFormatPage.qml:45
+#: tournament/qml/SettingsFormatPage.qml:47
 msgctxt "@title:group"
 msgid "Pairings"
 msgstr "الإقرانات"
 
-#: qml/player/PlayerPairingsPage.qml:117
+#: qml/player/PlayerPairingsPage.qml:119
 msgctxt "@info:label"
 msgid "Round %1"
 msgid_plural "Round %1"
@@ -824,32 +824,32 @@ msgctxt "@item Game result"
 msgid "Lost"
 msgstr "خسارة"
 
-#: qml/RatingCalculator.qml:55
+#: qml/RatingCalculator.qml:57
 msgctxt "@label:spinbox"
 msgid "Player’s rating:"
 msgstr "تصنيف اللاعب:"
 
-#: qml/RatingCalculator.qml:64
+#: qml/RatingCalculator.qml:66
 msgctxt "@label:spinbox"
 msgid "Opponent’s rating:"
 msgstr "تصنيف المنافس:"
 
-#: qml/RatingCalculator.qml:73
+#: qml/RatingCalculator.qml:75
 msgctxt "@label:spinbox"
 msgid "K factor:"
 msgstr "معامل K:"
 
-#: qml/RatingCalculator.qml:95
+#: qml/RatingCalculator.qml:99
 msgctxt "@label"
 msgid "Rating variation:"
 msgstr "تغير التصنيف:"
 
-#: qml/RatingCalculator.qml:107
+#: qml/RatingCalculator.qml:111
 msgctxt "@label"
 msgid "Expected score:"
 msgstr "النتيجة المتوقعة:"
 
-#: qml/RatingCalculator.qml:112
+#: qml/RatingCalculator.qml:116
 msgctxt "@label"
 msgid "Rating difference:"
 msgstr "فرق التصنيف:"
@@ -962,12 +962,12 @@ msgctxt "@title:group"
 msgid "Accounts"
 msgstr "الحسابات"
 
-#: settings/AccountsPage.qml:27
+#: settings/AccountsPage.qml:29
 msgctxt "@info:status"
 msgid "No accounts yet."
 msgstr "لا يوجد حسابات بعد."
 
-#: settings/AccountsPage.qml:49
+#: settings/AccountsPage.qml:51
 msgctxt "@action:button"
 msgid "Logout"
 msgstr "اخرج"
@@ -1112,12 +1112,12 @@ msgctxt "@title:group"
 msgid "Result Entry"
 msgstr "إدخال النتيجة"
 
-#: settings/GeneralPage.qml:37
+#: settings/GeneralPage.qml:39
 msgctxt "@option:radio"
 msgid "Use 1-2-3 keys"
 msgstr "استخدم المفاتيح 1-2-3"
 
-#: settings/GeneralPage.qml:48
+#: settings/GeneralPage.qml:50
 msgctxt "@option:radio"
 msgid "Use 1-5-0 keys"
 msgstr "استخدم المفاتيح 1-5-0"
@@ -1127,17 +1127,17 @@ msgctxt "@title"
 msgid "Rating Lists"
 msgstr "قائة التقييم"
 
-#: settings/RatingListsPage.qml:27
+#: settings/RatingListsPage.qml:29
 msgctxt "@info:status"
 msgid "No rating lists yet."
 msgstr "لا يوجد قائمة تقييم حتى الآن"
 
-#: settings/RatingListsPage.qml:47
+#: settings/RatingListsPage.qml:49
 msgctxt "@action:button"
 msgid "Delete Rating List"
 msgstr "احذف قائمة التقييم"
 
-#: settings/RatingListsPage.qml:59
+#: settings/RatingListsPage.qml:61
 msgctxt "@action:button"
 msgid "Delete rating list"
 msgstr "احذف قائمة التقييم"
@@ -1319,43 +1319,43 @@ msgctxt "@title:group"
 msgid "Format"
 msgstr "التّنسيق"
 
-#: tournament/qml/SettingsFormatPage.qml:27
+#: tournament/qml/SettingsFormatPage.qml:29
 msgid "Swiss system"
 msgstr "النظام السويسري"
 
-#: tournament/qml/SettingsFormatPage.qml:31
+#: tournament/qml/SettingsFormatPage.qml:33
 msgid "Rounds"
 msgstr "الجولات"
 
-#: tournament/qml/SettingsFormatPage.qml:49
+#: tournament/qml/SettingsFormatPage.qml:51
 msgid "Pairing engine"
 msgstr "محرّك الإقران"
 
-#: tournament/qml/SettingsFormatPage.qml:50
+#: tournament/qml/SettingsFormatPage.qml:52
 msgid "bbpPairings"
 msgstr "bbpPairings"
 
-#: tournament/qml/SettingsFormatPage.qml:56
+#: tournament/qml/SettingsFormatPage.qml:58
 msgctxt "@title:group"
 msgid "Time Control"
 msgstr "ضبط الوقت"
 
-#: tournament/qml/SettingsFormatPage.qml:60
+#: tournament/qml/SettingsFormatPage.qml:62
 msgctxt "@action:button Add time control period"
 msgid "Add Period"
 msgstr "أضف فترة"
 
-#: tournament/qml/SettingsFormatPage.qml:89
+#: tournament/qml/SettingsFormatPage.qml:91
 msgctxt "@title:group"
 msgid "Tiebreaks"
 msgstr "كسور التعادل"
 
-#: tournament/qml/SettingsFormatPage.qml:92
+#: tournament/qml/SettingsFormatPage.qml:94
 msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "أضف كسر التعادل"
 
-#: tournament/qml/SettingsFormatPage.qml:109
+#: tournament/qml/SettingsFormatPage.qml:113
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
 msgstr "لم تُضبط أي فاصلات بعد."
@@ -1370,27 +1370,27 @@ msgctxt "@title:group"
 msgid "Basic details"
 msgstr "تفاصيل أساسية"
 
-#: tournament/qml/SettingsInformationPage.qml:27
+#: tournament/qml/SettingsInformationPage.qml:29
 msgctxt "@label:textbox"
 msgid "Tournament name"
 msgstr "اسم البطولة"
 
-#: tournament/qml/SettingsInformationPage.qml:35
+#: tournament/qml/SettingsInformationPage.qml:37
 msgctxt "@label:textbox"
 msgid "Location"
 msgstr "الموقع"
 
-#: tournament/qml/SettingsInformationPage.qml:53
+#: tournament/qml/SettingsInformationPage.qml:55
 msgctxt "@title:group"
 msgid "Arbiters"
 msgstr "المحكمون"
 
-#: tournament/qml/SettingsInformationPage.qml:57
+#: tournament/qml/SettingsInformationPage.qml:59
 msgctxt "@action:button"
 msgid "Add Arbiter"
 msgstr "أضف محكم"
 
-#: tournament/qml/SettingsInformationPage.qml:64
+#: tournament/qml/SettingsInformationPage.qml:68
 msgctxt "@info:status"
 msgid "No arbiters yet."
 msgstr "لا يوجد محكمون بعد."
