@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-24 00:55+0000\n"
 "PO-Revision-Date: 2026-12-07 07:43+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -135,7 +135,7 @@ msgctxt "@info:shell"
 msgid "Error: Can’t open more than one event"
 msgstr "Ошибка: нельзя открыть более одного события"
 
-#: pairingmodel.cpp:108
+#: pairingmodel.cpp:108 tournament/listing.cpp:57
 #, kde-format
 msgctxt "@title:column Board Number"
 msgid "Board"
@@ -147,19 +147,19 @@ msgctxt "@title:column White Player Starting Rank Number"
 msgid "№"
 msgstr "№"
 
-#: pairingmodel.cpp:112
+#: pairingmodel.cpp:112 tournament/listing.cpp:63
 #, kde-format
 msgctxt "@title:column Name of the White Player"
 msgid "White Player"
 msgstr "Белые"
 
-#: pairingmodel.cpp:114
+#: pairingmodel.cpp:114 tournament/listing.cpp:66
 #, kde-format
 msgctxt "@title:column Game Result"
 msgid "Result"
 msgstr "Результат"
 
-#: pairingmodel.cpp:116
+#: pairingmodel.cpp:116 tournament/listing.cpp:69
 #, kde-format
 msgctxt "@title:column Name of the Black Player"
 msgid "Black Player"
@@ -177,61 +177,61 @@ msgctxt "@title:column Player Starting Rank Number"
 msgid "№"
 msgstr "№"
 
-#: playersmodel.cpp:220 standingsmodel.cpp:96
+#: playersmodel.cpp:220 standingsmodel.cpp:96 tournament/listing.cpp:25
 #, kde-format
 msgctxt "@title:column Player Title"
 msgid "Title"
 msgstr "Звание"
 
-#: playersmodel.cpp:222 standingsmodel.cpp:98
+#: playersmodel.cpp:222 standingsmodel.cpp:98 tournament/listing.cpp:28
 #, kde-format
 msgctxt "@title:column Player Name"
 msgid "Name"
 msgstr "Имя"
 
-#: playersmodel.cpp:224
+#: playersmodel.cpp:224 tournament/listing.cpp:31
 #, kde-format
 msgctxt "@title:column Player Rating"
 msgid "Rating"
 msgstr "Рейтинг"
 
-#: playersmodel.cpp:226
+#: playersmodel.cpp:226 tournament/listing.cpp:34
 #, kde-format
 msgctxt "@title:column Player National Rating"
 msgid "National Rating"
 msgstr "Национальный рейтинг"
 
-#: playersmodel.cpp:228
+#: playersmodel.cpp:228 tournament/listing.cpp:37
 #, kde-format
 msgctxt "@title:column"
 msgid "Player ID"
 msgstr "Идентификатор игрока"
 
-#: playersmodel.cpp:230
+#: playersmodel.cpp:230 tournament/listing.cpp:40
 #, kde-format
 msgctxt "@title:column Player National ID"
 msgid "National ID"
 msgstr "Национальный идентификатор"
 
-#: playersmodel.cpp:232
+#: playersmodel.cpp:232 tournament/listing.cpp:43
 #, kde-format
 msgctxt "@title:column"
 msgid "Birth date"
 msgstr "Дата рождения"
 
-#: playersmodel.cpp:234
+#: playersmodel.cpp:234 tournament/listing.cpp:46
 #, kde-format
 msgctxt "@title:column Player Federation"
 msgid "Federation"
 msgstr "Федерация"
 
-#: playersmodel.cpp:236
+#: playersmodel.cpp:236 tournament/listing.cpp:49
 #, kde-format
 msgctxt "@title:column Player Origin"
 msgid "Origin"
 msgstr "Клуб/город"
 
-#: playersmodel.cpp:238
+#: playersmodel.cpp:238 tournament/listing.cpp:52
 #, kde-format
 msgctxt "@title:column Player Gender"
 msgid "Gender"
@@ -834,15 +834,18 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr "Другие"
 
-#: qml/Sidebar.qml:50
+#: qml/Sidebar.qml:50 tournament/listing.cpp:110
+#, kde-format
 msgid "Players"
 msgstr "Игроки"
 
-#: qml/Sidebar.qml:58
+#: qml/Sidebar.qml:58 tournament/listing.cpp:113
+#, kde-format
 msgid "Pairings"
 msgstr "Пары"
 
-#: qml/Sidebar.qml:66
+#: qml/Sidebar.qml:66 tournament/listing.cpp:116
+#, kde-format
 msgid "Standings"
 msgstr "Турнирная таблица"
 
@@ -1121,7 +1124,7 @@ msgctxt "@action:button"
 msgid "Add rating list"
 msgstr "Добавить список рейтингов"
 
-#: standingsmodel.cpp:92
+#: standingsmodel.cpp:92 tournament/listing.cpp:77
 #, kde-format
 msgctxt "@title:column Player Ranking"
 msgid "Rank"
@@ -1165,6 +1168,15 @@ msgstr "Китайский Тайбэй"
 msgctxt "FIDE Federation"
 msgid "Wales"
 msgstr "Уэльс"
+
+#: tournament/listing.cpp:22 tournament/listing.cpp:60
+#: tournament/listing.cpp:72
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Starting Rank"
+msgctxt "@title:column Player's Starting Rank"
+msgid "Starting Rank"
+msgstr "Стартовый номер"
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, kde-format
@@ -1252,6 +1264,34 @@ msgctxt "@title:window"
 msgid "Add Tiebreak"
 msgstr "Добавление дополнительного показателя"
 
+#: tournament/qml/CustomizeListingPage.qml:24
+msgctxt "@title"
+msgid "Customize Listing"
+msgstr ""
+
+#: tournament/qml/CustomizeListingPage.qml:30
+#, fuzzy
+#| msgctxt "@title:column Player Name"
+#| msgid "Name"
+msgctxt "@label Listing's Name"
+msgid "Name"
+msgstr "Имя"
+
+#: tournament/qml/CustomizeListingPage.qml:37
+msgctxt "@title Listing's Columns"
+msgid "Columns"
+msgstr ""
+
+#: tournament/qml/CustomizeListingPage.qml:56
+msgctxt "@action:button"
+msgid "Hide Column"
+msgstr ""
+
+#: tournament/qml/CustomizeListingPage.qml:56
+msgctxt "@action:button"
+msgid "Show Column"
+msgstr ""
+
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
 msgid "Calendar"
@@ -1280,6 +1320,14 @@ msgstr "Формат"
 msgctxt "@action:button"
 msgid "Calendar"
 msgstr "Календарь"
+
+#: tournament/qml/SettingsDialog.qml:52
+#, fuzzy
+#| msgctxt "@action:button"
+#| msgid "Settings"
+msgctxt "@action:button"
+msgid "Listings"
+msgstr "Настройка"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1366,6 +1414,14 @@ msgstr "Добавить арбитра"
 msgctxt "@info:status"
 msgid "No arbiters yet."
 msgstr "Арбитров пока нет."
+
+#: tournament/qml/SettingsListingsPage.qml:20
+#: tournament/qml/SettingsListingsPage.qml:23
+#, fuzzy
+#| msgid "Pairings"
+msgctxt "@title Tournament Listings"
+msgid "Listings"
+msgstr "Пары"
 
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
@@ -1474,19 +1530,19 @@ msgctxt "@info:status"
 msgid "Warning"
 msgstr "Предупреждение"
 
-#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
+#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:544
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Buchholz of Opponents"
 msgstr "Средний коэффициент Бухгольца соперников"
 
-#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:558
+#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:560
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
 msgstr "Средний рейтинг соперников"
 
-#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:518
+#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:520
 #, kde-format
 msgctxt "Buchholz tiebreak"
 msgid "Buchholz"
@@ -1502,7 +1558,7 @@ msgstr[1] "Бухгольц %1"
 msgstr[2] "Бухгольц %1"
 msgstr[3] "Бухгольц %1"
 
-#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:538
+#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:540
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Number of Games Won with Black (over the board)"
@@ -1514,32 +1570,32 @@ msgctxt "@info"
 msgid "Unsupported tiebreak"
 msgstr "Неподдерживаемый дополнительный показатель"
 
-#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:522
+#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:524
 #, kde-format
 msgctxt "Number of Wins tiebreak"
 msgid "Number of Wins"
 msgstr "Число побед"
 
-#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:534
+#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:536
 #, kde-format
 msgctxt "Number of Games Played with Black (over the board) tiebreak"
 msgid "Number of Games Played with Black (over the board)"
 msgstr "Число партий, сыгранных чёрными (за доской)"
 
 #: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
-#: tournament/tournament.cpp:514
+#: tournament/tournament.cpp:516
 #, kde-format
 msgctxt "Game points"
 msgid "Points"
 msgstr "Очки"
 
-#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:546
+#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:548
 #, kde-format
 msgctxt "Progressive Scores tiebreak"
 msgid "Progressive"
 msgstr "Прогресс"
 
-#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:554
+#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:556
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Rounds one Elected to Play"
@@ -1557,7 +1613,7 @@ msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
 msgstr "Неподдерживаемый параметр дополнительного показателя «%1»"
 
-#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:550
+#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:552
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
@@ -1573,7 +1629,7 @@ msgstr[1] "Зоннеборн — Бергер %1"
 msgstr[2] "Зоннеборн — Бергер %1"
 msgstr[3] "Зоннеборн — Бергер %1"
 
-#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:529
+#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:531
 #, kde-format
 msgctxt ""
 "Number of Games Won (over the board) tiebreak. Different from the 'Number of "
@@ -1581,12 +1637,12 @@ msgctxt ""
 msgid "Number of Games Won (over the board)"
 msgstr "Число выигранных партий (за доской)"
 
-#: tournament/tournament.cpp:1014
+#: tournament/tournament.cpp:1016
 #, kde-format
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Ошибка жеребьёвки тура: %1"
 
-#: tournament/tournament.cpp:1242
+#: tournament/tournament.cpp:1258
 #, kde-format
 msgid "Couldn’t open file"
 msgstr "Не удалось открыть файл"

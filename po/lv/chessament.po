@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 01:01+0000\n"
+"POT-Creation-Date: 2026-12-24 00:55+0000\n"
 "PO-Revision-Date: 2025-11-09 11:05+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -139,7 +139,7 @@ msgctxt "@info:shell"
 msgid "Error: Can’t open more than one event"
 msgstr ""
 
-#: pairingmodel.cpp:108
+#: pairingmodel.cpp:108 tournament/listing.cpp:57
 #, kde-format
 msgctxt "@title:column Board Number"
 msgid "Board"
@@ -151,19 +151,19 @@ msgctxt "@title:column White Player Starting Rank Number"
 msgid "№"
 msgstr "Nr."
 
-#: pairingmodel.cpp:112
+#: pairingmodel.cpp:112 tournament/listing.cpp:63
 #, kde-format
 msgctxt "@title:column Name of the White Player"
 msgid "White Player"
 msgstr "Balto spēlētājs"
 
-#: pairingmodel.cpp:114
+#: pairingmodel.cpp:114 tournament/listing.cpp:66
 #, kde-format
 msgctxt "@title:column Game Result"
 msgid "Result"
 msgstr "Rezultāts"
 
-#: pairingmodel.cpp:116
+#: pairingmodel.cpp:116 tournament/listing.cpp:69
 #, kde-format
 msgctxt "@title:column Name of the Black Player"
 msgid "Black Player"
@@ -181,37 +181,37 @@ msgctxt "@title:column Player Starting Rank Number"
 msgid "№"
 msgstr "Nr."
 
-#: playersmodel.cpp:220 standingsmodel.cpp:96
+#: playersmodel.cpp:220 standingsmodel.cpp:96 tournament/listing.cpp:25
 #, kde-format
 msgctxt "@title:column Player Title"
 msgid "Title"
 msgstr "Tituls"
 
-#: playersmodel.cpp:222 standingsmodel.cpp:98
+#: playersmodel.cpp:222 standingsmodel.cpp:98 tournament/listing.cpp:28
 #, kde-format
 msgctxt "@title:column Player Name"
 msgid "Name"
 msgstr "Vārds"
 
-#: playersmodel.cpp:224
+#: playersmodel.cpp:224 tournament/listing.cpp:31
 #, kde-format
 msgctxt "@title:column Player Rating"
 msgid "Rating"
 msgstr "Reitings"
 
-#: playersmodel.cpp:226
+#: playersmodel.cpp:226 tournament/listing.cpp:34
 #, kde-format
 msgctxt "@title:column Player National Rating"
 msgid "National Rating"
 msgstr "Nacionālais reitings"
 
-#: playersmodel.cpp:228
+#: playersmodel.cpp:228 tournament/listing.cpp:37
 #, kde-format
 msgctxt "@title:column"
 msgid "Player ID"
 msgstr "Spēlētāja ID"
 
-#: playersmodel.cpp:230
+#: playersmodel.cpp:230 tournament/listing.cpp:40
 #, fuzzy, kde-format
 #| msgctxt "@title:column Player National Rating"
 #| msgid "National Rating"
@@ -219,25 +219,25 @@ msgctxt "@title:column Player National ID"
 msgid "National ID"
 msgstr "Nacionālais reitings"
 
-#: playersmodel.cpp:232
+#: playersmodel.cpp:232 tournament/listing.cpp:43
 #, kde-format
 msgctxt "@title:column"
 msgid "Birth date"
 msgstr "Dzimšanas datums"
 
-#: playersmodel.cpp:234
+#: playersmodel.cpp:234 tournament/listing.cpp:46
 #, kde-format
 msgctxt "@title:column Player Federation"
 msgid "Federation"
 msgstr "Federācija"
 
-#: playersmodel.cpp:236
+#: playersmodel.cpp:236 tournament/listing.cpp:49
 #, kde-format
 msgctxt "@title:column Player Origin"
 msgid "Origin"
 msgstr "Izcelsme"
 
-#: playersmodel.cpp:238
+#: playersmodel.cpp:238 tournament/listing.cpp:52
 #, kde-format
 msgctxt "@title:column Player Gender"
 msgid "Gender"
@@ -910,15 +910,18 @@ msgctxt "@action:intoolbar Other game results"
 msgid "Other"
 msgstr ""
 
-#: qml/Sidebar.qml:50
+#: qml/Sidebar.qml:50 tournament/listing.cpp:110
+#, kde-format
 msgid "Players"
 msgstr "Spēlētāji"
 
-#: qml/Sidebar.qml:58
+#: qml/Sidebar.qml:58 tournament/listing.cpp:113
+#, kde-format
 msgid "Pairings"
 msgstr "Pāri"
 
-#: qml/Sidebar.qml:66
+#: qml/Sidebar.qml:66 tournament/listing.cpp:116
+#, kde-format
 msgid "Standings"
 msgstr "Rezultāti"
 
@@ -1255,7 +1258,7 @@ msgctxt "@action:button"
 msgid "Add rating list"
 msgstr ""
 
-#: standingsmodel.cpp:92
+#: standingsmodel.cpp:92 tournament/listing.cpp:77
 #, kde-format
 msgctxt "@title:column Player Ranking"
 msgid "Rank"
@@ -1299,6 +1302,15 @@ msgstr ""
 msgctxt "FIDE Federation"
 msgid "Wales"
 msgstr ""
+
+#: tournament/listing.cpp:22 tournament/listing.cpp:60
+#: tournament/listing.cpp:72
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Starting Rank"
+msgctxt "@title:column Player's Starting Rank"
+msgid "Starting Rank"
+msgstr "Sākuma rinda"
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, fuzzy, kde-format
@@ -1392,6 +1404,34 @@ msgctxt "@title:window"
 msgid "Add Tiebreak"
 msgstr "Pievienot neizšķirta izšķiršanu"
 
+#: tournament/qml/CustomizeListingPage.qml:24
+msgctxt "@title"
+msgid "Customize Listing"
+msgstr ""
+
+#: tournament/qml/CustomizeListingPage.qml:30
+#, fuzzy
+#| msgctxt "@title:column Player Name"
+#| msgid "Name"
+msgctxt "@label Listing's Name"
+msgid "Name"
+msgstr "Vārds"
+
+#: tournament/qml/CustomizeListingPage.qml:37
+msgctxt "@title Listing's Columns"
+msgid "Columns"
+msgstr ""
+
+#: tournament/qml/CustomizeListingPage.qml:56
+msgctxt "@action:button"
+msgid "Hide Column"
+msgstr ""
+
+#: tournament/qml/CustomizeListingPage.qml:56
+msgctxt "@action:button"
+msgid "Show Column"
+msgstr ""
+
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
 msgid "Calendar"
@@ -1422,6 +1462,14 @@ msgstr "Formāts"
 msgctxt "@action:button"
 msgid "Calendar"
 msgstr "Kalendārs"
+
+#: tournament/qml/SettingsDialog.qml:52
+#, fuzzy
+#| msgctxt "@action:button"
+#| msgid "Settings"
+msgctxt "@action:button"
+msgid "Listings"
+msgstr "Iestatījumi"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1523,6 +1571,14 @@ msgstr "Pievienot neizšķirta izšķiršanu"
 msgctxt "@info:status"
 msgid "No arbiters yet."
 msgstr "Spēlētāju vēl nav"
+
+#: tournament/qml/SettingsListingsPage.qml:20
+#: tournament/qml/SettingsListingsPage.qml:23
+#, fuzzy
+#| msgid "Pairings"
+msgctxt "@title Tournament Listings"
+msgid "Listings"
+msgstr "Pāri"
 
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
@@ -1636,19 +1692,19 @@ msgctxt "@info:status"
 msgid "Warning"
 msgstr ""
 
-#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:542
+#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:544
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Buchholz of Opponents"
 msgstr ""
 
-#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:558
+#: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:560
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
 msgstr ""
 
-#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:518
+#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:520
 #, kde-format
 msgctxt "Buchholz tiebreak"
 msgid "Buchholz"
@@ -1665,7 +1721,7 @@ msgstr[0] "Buhholca sistēma"
 msgstr[1] "Buhholca sistēma"
 msgstr[2] "Buhholca sistēma"
 
-#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:538
+#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:540
 #, fuzzy, kde-format
 #| msgctxt "Number of Wins tiebreak"
 #| msgid "Number of Wins"
@@ -1681,32 +1737,32 @@ msgctxt "@info"
 msgid "Unsupported tiebreak"
 msgstr "Pielāgot neizšķirta izšķiršanu"
 
-#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:522
+#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:524
 #, kde-format
 msgctxt "Number of Wins tiebreak"
 msgid "Number of Wins"
 msgstr "Uzvaru skaits"
 
-#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:534
+#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:536
 #, kde-format
 msgctxt "Number of Games Played with Black (over the board) tiebreak"
 msgid "Number of Games Played with Black (over the board)"
 msgstr ""
 
 #: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
-#: tournament/tournament.cpp:514
+#: tournament/tournament.cpp:516
 #, kde-format
 msgctxt "Game points"
 msgid "Points"
 msgstr "Punkti"
 
-#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:546
+#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:548
 #, kde-format
 msgctxt "Progressive Scores tiebreak"
 msgid "Progressive"
 msgstr ""
 
-#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:554
+#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:556
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Rounds one Elected to Play"
@@ -1726,7 +1782,7 @@ msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
 msgstr "Pielāgot neizšķirta izšķiršanu"
 
-#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:550
+#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:552
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
@@ -1741,7 +1797,7 @@ msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
-#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:529
+#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:531
 #, fuzzy, kde-format
 #| msgctxt "Number of Wins tiebreak"
 #| msgid "Number of Wins"
@@ -1751,12 +1807,12 @@ msgctxt ""
 msgid "Number of Games Won (over the board)"
 msgstr "Uzvaru skaits"
 
-#: tournament/tournament.cpp:1014
+#: tournament/tournament.cpp:1016
 #, kde-format
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Pārojot kārtu, notika kļūda: %1"
 
-#: tournament/tournament.cpp:1242
+#: tournament/tournament.cpp:1258
 #, fuzzy, kde-format
 #| msgid "Couldn't open file"
 msgid "Couldn’t open file"
