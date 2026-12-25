@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:55+0000\n"
-"PO-Revision-Date: 2026-12-07 17:40+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-24 15:49+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: byesmodel.cpp:85
 #, kde-format
@@ -1143,9 +1143,7 @@ msgstr "Wales"
 
 #: tournament/listing.cpp:22 tournament/listing.cpp:60
 #: tournament/listing.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Starting Rank"
+#, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Ranking wordt gestart"
@@ -1240,12 +1238,9 @@ msgstr "Tiebreak toevoegen"
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
 msgid "Customize Listing"
-msgstr ""
+msgstr "Lijst aanpassen"
 
 #: tournament/qml/CustomizeListingPage.qml:30
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@label Listing's Name"
 msgid "Name"
 msgstr "Naam"
@@ -1253,17 +1248,17 @@ msgstr "Naam"
 #: tournament/qml/CustomizeListingPage.qml:37
 msgctxt "@title Listing's Columns"
 msgid "Columns"
-msgstr ""
+msgstr "Kolommen"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Hide Column"
-msgstr ""
+msgstr "Kolom verbergen"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Show Column"
-msgstr ""
+msgstr "Kolom tonen"
 
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
@@ -1293,12 +1288,9 @@ msgid "Calendar"
 msgstr "Agenda"
 
 #: tournament/qml/SettingsDialog.qml:52
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Settings"
 msgctxt "@action:button"
 msgid "Listings"
-msgstr "Instellingen"
+msgstr "Lijsten"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1388,11 +1380,9 @@ msgstr "Nog geen scheidsrechters."
 
 #: tournament/qml/SettingsListingsPage.qml:20
 #: tournament/qml/SettingsListingsPage.qml:23
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title Tournament Listings"
 msgid "Listings"
-msgstr "Paringen"
+msgstr "Lijsten"
 
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"

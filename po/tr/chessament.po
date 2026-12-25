@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:55+0000\n"
-"PO-Revision-Date: 2026-12-07 17:11+0300\n"
+"PO-Revision-Date: 2026-12-24 17:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: byesmodel.cpp:85
 #, kde-format
@@ -1142,9 +1142,7 @@ msgstr "Galler"
 
 #: tournament/listing.cpp:22 tournament/listing.cpp:60
 #: tournament/listing.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Starting Rank"
+#, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Başlangıç Derecesi"
@@ -1238,12 +1236,9 @@ msgstr "Eşitlik Bozma Ekle"
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
 msgid "Customize Listing"
-msgstr ""
+msgstr "Listelemeyi Özelleştir"
 
 #: tournament/qml/CustomizeListingPage.qml:30
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@label Listing's Name"
 msgid "Name"
 msgstr "Ad"
@@ -1251,17 +1246,17 @@ msgstr "Ad"
 #: tournament/qml/CustomizeListingPage.qml:37
 msgctxt "@title Listing's Columns"
 msgid "Columns"
-msgstr ""
+msgstr "Sütunlar"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Hide Column"
-msgstr ""
+msgstr "Sütunu Gizle"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Show Column"
-msgstr ""
+msgstr "Sütunu Göster"
 
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
@@ -1291,12 +1286,9 @@ msgid "Calendar"
 msgstr "Takvim"
 
 #: tournament/qml/SettingsDialog.qml:52
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Settings"
 msgctxt "@action:button"
 msgid "Listings"
-msgstr "Ayarlar"
+msgstr "Listelemeler"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1386,11 +1378,9 @@ msgstr "Henüz hakem yok"
 
 #: tournament/qml/SettingsListingsPage.qml:20
 #: tournament/qml/SettingsListingsPage.qml:23
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title Tournament Listings"
 msgid "Listings"
-msgstr "Eşleşmeler"
+msgstr "Listelemeler"
 
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"

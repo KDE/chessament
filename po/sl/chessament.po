@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-24 00:55+0000\n"
-"PO-Revision-Date: 2026-12-07 09:44+0100\n"
+"PO-Revision-Date: 2026-12-24 07:02+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -1168,12 +1168,10 @@ msgstr "Wales"
 
 #: tournament/listing.cpp:22 tournament/listing.cpp:60
 #: tournament/listing.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Starting Rank"
+#, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
-msgstr "Začni rangiranje"
+msgstr "Začetni rang"
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, kde-format
@@ -1265,12 +1263,9 @@ msgstr "Dodaj tiebreak"
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
 msgid "Customize Listing"
-msgstr ""
+msgstr "Prilagodi seznam"
 
 #: tournament/qml/CustomizeListingPage.qml:30
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@label Listing's Name"
 msgid "Name"
 msgstr "Ime"
@@ -1278,17 +1273,17 @@ msgstr "Ime"
 #: tournament/qml/CustomizeListingPage.qml:37
 msgctxt "@title Listing's Columns"
 msgid "Columns"
-msgstr ""
+msgstr "Stolpci"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Hide Column"
-msgstr ""
+msgstr "Skrij stolpec"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Show Column"
-msgstr ""
+msgstr "Prikaži stolpec"
 
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
@@ -1320,12 +1315,9 @@ msgid "Calendar"
 msgstr "Koledar"
 
 #: tournament/qml/SettingsDialog.qml:52
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Settings"
 msgctxt "@action:button"
 msgid "Listings"
-msgstr "Nastavitve"
+msgstr "Seznami"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1415,11 +1407,9 @@ msgstr "Še ni razsodnikov."
 
 #: tournament/qml/SettingsListingsPage.qml:20
 #: tournament/qml/SettingsListingsPage.qml:23
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title Tournament Listings"
 msgid "Listings"
-msgstr "Pari"
+msgstr "Seznami"
 
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
