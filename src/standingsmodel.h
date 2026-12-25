@@ -23,6 +23,7 @@ public:
         TitleRole,
         NameRole,
         EnableSort,
+        Player,
     };
     Q_ENUM(StandingRoles)
 

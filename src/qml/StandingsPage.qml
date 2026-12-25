@@ -12,6 +12,7 @@ import QtQuick.Dialogs as Dialogs
 import org.kde.ki18n
 import org.kde.kitemmodels as KItemModels
 import org.kde.kirigami as Kirigami
+import org.kde.kirigamiaddons.components as Components
 
 import org.kde.chessament
 
@@ -54,6 +55,17 @@ TablePage {
         nameFilters: [KI18n.i18nc("@label:listbox", "PDF document (*.pdf)")]
         currentFolder: StandardPaths.standardLocations(StandardPaths.HomeLocation)[0]
         onAccepted: Controller.saveStandingsDocument(selectedFile, root.round)
+    }
+
+    function openPlayerDetails(): void {
+        const index = proxyModel.mapToSource(root.tableView.selectionModel.currentIndex);
+        const player = root.model.sourceModel.data(index, StandingsModel.Player);
+        const dialog = Qt.createComponent("org.kde.chessament", "PlayerDetails").createObject(root.Controls.ApplicationWindow.window, {
+            "window": root.Controls.ApplicationWindow.window,
+            "tournament": Controller.tournament,
+            "player": player
+        }) as PlayerDetails;
+        dialog.open();
     }
 
     actions: [
@@ -124,6 +136,16 @@ TablePage {
 
     Component.onCompleted: Controller.reloadStandings(root.round)
 
+    Components.ConvergentContextMenu {
+        id: menu
+
+        Controls.Action {
+            icon.name: "documentinfo-symbolic"
+            text: KI18n.i18nc("@action:inmenu", "Open Player Details")
+            onTriggered: root.openPlayerDetails()
+        }
+    }
+
     delegate: TableDelegate {
         id: delegate
 
@@ -132,6 +154,8 @@ TablePage {
         required property string displayText
 
         text: displayText
+
+        contextMenu: menu
     }
 
     Kirigami.PlaceholderMessage {

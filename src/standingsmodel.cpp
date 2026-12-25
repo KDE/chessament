@@ -60,6 +60,9 @@ QVariant StandingsModel::data(const QModelIndex &index, int role) const
         default:
             return Qt::AlignTrailing;
         }
+    } else if (role == StandingsModel::StandingRoles::Player) {
+        QQmlEngine::setObjectOwnership(standing.player(), QJSEngine::CppOwnership);
+        return QVariant::fromValue(standing.player());
     }
 
     return {};
@@ -71,6 +74,7 @@ QHash<int, QByteArray> StandingsModel::roleNames() const
         {Qt::DisplayRole, "displayText"},
         {Qt::TextAlignmentRole, "textAlignment"},
         {StandingsModel::StandingRoles::EnableSort, "enableSort"},
+        {StandingsModel::StandingRoles::Player, "player"},
     };
 }
 
