@@ -83,10 +83,10 @@ QHash<int, QByteArray> TiebreakModel::roleNames() const
 
 void TiebreakModel::addTiebreak(const QString &tiebreak)
 {
-    beginInsertRows({}, rowCount(), rowCount());
+    const auto count = rowCount();
+    beginInsertRows({}, count, count);
 
-    auto &tiebreaks = m_tournament->tiebreaks();
-    tiebreaks.addTiebreak(Tiebreaks::tiebreak(tiebreak));
+    m_tournament->tiebreaks().addTiebreak(Tiebreaks::tiebreak(tiebreak));
     m_tournament->saveTiebreaks();
 
     endInsertRows();
@@ -96,8 +96,7 @@ void TiebreakModel::remove(int row)
 {
     beginRemoveRows({}, row, row);
 
-    auto &tiebreaks = m_tournament->tiebreaks();
-    tiebreaks.removeTiebreak(row);
+    m_tournament->tiebreaks().removeTiebreak(row);
     m_tournament->saveTiebreaks();
 
     endRemoveRows();
@@ -105,11 +104,12 @@ void TiebreakModel::remove(int row)
 
 void TiebreakModel::move(int from, int to)
 {
-    if (from == to || from < 0 || to < 0 || from > rowCount() || to > rowCount()) {
+    const auto count = rowCount();
+    if (from == to || from < 0 || to < 0 || from > count || to > count) {
         return;
     }
 
-    beginMoveRows(QModelIndex(), from, from, QModelIndex(), to > from ? to + 1 : to);
+    beginMoveRows({}, from, from, {}, to > from ? to + 1 : to);
     m_tournament->tiebreaks().move(from, to);
     endMoveRows();
 

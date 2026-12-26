@@ -130,6 +130,7 @@ FormCard.FormCardPage {
                 onDataChanged: Controller.areStandingsValid = false
                 onRowsInserted: Controller.areStandingsValid = false
                 onRowsRemoved: Controller.areStandingsValid = false
+                onRowsMoved: Controller.areStandingsValid = false
             }
 
             move: Transition {
