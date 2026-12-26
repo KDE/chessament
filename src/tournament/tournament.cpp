@@ -1138,6 +1138,8 @@ void Tournament::saveTiebreaks()
     qDebug() << m_tiebreaks.toJson();
 
     setOption("tiebreaks"_L1, text);
+
+    Q_EMIT tiebreaksChanged();
 }
 
 Listings &Tournament::listings()

@@ -134,6 +134,14 @@ TablePage {
         }
     }
 
+    Connections {
+        target: Controller.tournament
+
+        function onTiebreaksChanged(): void {
+            Controller.areStandingsValid = false;
+        }
+    }
+
     Component.onCompleted: Controller.reloadStandings(root.round)
 
     Components.ConvergentContextMenu {

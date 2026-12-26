@@ -427,6 +427,8 @@ Q_SIGNALS:
     void locationChanged();
     void federationChanged();
 
+    void tiebreaksChanged();
+
     void numberOfPlayersChanged();
     void numberOfRatedPlayersChanged();
     void numberOfRoundsChanged();

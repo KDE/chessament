@@ -126,11 +126,6 @@ FormCard.FormCardPage {
             model: TiebreakModel {
                 id: tiebreaks
                 tournament: root.tournament
-
-                onDataChanged: Controller.areStandingsValid = false
-                onRowsInserted: Controller.areStandingsValid = false
-                onRowsRemoved: Controller.areStandingsValid = false
-                onRowsMoved: Controller.areStandingsValid = false
             }
 
             move: Transition {
