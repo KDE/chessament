@@ -53,7 +53,6 @@ bool TiebreakModel::setData(const QModelIndex &index, const QVariant &value, int
 {
     Q_ASSERT(checkIndex(index, CheckIndexOption::IndexIsValid | CheckIndexOption::ParentIsInvalid));
 
-    qDebug() << "Changed data to" << value;
     auto tiebreak = m_tournament->tiebreaks().at(index.row());
 
     switch (role) {
