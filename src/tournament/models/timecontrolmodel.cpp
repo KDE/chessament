@@ -3,7 +3,7 @@
 
 #include "timecontrolmodel.h"
 
-#include "tournament/tournament.h"
+#include "tournament.h"
 
 TimeControlModel::TimeControlModel(QObject *parent)
     : QAbstractListModel(parent)

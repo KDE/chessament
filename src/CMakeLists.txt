@@ -11,15 +11,12 @@ ecm_add_qml_module(chessament_static
     OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/src/org/kde/chessament
     GENERATE_PLUGIN_SOURCE
     QML_FILES
-        qml/components/ArbiterDelegate.qml
         qml/components/FormCardSearchFieldDelegate.qml
         qml/components/HeaderDelegate.qml
         qml/components/MenuBar.qml
         qml/components/RatingField.qml
         qml/components/ResultButton.qml
         qml/components/StartingRankField.qml
-        qml/components/TiebreakDelegate.qml
-        qml/components/TimeControlDelegate.qml
 
         qml/Main.qml
         qml/ChessamentActions.qml
@@ -51,20 +48,15 @@ ecm_add_qml_module(chessament_static
         QtCore
         QtQuick
     SOURCES
-        arbitersmodel.cpp
         byesmodel.cpp
         controller.cpp
         document.cpp
         documents.cpp
-        listingsmodel.cpp
         pairingmodel.cpp
         playersmodel.cpp
         ratinglistmodel.cpp
-        roundmodel.cpp
         searchplayersmodel.cpp
         standingsmodel.cpp
-        tiebreakmodel.cpp
-        timecontrolmodel.cpp
     IMPORTS
         org.kde.kirigami
         org.kde.ki18n

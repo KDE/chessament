@@ -3,7 +3,7 @@
 
 #include "tiebreakmodel.h"
 
-#include "tournament/tournament.h"
+#include "tournament.h"
 
 TiebreakModel::TiebreakModel(QObject *parent)
     : QAbstractListModel(parent)

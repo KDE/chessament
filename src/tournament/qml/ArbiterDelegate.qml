@@ -14,7 +14,7 @@ import org.kde.kirigamiaddons.formcard as FormCard
 import org.kde.chessament
 
 FormCard.AbstractFormDelegate {
-    id: delegate
+    id: arbiterDelegate
 
     required property int role
     required property string title
@@ -44,28 +44,28 @@ FormCard.AbstractFormDelegate {
             ]
             textRole: "text"
             valueRole: "value"
-            currentValue: delegate.role
-            onActivated: delegate.role = currentValue
+            currentValue: arbiterDelegate.role
+            onActivated: arbiterDelegate.role = currentValue
         }
         Controls.TextField {
             Layout.preferredWidth: Kirigami.Units.gridUnit * 3
-            text: delegate.title
+            text: arbiterDelegate.title
             placeholderText: KI18n.i18nc("@info:placeholder Arbiter's Title", "Title")
-            onEditingFinished: delegate.title = text
+            onEditingFinished: arbiterDelegate.title = text
         }
 
         Controls.TextField {
             Layout.fillWidth: true
-            text: delegate.name
+            text: arbiterDelegate.name
             placeholderText: KI18n.i18nc("@info:placeholder Arbiter's Name", "Name")
-            onEditingFinished: delegate.name = text
+            onEditingFinished: arbiterDelegate.name = text
         }
 
         Controls.TextField {
             Layout.preferredWidth: Kirigami.Units.gridUnit * 5
-            text: delegate.arbiterId
+            text: arbiterDelegate.arbiterId
             placeholderText: KI18n.i18nc("@info:placeholder Arbiter's ID", "ID")
-            onEditingFinished: delegate.arbiterId = text
+            onEditingFinished: arbiterDelegate.arbiterId = text
         }
 
         Controls.Button {
@@ -73,7 +73,7 @@ FormCard.AbstractFormDelegate {
             icon.name: "list-remove-symbolic"
             flat: true
             display: Controls.Button.IconOnly
-            onPressed: delegate.deleteArbiter(delegate.row)
+            onPressed: arbiterDelegate.deleteArbiter(arbiterDelegate.row)
 
             Controls.ToolTip.text: KI18n.i18nc("@action:button", "Delete Arbiter")
             Controls.ToolTip.visible: hovered

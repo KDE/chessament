@@ -3,7 +3,7 @@
 
 #include "roundmodel.h"
 
-#include "tournament/tournament.h"
+#include "tournament.h"
 
 RoundModel::RoundModel(QObject *parent)
     : QAbstractListModel(parent)

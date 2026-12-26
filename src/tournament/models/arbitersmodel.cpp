@@ -3,7 +3,7 @@
 
 #include "arbitersmodel.h"
 
-#include "tournament/tournament.h"
+#include "tournament.h"
 
 ArbitersModel::ArbitersModel(QObject *parent)
     : QAbstractListModel(parent)

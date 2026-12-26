@@ -3,7 +3,7 @@
 
 #include "listingsmodel.h"
 
-#include "tournament/tournament.h"
+#include "tournament.h"
 
 ListingsModel::ListingsModel(QObject *parent)
     : QAbstractListModel(parent)

@@ -20,6 +20,7 @@ target_sources(tournament PRIVATE
     utils.cpp
 )
 
+add_subdirectory(models)
 add_subdirectory(ratinglists)
 add_subdirectory(tiebreaks)
 add_subdirectory(trf)
@@ -44,9 +45,13 @@ ecm_add_qml_module(tournament
         qml/SettingsListingsPage.qml
 
         qml/AddTiebreakDialog.qml
+        qml/ArbiterDelegate.qml
         qml/CustomizeListingPage.qml
+        qml/TiebreakDelegate.qml
         qml/TiebreakDialog.qml
+        qml/TimeControlDelegate.qml
     IMPORTS
+        Qt.labs.synchronizer
         QtCore
         QtQml.Models
         QtQuick
