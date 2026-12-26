@@ -92,20 +92,20 @@ void Tiebreaks::setTiebreak(int index, std::unique_ptr<Tiebreak> arbiter)
     value = tiebreaks;
 }
 
-void Tiebreaks::swapTiebreaks(int a, int b)
+void Tiebreaks::move(int from, int to)
 {
-    Q_ASSERT(a >= 0);
-    Q_ASSERT(b >= 0);
+    Q_ASSERT(from >= 0);
+    Q_ASSERT(to >= 0);
 
     auto value = m_json["tiebreaks"_L1];
     Q_ASSERT(value.isArray());
 
     auto tiebreaks = value.toArray();
-    Q_ASSERT(a < tiebreaks.size());
-    Q_ASSERT(b < tiebreaks.size());
+    Q_ASSERT(from < tiebreaks.size());
+    Q_ASSERT(to < tiebreaks.size());
 
-    auto tiebreak = tiebreaks.takeAt(a);
-    tiebreaks.insert(b, tiebreak);
+    const auto tiebreak = tiebreaks.takeAt(from);
+    tiebreaks.insert(to, tiebreak);
 
     value = tiebreaks;
 }

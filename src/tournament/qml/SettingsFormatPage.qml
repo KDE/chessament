@@ -107,16 +107,20 @@ FormCard.FormCardPage {
         ]
     }
     FormCard.FormCard {
-        autoSeparators: true
-
         FormCard.FormPlaceholderMessageDelegate {
             text: KI18n.i18nc("@info:status", "No tiebreaks set up yet.")
             icon.name: "view-list-details-symbolic"
             visible: repeater.count === 0
         }
 
-        Repeater {
+        ListView {
             id: repeater
+
+            implicitHeight: contentHeight
+            boundsBehavior: Flickable.StopAtBounds
+            keyNavigationEnabled: false
+
+            Layout.fillWidth: true
 
             delegateModelAccess: DelegateModel.ReadWrite
             model: TiebreakModel {
@@ -128,9 +132,46 @@ FormCard.FormCardPage {
                 onRowsRemoved: Controller.areStandingsValid = false
             }
 
-            TiebreakDelegate {
-                count: repeater.count
-                tiebreakModel: tiebreaks
+            move: Transition {
+                NumberAnimation {
+                    property: "y"
+                    duration: Kirigami.Units.shortDuration
+                    easing.type: Easing.InOutCubic
+                }
+            }
+            moveDisplaced: Transition {
+                NumberAnimation {
+                    property: "y"
+                    duration: Kirigami.Units.shortDuration
+                    easing.type: Easing.InOutCubic
+                }
+            }
+
+            delegate: Item {
+                id: item
+
+                required property int index
+
+                required property string name
+                required property bool isConfigurable
+                required property var options
+
+                width: repeater.width
+                implicitHeight: delegate.implicitHeight
+
+                TiebreakDelegate {
+                    id: delegate
+
+                    listView: repeater
+                    count: repeater.count
+                    tiebreakModel: tiebreaks
+
+                    index: item.index
+
+                    name: item.name
+                    isConfigurable: item.isConfigurable
+                    options: item.options
+                }
             }
         }
     }

@@ -18,7 +18,7 @@ struct Tiebreaks {
 
     void setTiebreak(int index, std::unique_ptr<Tiebreak> arbiter);
 
-    void swapTiebreaks(int a, int b);
+    void move(int from, int to);
 
     void removeTiebreak(int index);
 

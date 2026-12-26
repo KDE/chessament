@@ -32,9 +32,8 @@ public:
     [[nodiscard]] QHash<int, QByteArray> roleNames() const override;
 
     Q_INVOKABLE void addTiebreak(const QString &tiebreak);
+    Q_INVOKABLE void move(int from, int to);
     Q_INVOKABLE void remove(int row);
-    Q_INVOKABLE void moveUp(int row);
-    Q_INVOKABLE void moveDown(int row);
 
 public Q_SLOTS:
     void setTournament(Tournament *tournament);

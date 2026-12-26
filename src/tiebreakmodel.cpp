@@ -103,24 +103,17 @@ void TiebreakModel::remove(int row)
     endRemoveRows();
 }
 
-void TiebreakModel::moveUp(int row)
+void TiebreakModel::move(int from, int to)
 {
-    Q_ASSERT(row > 0);
+    if (from == to || from < 0 || to < 0 || from > rowCount() || to > rowCount()) {
+        return;
+    }
 
-    m_tournament->tiebreaks().swapTiebreaks(row, row - 1);
+    beginMoveRows(QModelIndex(), from, from, QModelIndex(), to > from ? to + 1 : to);
+    m_tournament->tiebreaks().move(from, to);
+    endMoveRows();
+
     m_tournament->saveTiebreaks();
-
-    Q_EMIT dataChanged(index(row - 1), index(row));
-}
-
-void TiebreakModel::moveDown(int row)
-{
-    Q_ASSERT(row + 1 < rowCount());
-
-    m_tournament->tiebreaks().swapTiebreaks(row, row + 1);
-    m_tournament->saveTiebreaks();
-
-    Q_EMIT dataChanged(index(row), index(row + 1));
 }
 
 #include "moc_tiebreakmodel.cpp"
