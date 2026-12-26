@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:55+0000\n"
+"POT-Creation-Date: 2026-12-26 01:01+0000\n"
 "PO-Revision-Date: 2026-11-27 20:00+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -163,19 +163,19 @@ msgctxt "@title:column Black Player Starting Rank Number"
 msgid "№"
 msgstr "№"
 
-#: playersmodel.cpp:218 standingsmodel.cpp:94
+#: playersmodel.cpp:218 standingsmodel.cpp:98
 #, kde-format
 msgctxt "@title:column Player Starting Rank Number"
 msgid "№"
 msgstr "№"
 
-#: playersmodel.cpp:220 standingsmodel.cpp:96 tournament/listing.cpp:25
+#: playersmodel.cpp:220 standingsmodel.cpp:100 tournament/listing.cpp:25
 #, kde-format
 msgctxt "@title:column Player Title"
 msgid "Title"
 msgstr "Titre"
 
-#: playersmodel.cpp:222 standingsmodel.cpp:98 tournament/listing.cpp:28
+#: playersmodel.cpp:222 standingsmodel.cpp:102 tournament/listing.cpp:28
 #, kde-format
 msgctxt "@title:column Player Name"
 msgid "Name"
@@ -542,12 +542,12 @@ msgctxt "@label"
 msgid "Number of rounds"
 msgstr "Nombre de tours"
 
-#: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:54
+#: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
 msgid "PDF document (*.pdf)"
 msgstr "Document PDF (*.pdf)"
 
-#: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:69
+#: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:81
 msgctxt "@action:intoolbar"
 msgid "Export as PDF…"
 msgstr "Exporter en PDF…"
@@ -707,7 +707,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "Trier les joueurs…"
 
-#: qml/PlayersPage.qml:157
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr "Ouvrir les détails du joueur"
@@ -840,19 +840,19 @@ msgstr ""
 "La modification du classement initial après le jumelage du quatrième tour "
 "n'est pas autorisée dans les tournois officiels."
 
-#: qml/StandingsPage.qml:82 qml/StandingsPage.qml:92
+#: qml/StandingsPage.qml:94 qml/StandingsPage.qml:104
 msgctxt "@item:inlistbox"
 msgid "Final Standings"
 msgstr "Classements finaux"
 
-#: qml/StandingsPage.qml:84 qml/StandingsPage.qml:94
+#: qml/StandingsPage.qml:96 qml/StandingsPage.qml:106
 msgctxt "@item:inlistbox Standings After Round %1"
 msgid "After Round %1"
 msgid_plural "After Round %1"
 msgstr[0] "Après le tour %1"
 msgstr[1] "Après le tour %1"
 
-#: qml/StandingsPage.qml:141
+#: qml/StandingsPage.qml:165
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr "Pas encore de classement"
@@ -1097,7 +1097,7 @@ msgctxt "@action:button"
 msgid "Add rating list"
 msgstr "Ajouter une liste de notations"
 
-#: standingsmodel.cpp:92 tournament/listing.cpp:77
+#: standingsmodel.cpp:96 tournament/listing.cpp:77
 #, kde-format
 msgctxt "@title:column Player Ranking"
 msgid "Rank"

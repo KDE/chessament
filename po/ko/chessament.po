@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:55+0000\n"
+"POT-Creation-Date: 2026-12-26 01:01+0000\n"
 "PO-Revision-Date: 2025-07-21 00:46+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -173,19 +173,19 @@ msgctxt "@title:column Black Player Starting Rank Number"
 msgid "№"
 msgstr ""
 
-#: playersmodel.cpp:218 standingsmodel.cpp:94
+#: playersmodel.cpp:218 standingsmodel.cpp:98
 #, kde-format
 msgctxt "@title:column Player Starting Rank Number"
 msgid "№"
 msgstr ""
 
-#: playersmodel.cpp:220 standingsmodel.cpp:96 tournament/listing.cpp:25
+#: playersmodel.cpp:220 standingsmodel.cpp:100 tournament/listing.cpp:25
 #, kde-format
 msgctxt "@title:column Player Title"
 msgid "Title"
 msgstr ""
 
-#: playersmodel.cpp:222 standingsmodel.cpp:98 tournament/listing.cpp:28
+#: playersmodel.cpp:222 standingsmodel.cpp:102 tournament/listing.cpp:28
 #, fuzzy, kde-format
 #| msgctxt "@label:textbox tournament name"
 #| msgid "Name:"
@@ -578,12 +578,12 @@ msgctxt "@label"
 msgid "Number of rounds"
 msgstr ""
 
-#: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:54
+#: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
 msgid "PDF document (*.pdf)"
 msgstr ""
 
-#: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:69
+#: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:81
 msgctxt "@action:intoolbar"
 msgid "Export as PDF…"
 msgstr ""
@@ -743,7 +743,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "플레이어"
 
-#: qml/PlayersPage.qml:157
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr ""
@@ -874,20 +874,20 @@ msgid ""
 "allowed in official tournaments."
 msgstr ""
 
-#: qml/StandingsPage.qml:82 qml/StandingsPage.qml:92
+#: qml/StandingsPage.qml:94 qml/StandingsPage.qml:104
 #, fuzzy
 #| msgid "Standings"
 msgctxt "@item:inlistbox"
 msgid "Final Standings"
 msgstr "최종 순위"
 
-#: qml/StandingsPage.qml:84 qml/StandingsPage.qml:94
+#: qml/StandingsPage.qml:96 qml/StandingsPage.qml:106
 msgctxt "@item:inlistbox Standings After Round %1"
 msgid "After Round %1"
 msgid_plural "After Round %1"
 msgstr[0] ""
 
-#: qml/StandingsPage.qml:141
+#: qml/StandingsPage.qml:165
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr ""
@@ -1155,7 +1155,7 @@ msgctxt "@action:button"
 msgid "Add rating list"
 msgstr ""
 
-#: standingsmodel.cpp:92 tournament/listing.cpp:77
+#: standingsmodel.cpp:96 tournament/listing.cpp:77
 #, kde-format
 msgctxt "@title:column Player Ranking"
 msgid "Rank"

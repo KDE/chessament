@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-24 00:55+0000\n"
-"PO-Revision-Date: 2026-12-07 08:15+0200\n"
+"POT-Creation-Date: 2026-12-26 01:01+0000\n"
+"PO-Revision-Date: 2026-12-25 14:20+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -171,19 +171,19 @@ msgctxt "@title:column Black Player Starting Rank Number"
 msgid "№"
 msgstr "№"
 
-#: playersmodel.cpp:218 standingsmodel.cpp:94
+#: playersmodel.cpp:218 standingsmodel.cpp:98
 #, kde-format
 msgctxt "@title:column Player Starting Rank Number"
 msgid "№"
 msgstr "№"
 
-#: playersmodel.cpp:220 standingsmodel.cpp:96 tournament/listing.cpp:25
+#: playersmodel.cpp:220 standingsmodel.cpp:100 tournament/listing.cpp:25
 #, kde-format
 msgctxt "@title:column Player Title"
 msgid "Title"
 msgstr "Титул"
 
-#: playersmodel.cpp:222 standingsmodel.cpp:98 tournament/listing.cpp:28
+#: playersmodel.cpp:222 standingsmodel.cpp:102 tournament/listing.cpp:28
 #, kde-format
 msgctxt "@title:column Player Name"
 msgid "Name"
@@ -550,12 +550,12 @@ msgctxt "@label"
 msgid "Number of rounds"
 msgstr "Кількість раундів"
 
-#: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:54
+#: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
 msgid "PDF document (*.pdf)"
 msgstr "документ PDF (*.pdf)"
 
-#: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:69
+#: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:81
 msgctxt "@action:intoolbar"
 msgid "Export as PDF…"
 msgstr "Експортувати до PDF…"
@@ -731,7 +731,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "Упорядкувати гравців…"
 
-#: qml/PlayersPage.qml:157
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr "Відкрити параметри гравця"
@@ -868,12 +868,12 @@ msgstr ""
 "Зміну початкових рангів після розподілу пар у четвертому раунді в офіційних "
 "турнірах заборонено."
 
-#: qml/StandingsPage.qml:82 qml/StandingsPage.qml:92
+#: qml/StandingsPage.qml:94 qml/StandingsPage.qml:104
 msgctxt "@item:inlistbox"
 msgid "Final Standings"
 msgstr "Остаточні результати"
 
-#: qml/StandingsPage.qml:84 qml/StandingsPage.qml:94
+#: qml/StandingsPage.qml:96 qml/StandingsPage.qml:106
 msgctxt "@item:inlistbox Standings After Round %1"
 msgid "After Round %1"
 msgid_plural "After Round %1"
@@ -882,7 +882,7 @@ msgstr[1] "Після раунду %1"
 msgstr[2] "Після раунду %1"
 msgstr[3] "Після раунду %1"
 
-#: qml/StandingsPage.qml:141
+#: qml/StandingsPage.qml:165
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr "Місця ще не розподілено"
@@ -1124,7 +1124,7 @@ msgctxt "@action:button"
 msgid "Add rating list"
 msgstr "Додати рейтинговий список"
 
-#: standingsmodel.cpp:92 tournament/listing.cpp:77
+#: standingsmodel.cpp:96 tournament/listing.cpp:77
 #, kde-format
 msgctxt "@title:column Player Ranking"
 msgid "Rank"
@@ -1171,9 +1171,7 @@ msgstr "Валійська"
 
 #: tournament/listing.cpp:22 tournament/listing.cpp:60
 #: tournament/listing.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Starting Rank"
+#, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Початковий ранг"
@@ -1268,30 +1266,27 @@ msgstr "Додавання тай-брейка"
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
 msgid "Customize Listing"
-msgstr ""
+msgstr "Налаштовування списку"
 
 #: tournament/qml/CustomizeListingPage.qml:30
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@label Listing's Name"
 msgid "Name"
-msgstr "Ім'я"
+msgstr "Назва"
 
 #: tournament/qml/CustomizeListingPage.qml:37
 msgctxt "@title Listing's Columns"
 msgid "Columns"
-msgstr ""
+msgstr "Стовпчики"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Hide Column"
-msgstr ""
+msgstr "Сховати стовпчик"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Show Column"
-msgstr ""
+msgstr "Показати стовпчик"
 
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
@@ -1323,12 +1318,9 @@ msgid "Calendar"
 msgstr "Календар"
 
 #: tournament/qml/SettingsDialog.qml:52
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Settings"
 msgctxt "@action:button"
 msgid "Listings"
-msgstr "Параметри"
+msgstr "Тексти програм"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1418,11 +1410,9 @@ msgstr "Судей ще немає."
 
 #: tournament/qml/SettingsListingsPage.qml:20
 #: tournament/qml/SettingsListingsPage.qml:23
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title Tournament Listings"
 msgid "Listings"
-msgstr "Поділ на пари"
+msgstr "Тексти програм"
 
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
