@@ -172,6 +172,7 @@ FormCard.FormCardPage {
                     name: item.name
                     isConfigurable: item.isConfigurable
                     options: item.options
+                    onOptionsChanged: item.options = options
                 }
             }
         }
