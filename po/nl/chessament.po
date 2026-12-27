@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-12-24 15:49+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -356,41 +356,6 @@ msgctxt "@title:menu"
 msgid "Help"
 msgstr "Help"
 
-#: qml/components/ArbiterDelegate.qml:34
-msgctxt "@item:inlistbox Chief Arbiter"
-msgid "Chief"
-msgstr "Hoofdscheidsrechter"
-
-#: qml/components/ArbiterDelegate.qml:38
-msgctxt "@item:inlistbox Deputy Chief Arbiter"
-msgid "Deputy Chief"
-msgstr "Hulphoofdscheidsrechter"
-
-#: qml/components/ArbiterDelegate.qml:42
-msgctxt "@item:inlistbox"
-msgid "Arbiter"
-msgstr "Scheidsrechter"
-
-#: qml/components/ArbiterDelegate.qml:53
-msgctxt "@info:placeholder Arbiter's Title"
-msgid "Title"
-msgstr "Titel"
-
-#: qml/components/ArbiterDelegate.qml:60
-msgctxt "@info:placeholder Arbiter's Name"
-msgid "Name"
-msgstr "Naam"
-
-#: qml/components/ArbiterDelegate.qml:67
-msgctxt "@info:placeholder Arbiter's ID"
-msgid "ID"
-msgstr "ID"
-
-#: qml/components/ArbiterDelegate.qml:72 qml/components/ArbiterDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Arbiter"
-msgstr "Scheidsrechter verwijderen"
-
 #: qml/components/MenuBar.qml:29
 msgctxt "@title:menu"
 msgid "File"
@@ -416,62 +381,6 @@ msgstr "Beeld"
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Instellingen"
-
-#: qml/components/TiebreakDelegate.qml:33
-#: qml/components/TiebreakDelegate.qml:38
-msgctxt "@action:button"
-msgid "Configure tiebreak"
-msgstr "Tiebreak configureren"
-
-#: qml/components/TiebreakDelegate.qml:54
-msgctxt "@action:button Move tiebreak up"
-msgid "Move Up"
-msgstr "Omhoog verplaatsen"
-
-#: qml/components/TiebreakDelegate.qml:59
-msgctxt "@action:button Move tiebreak up"
-msgid "Move up"
-msgstr "Omhoog verplaatsen"
-
-#: qml/components/TiebreakDelegate.qml:66
-msgctxt "@action:button Move tiebreak down"
-msgid "Move Down"
-msgstr "Omlaag verplaatsen"
-
-#: qml/components/TiebreakDelegate.qml:71
-msgctxt "@action:button Move tiebreak down"
-msgid "Move down"
-msgstr "Omlaag verplaatsen"
-
-#: qml/components/TiebreakDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Tiebreak"
-msgstr "Tiebreak verwijderen"
-
-#: qml/components/TiebreakDelegate.qml:83
-msgctxt "@action:button"
-msgid "Delete tiebreak"
-msgstr "Tiebreak verwijderen"
-
-#: qml/components/TimeControlDelegate.qml:37
-msgctxt "@label:textbox Number of moves"
-msgid "Moves"
-msgstr "Zetten"
-
-#: qml/components/TimeControlDelegate.qml:51
-msgctxt "@label:textbox Time control period time"
-msgid "Time (minutes)"
-msgstr "Tijd [minuten)"
-
-#: qml/components/TimeControlDelegate.qml:65
-msgctxt "@label:textbox Time control period increment (per second)"
-msgid "Increment (seconds)"
-msgstr "Stapgrootte (seconden)"
-
-#: qml/components/TimeControlDelegate.qml:77
-msgctxt "@action:button Delete time control period"
-msgid "Delete"
-msgstr "Verwijderen"
 
 #: qml/DeletePairingsDialog.qml:17
 msgctxt "@title"
@@ -708,7 +617,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "Spelers sorteren…"
 
-#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:152
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr "Details van spelers openen"
@@ -853,7 +762,7 @@ msgid_plural "After Round %1"
 msgstr[0] "Na ronde %1"
 msgstr[1] "Na ronde %1"
 
-#: qml/StandingsPage.qml:165
+#: qml/StandingsPage.qml:173
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr "Nog geen plaatsingen"
@@ -1101,24 +1010,6 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "Rangorde"
 
-#: timecontrolmodel.cpp:38
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Blitz."
-msgstr "De tijdcontrole is Blitz."
-
-#: timecontrolmodel.cpp:40
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Rapid."
-msgstr "De tijdcontrole is Rapid."
-
-#: timecontrolmodel.cpp:42
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Standard."
-msgstr "De tijdcontrole is Standaard."
-
 #: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
@@ -1147,6 +1038,24 @@ msgstr "Wales"
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Ranking wordt gestart"
+
+#: tournament/models/timecontrolmodel.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Blitz."
+msgstr "De tijdcontrole is Blitz."
+
+#: tournament/models/timecontrolmodel.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Rapid."
+msgstr "De tijdcontrole is Rapid."
+
+#: tournament/models/timecontrolmodel.cpp:42
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Standard."
+msgstr "De tijdcontrole is Standaard."
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, kde-format
@@ -1234,6 +1143,41 @@ msgstr "Ongeldige speler “%1” voor paring “%2”."
 msgctxt "@title:window"
 msgid "Add Tiebreak"
 msgstr "Tiebreak toevoegen"
+
+#: tournament/qml/ArbiterDelegate.qml:34
+msgctxt "@item:inlistbox Chief Arbiter"
+msgid "Chief"
+msgstr "Hoofdscheidsrechter"
+
+#: tournament/qml/ArbiterDelegate.qml:38
+msgctxt "@item:inlistbox Deputy Chief Arbiter"
+msgid "Deputy Chief"
+msgstr "Hulphoofdscheidsrechter"
+
+#: tournament/qml/ArbiterDelegate.qml:42
+msgctxt "@item:inlistbox"
+msgid "Arbiter"
+msgstr "Scheidsrechter"
+
+#: tournament/qml/ArbiterDelegate.qml:53
+msgctxt "@info:placeholder Arbiter's Title"
+msgid "Title"
+msgstr "Titel"
+
+#: tournament/qml/ArbiterDelegate.qml:60
+msgctxt "@info:placeholder Arbiter's Name"
+msgid "Name"
+msgstr "Naam"
+
+#: tournament/qml/ArbiterDelegate.qml:67
+msgctxt "@info:placeholder Arbiter's ID"
+msgid "ID"
+msgstr "ID"
+
+#: tournament/qml/ArbiterDelegate.qml:72 tournament/qml/ArbiterDelegate.qml:78
+msgctxt "@action:button"
+msgid "Delete Arbiter"
+msgstr "Scheidsrechter verwijderen"
 
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
@@ -1338,7 +1282,7 @@ msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Tiebreak toevoegen"
 
-#: tournament/qml/SettingsFormatPage.qml:113
+#: tournament/qml/SettingsFormatPage.qml:111
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
 msgstr "Nog geen remises opgezet."
@@ -1384,10 +1328,46 @@ msgctxt "@title Tournament Listings"
 msgid "Listings"
 msgstr "Lijsten"
 
+#: tournament/qml/TiebreakDelegate.qml:67
+#: tournament/qml/TiebreakDelegate.qml:72
+msgctxt "@action:button"
+msgid "Configure tiebreak"
+msgstr "Tiebreak configureren"
+
+#: tournament/qml/TiebreakDelegate.qml:88
+msgctxt "@action:button"
+msgid "Delete Tiebreak"
+msgstr "Tiebreak verwijderen"
+
+#: tournament/qml/TiebreakDelegate.qml:93
+msgctxt "@action:button"
+msgid "Delete tiebreak"
+msgstr "Tiebreak verwijderen"
+
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
 msgid "Edit Tiebreak"
 msgstr "Tiebreak bewerken"
+
+#: tournament/qml/TimeControlDelegate.qml:37
+msgctxt "@label:textbox Number of moves"
+msgid "Moves"
+msgstr "Zetten"
+
+#: tournament/qml/TimeControlDelegate.qml:51
+msgctxt "@label:textbox Time control period time"
+msgid "Time (minutes)"
+msgstr "Tijd [minuten)"
+
+#: tournament/qml/TimeControlDelegate.qml:65
+msgctxt "@label:textbox Time control period increment (per second)"
+msgid "Increment (seconds)"
+msgstr "Stapgrootte (seconden)"
+
+#: tournament/qml/TimeControlDelegate.qml:77
+msgctxt "@action:button Delete time control period"
+msgid "Delete"
+msgstr "Verwijderen"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
@@ -1594,7 +1574,7 @@ msgstr "Aantal gewonnen spellen (op het bord)"
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Er deed zich een fout voor tijdens paring van ronde: %1"
 
-#: tournament/tournament.cpp:1258
+#: tournament/tournament.cpp:1260
 #, kde-format
 msgid "Couldn’t open file"
 msgstr "Kon bestand niet openen"
@@ -1624,6 +1604,22 @@ msgstr "Onbekend resultaat “%1” bij paring “%2”"
 #, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr "Paring “%1” heeft geen tegenstander."
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move Up"
+#~ msgstr "Omhoog verplaatsen"
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move up"
+#~ msgstr "Omhoog verplaatsen"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move Down"
+#~ msgstr "Omlaag verplaatsen"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move down"
+#~ msgstr "Omlaag verplaatsen"
 
 #~ msgctxt "@action:menu"
 #~ msgid "Pairings"

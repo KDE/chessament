@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-11-06 13:45+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -365,41 +365,6 @@ msgctxt "@title:menu"
 msgid "Help"
 msgstr "Ohje"
 
-#: qml/components/ArbiterDelegate.qml:34
-msgctxt "@item:inlistbox Chief Arbiter"
-msgid "Chief"
-msgstr "Päätuomari"
-
-#: qml/components/ArbiterDelegate.qml:38
-msgctxt "@item:inlistbox Deputy Chief Arbiter"
-msgid "Deputy Chief"
-msgstr "Varapäätuomari"
-
-#: qml/components/ArbiterDelegate.qml:42
-msgctxt "@item:inlistbox"
-msgid "Arbiter"
-msgstr "Tuomari"
-
-#: qml/components/ArbiterDelegate.qml:53
-msgctxt "@info:placeholder Arbiter's Title"
-msgid "Title"
-msgstr "Otsikko"
-
-#: qml/components/ArbiterDelegate.qml:60
-msgctxt "@info:placeholder Arbiter's Name"
-msgid "Name"
-msgstr "Nimi"
-
-#: qml/components/ArbiterDelegate.qml:67
-msgctxt "@info:placeholder Arbiter's ID"
-msgid "ID"
-msgstr "Tunniste"
-
-#: qml/components/ArbiterDelegate.qml:72 qml/components/ArbiterDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Arbiter"
-msgstr "Poista tuomari"
-
 #: qml/components/MenuBar.qml:29
 #, fuzzy
 #| msgctxt "@action:menu"
@@ -434,62 +399,6 @@ msgstr "Näkymä"
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Asetukset"
-
-#: qml/components/TiebreakDelegate.qml:33
-#: qml/components/TiebreakDelegate.qml:38
-msgctxt "@action:button"
-msgid "Configure tiebreak"
-msgstr "Katkaisupelin asetukset"
-
-#: qml/components/TiebreakDelegate.qml:54
-msgctxt "@action:button Move tiebreak up"
-msgid "Move Up"
-msgstr "Siirrä ylemmäs"
-
-#: qml/components/TiebreakDelegate.qml:59
-msgctxt "@action:button Move tiebreak up"
-msgid "Move up"
-msgstr "Siirrä ylemmäs"
-
-#: qml/components/TiebreakDelegate.qml:66
-msgctxt "@action:button Move tiebreak down"
-msgid "Move Down"
-msgstr "Siirrä alemmas"
-
-#: qml/components/TiebreakDelegate.qml:71
-msgctxt "@action:button Move tiebreak down"
-msgid "Move down"
-msgstr "Siirrä alemmas"
-
-#: qml/components/TiebreakDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Tiebreak"
-msgstr "Poista katkaisupeli"
-
-#: qml/components/TiebreakDelegate.qml:83
-msgctxt "@action:button"
-msgid "Delete tiebreak"
-msgstr "Poista katkaisupeli"
-
-#: qml/components/TimeControlDelegate.qml:37
-msgctxt "@label:textbox Number of moves"
-msgid "Moves"
-msgstr "Siirtoja"
-
-#: qml/components/TimeControlDelegate.qml:51
-msgctxt "@label:textbox Time control period time"
-msgid "Time (minutes)"
-msgstr "Aika (minuutteina)"
-
-#: qml/components/TimeControlDelegate.qml:65
-msgctxt "@label:textbox Time control period increment (per second)"
-msgid "Increment (seconds)"
-msgstr "Lisäys (sekunteina)"
-
-#: qml/components/TimeControlDelegate.qml:77
-msgctxt "@action:button Delete time control period"
-msgid "Delete"
-msgstr "Poista"
 
 #: qml/DeletePairingsDialog.qml:17
 msgctxt "@title"
@@ -724,7 +633,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "Lajittele pelaajat…"
 
-#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:152
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr "Avaa pelaajan tiedot"
@@ -872,7 +781,7 @@ msgid_plural "After Round %1"
 msgstr[0] "%1. kierroksen jälkeen"
 msgstr[1] "%1. kierroksen jälkeen"
 
-#: qml/StandingsPage.qml:165
+#: qml/StandingsPage.qml:173
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr "Ei vielä sijoituksia"
@@ -1129,26 +1038,6 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "Sijoitus"
 
-#: timecontrolmodel.cpp:38
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Blitz."
-msgstr "Ajanhallintana on Blitz."
-
-#: timecontrolmodel.cpp:40
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Rapid."
-msgstr "Ajanhallintana on Rapid."
-
-#: timecontrolmodel.cpp:42
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The time control is Rapid."
-msgctxt "@info"
-msgid "The time control is Standard."
-msgstr "Ajanhallintana on Rapid."
-
 #: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
@@ -1178,6 +1067,26 @@ msgstr "Wales"
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Alkuvahvuusluku"
+
+#: tournament/models/timecontrolmodel.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Blitz."
+msgstr "Ajanhallintana on Blitz."
+
+#: tournament/models/timecontrolmodel.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Rapid."
+msgstr "Ajanhallintana on Rapid."
+
+#: tournament/models/timecontrolmodel.cpp:42
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The time control is Rapid."
+msgctxt "@info"
+msgid "The time control is Standard."
+msgstr "Ajanhallintana on Rapid."
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, kde-format
@@ -1266,6 +1175,41 @@ msgstr "Virheellinen pelaaja ”%1” parissa ”%2”."
 msgctxt "@title:window"
 msgid "Add Tiebreak"
 msgstr "Lisää katkaisupeli"
+
+#: tournament/qml/ArbiterDelegate.qml:34
+msgctxt "@item:inlistbox Chief Arbiter"
+msgid "Chief"
+msgstr "Päätuomari"
+
+#: tournament/qml/ArbiterDelegate.qml:38
+msgctxt "@item:inlistbox Deputy Chief Arbiter"
+msgid "Deputy Chief"
+msgstr "Varapäätuomari"
+
+#: tournament/qml/ArbiterDelegate.qml:42
+msgctxt "@item:inlistbox"
+msgid "Arbiter"
+msgstr "Tuomari"
+
+#: tournament/qml/ArbiterDelegate.qml:53
+msgctxt "@info:placeholder Arbiter's Title"
+msgid "Title"
+msgstr "Otsikko"
+
+#: tournament/qml/ArbiterDelegate.qml:60
+msgctxt "@info:placeholder Arbiter's Name"
+msgid "Name"
+msgstr "Nimi"
+
+#: tournament/qml/ArbiterDelegate.qml:67
+msgctxt "@info:placeholder Arbiter's ID"
+msgid "ID"
+msgstr "Tunniste"
+
+#: tournament/qml/ArbiterDelegate.qml:72 tournament/qml/ArbiterDelegate.qml:78
+msgctxt "@action:button"
+msgid "Delete Arbiter"
+msgstr "Poista tuomari"
 
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
@@ -1376,7 +1320,7 @@ msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Lisää katkaisupeli"
 
-#: tournament/qml/SettingsFormatPage.qml:113
+#: tournament/qml/SettingsFormatPage.qml:111
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
 msgstr "Katkaisupelejä ei ole vielä asetettu."
@@ -1424,10 +1368,46 @@ msgctxt "@title Tournament Listings"
 msgid "Listings"
 msgstr "Paritukset"
 
+#: tournament/qml/TiebreakDelegate.qml:67
+#: tournament/qml/TiebreakDelegate.qml:72
+msgctxt "@action:button"
+msgid "Configure tiebreak"
+msgstr "Katkaisupelin asetukset"
+
+#: tournament/qml/TiebreakDelegate.qml:88
+msgctxt "@action:button"
+msgid "Delete Tiebreak"
+msgstr "Poista katkaisupeli"
+
+#: tournament/qml/TiebreakDelegate.qml:93
+msgctxt "@action:button"
+msgid "Delete tiebreak"
+msgstr "Poista katkaisupeli"
+
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
 msgid "Edit Tiebreak"
 msgstr "Muokkaa katkaisupeliä"
+
+#: tournament/qml/TimeControlDelegate.qml:37
+msgctxt "@label:textbox Number of moves"
+msgid "Moves"
+msgstr "Siirtoja"
+
+#: tournament/qml/TimeControlDelegate.qml:51
+msgctxt "@label:textbox Time control period time"
+msgid "Time (minutes)"
+msgstr "Aika (minuutteina)"
+
+#: tournament/qml/TimeControlDelegate.qml:65
+msgctxt "@label:textbox Time control period increment (per second)"
+msgid "Increment (seconds)"
+msgstr "Lisäys (sekunteina)"
+
+#: tournament/qml/TimeControlDelegate.qml:77
+msgctxt "@action:button Delete time control period"
+msgid "Delete"
+msgstr "Poista"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
@@ -1638,7 +1618,7 @@ msgstr "Voitettujen pelien määrä (yleisesti)"
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Tapahtui virhe paritettaessa kierrosta: %1"
 
-#: tournament/tournament.cpp:1258
+#: tournament/tournament.cpp:1260
 #, kde-format
 msgid "Couldn’t open file"
 msgstr "Tiedostoa ei voitu avata"
@@ -1668,6 +1648,22 @@ msgstr "Tuntematon tulos ”%1” parissa ”%2”."
 #, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr "Parituksessa ”%1” ei ole vastapelaajaa."
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move Up"
+#~ msgstr "Siirrä ylemmäs"
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move up"
+#~ msgstr "Siirrä ylemmäs"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move Down"
+#~ msgstr "Siirrä alemmas"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move down"
+#~ msgstr "Siirrä alemmas"
 
 #, fuzzy
 #~| msgid "Pairings"

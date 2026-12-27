@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-12-24 17:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -356,41 +356,6 @@ msgctxt "@title:menu"
 msgid "Help"
 msgstr "Yardım"
 
-#: qml/components/ArbiterDelegate.qml:34
-msgctxt "@item:inlistbox Chief Arbiter"
-msgid "Chief"
-msgstr "Başhakem"
-
-#: qml/components/ArbiterDelegate.qml:38
-msgctxt "@item:inlistbox Deputy Chief Arbiter"
-msgid "Deputy Chief"
-msgstr "Yardımcı Başhakem"
-
-#: qml/components/ArbiterDelegate.qml:42
-msgctxt "@item:inlistbox"
-msgid "Arbiter"
-msgstr "Hakem"
-
-#: qml/components/ArbiterDelegate.qml:53
-msgctxt "@info:placeholder Arbiter's Title"
-msgid "Title"
-msgstr "Unvan"
-
-#: qml/components/ArbiterDelegate.qml:60
-msgctxt "@info:placeholder Arbiter's Name"
-msgid "Name"
-msgstr "Ad"
-
-#: qml/components/ArbiterDelegate.qml:67
-msgctxt "@info:placeholder Arbiter's ID"
-msgid "ID"
-msgstr "Kimlik"
-
-#: qml/components/ArbiterDelegate.qml:72 qml/components/ArbiterDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Arbiter"
-msgstr "Hakemi Sil"
-
 #: qml/components/MenuBar.qml:29
 msgctxt "@title:menu"
 msgid "File"
@@ -416,62 +381,6 @@ msgstr "Görünüm"
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Ayarlar"
-
-#: qml/components/TiebreakDelegate.qml:33
-#: qml/components/TiebreakDelegate.qml:38
-msgctxt "@action:button"
-msgid "Configure tiebreak"
-msgstr "Eşitlik Bozmayı Yapılandır"
-
-#: qml/components/TiebreakDelegate.qml:54
-msgctxt "@action:button Move tiebreak up"
-msgid "Move Up"
-msgstr "Yukarı Taşı"
-
-#: qml/components/TiebreakDelegate.qml:59
-msgctxt "@action:button Move tiebreak up"
-msgid "Move up"
-msgstr "Yukarı Taşı"
-
-#: qml/components/TiebreakDelegate.qml:66
-msgctxt "@action:button Move tiebreak down"
-msgid "Move Down"
-msgstr "Aşağı Taşı"
-
-#: qml/components/TiebreakDelegate.qml:71
-msgctxt "@action:button Move tiebreak down"
-msgid "Move down"
-msgstr "Aşağı Taşı"
-
-#: qml/components/TiebreakDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Tiebreak"
-msgstr "Eşitlik Bozmayı Sil"
-
-#: qml/components/TiebreakDelegate.qml:83
-msgctxt "@action:button"
-msgid "Delete tiebreak"
-msgstr "Eşitlik Bozmayı Sil"
-
-#: qml/components/TimeControlDelegate.qml:37
-msgctxt "@label:textbox Number of moves"
-msgid "Moves"
-msgstr "Hareketler"
-
-#: qml/components/TimeControlDelegate.qml:51
-msgctxt "@label:textbox Time control period time"
-msgid "Time (minutes)"
-msgstr "Zaman (dakika)"
-
-#: qml/components/TimeControlDelegate.qml:65
-msgctxt "@label:textbox Time control period increment (per second)"
-msgid "Increment (seconds)"
-msgstr "Artım (saniye)"
-
-#: qml/components/TimeControlDelegate.qml:77
-msgctxt "@action:button Delete time control period"
-msgid "Delete"
-msgstr "Sil"
 
 #: qml/DeletePairingsDialog.qml:17
 msgctxt "@title"
@@ -708,7 +617,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "Oyuncuları Sırala…"
 
-#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:152
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr "Oyuncu Ayrıntılarını Aç"
@@ -853,7 +762,7 @@ msgid_plural "After Round %1"
 msgstr[0] "%1. Raunttan Sonra"
 msgstr[1] "%1. Raunttan Sonra"
 
-#: qml/StandingsPage.qml:165
+#: qml/StandingsPage.qml:173
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr "Henüz puan yok"
@@ -1101,24 +1010,6 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "Derece"
 
-#: timecontrolmodel.cpp:38
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Blitz."
-msgstr "Zaman denetimi Yıldırım olarak ayarlı."
-
-#: timecontrolmodel.cpp:40
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Rapid."
-msgstr "Zaman denetimi Hızlı olarak ayarlı."
-
-#: timecontrolmodel.cpp:42
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Standard."
-msgstr "Zaman denetimi Standart olarak ayarlı."
-
 #: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
@@ -1146,6 +1037,24 @@ msgstr "Galler"
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Başlangıç Derecesi"
+
+#: tournament/models/timecontrolmodel.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Blitz."
+msgstr "Zaman denetimi Yıldırım olarak ayarlı."
+
+#: tournament/models/timecontrolmodel.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Rapid."
+msgstr "Zaman denetimi Hızlı olarak ayarlı."
+
+#: tournament/models/timecontrolmodel.cpp:42
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Standard."
+msgstr "Zaman denetimi Standart olarak ayarlı."
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, kde-format
@@ -1232,6 +1141,41 @@ msgstr "“%2” eşleşmesinde geçersiz oyuncu “%1”."
 msgctxt "@title:window"
 msgid "Add Tiebreak"
 msgstr "Eşitlik Bozma Ekle"
+
+#: tournament/qml/ArbiterDelegate.qml:34
+msgctxt "@item:inlistbox Chief Arbiter"
+msgid "Chief"
+msgstr "Başhakem"
+
+#: tournament/qml/ArbiterDelegate.qml:38
+msgctxt "@item:inlistbox Deputy Chief Arbiter"
+msgid "Deputy Chief"
+msgstr "Yardımcı Başhakem"
+
+#: tournament/qml/ArbiterDelegate.qml:42
+msgctxt "@item:inlistbox"
+msgid "Arbiter"
+msgstr "Hakem"
+
+#: tournament/qml/ArbiterDelegate.qml:53
+msgctxt "@info:placeholder Arbiter's Title"
+msgid "Title"
+msgstr "Unvan"
+
+#: tournament/qml/ArbiterDelegate.qml:60
+msgctxt "@info:placeholder Arbiter's Name"
+msgid "Name"
+msgstr "Ad"
+
+#: tournament/qml/ArbiterDelegate.qml:67
+msgctxt "@info:placeholder Arbiter's ID"
+msgid "ID"
+msgstr "Kimlik"
+
+#: tournament/qml/ArbiterDelegate.qml:72 tournament/qml/ArbiterDelegate.qml:78
+msgctxt "@action:button"
+msgid "Delete Arbiter"
+msgstr "Hakemi Sil"
 
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
@@ -1336,7 +1280,7 @@ msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Eşitlik Bozma Ekle"
 
-#: tournament/qml/SettingsFormatPage.qml:113
+#: tournament/qml/SettingsFormatPage.qml:111
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
 msgstr "Henüz bir eşitliği bozan set olmadı."
@@ -1382,10 +1326,46 @@ msgctxt "@title Tournament Listings"
 msgid "Listings"
 msgstr "Listelemeler"
 
+#: tournament/qml/TiebreakDelegate.qml:67
+#: tournament/qml/TiebreakDelegate.qml:72
+msgctxt "@action:button"
+msgid "Configure tiebreak"
+msgstr "Eşitlik Bozmayı Yapılandır"
+
+#: tournament/qml/TiebreakDelegate.qml:88
+msgctxt "@action:button"
+msgid "Delete Tiebreak"
+msgstr "Eşitlik Bozmayı Sil"
+
+#: tournament/qml/TiebreakDelegate.qml:93
+msgctxt "@action:button"
+msgid "Delete tiebreak"
+msgstr "Eşitlik Bozmayı Sil"
+
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
 msgid "Edit Tiebreak"
 msgstr "Eşitlik Bozmayı Düzenle"
+
+#: tournament/qml/TimeControlDelegate.qml:37
+msgctxt "@label:textbox Number of moves"
+msgid "Moves"
+msgstr "Hareketler"
+
+#: tournament/qml/TimeControlDelegate.qml:51
+msgctxt "@label:textbox Time control period time"
+msgid "Time (minutes)"
+msgstr "Zaman (dakika)"
+
+#: tournament/qml/TimeControlDelegate.qml:65
+msgctxt "@label:textbox Time control period increment (per second)"
+msgid "Increment (seconds)"
+msgstr "Artım (saniye)"
+
+#: tournament/qml/TimeControlDelegate.qml:77
+msgctxt "@action:button Delete time control period"
+msgid "Delete"
+msgstr "Sil"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
@@ -1593,7 +1573,7 @@ msgstr "Kazanılan Oyunların Sayısı (Yüz Yüze)"
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Raunt eşleştirilirken bir hata oluştu: %1"
 
-#: tournament/tournament.cpp:1258
+#: tournament/tournament.cpp:1260
 #, kde-format
 msgid "Couldn’t open file"
 msgstr "Dosya açılamadı"
@@ -1623,6 +1603,22 @@ msgstr "“%2” eşleşmesinde bilinmeyen sonuç “%1”."
 #, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr "“%1” eşleşmesinin bir rakibi yok."
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move Up"
+#~ msgstr "Yukarı Taşı"
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move up"
+#~ msgstr "Yukarı Taşı"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move Down"
+#~ msgstr "Aşağı Taşı"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move down"
+#~ msgstr "Aşağı Taşı"
 
 #~ msgctxt "@action:menu"
 #~ msgid "Pairings"

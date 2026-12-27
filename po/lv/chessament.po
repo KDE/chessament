@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2025-11-09 11:05+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -380,53 +380,6 @@ msgctxt "@title:menu"
 msgid "Help"
 msgstr "Palīdzība"
 
-#: qml/components/ArbiterDelegate.qml:34
-msgctxt "@item:inlistbox Chief Arbiter"
-msgid "Chief"
-msgstr ""
-
-#: qml/components/ArbiterDelegate.qml:38
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Deputy chief arbiter"
-msgctxt "@item:inlistbox Deputy Chief Arbiter"
-msgid "Deputy Chief"
-msgstr "Galvenā arbitra vietnieks"
-
-#: qml/components/ArbiterDelegate.qml:42
-msgctxt "@item:inlistbox"
-msgid "Arbiter"
-msgstr ""
-
-#: qml/components/ArbiterDelegate.qml:53
-#, fuzzy
-#| msgctxt "@title:column Player Title"
-#| msgid "Title"
-msgctxt "@info:placeholder Arbiter's Title"
-msgid "Title"
-msgstr "Tituls"
-
-#: qml/components/ArbiterDelegate.qml:60
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
-msgctxt "@info:placeholder Arbiter's Name"
-msgid "Name"
-msgstr "Vārds"
-
-#: qml/components/ArbiterDelegate.qml:67
-msgctxt "@info:placeholder Arbiter's ID"
-msgid "ID"
-msgstr ""
-
-#: qml/components/ArbiterDelegate.qml:72 qml/components/ArbiterDelegate.qml:78
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Delete Tiebreak"
-msgctxt "@action:button"
-msgid "Delete Arbiter"
-msgstr "Dzēst neizšķirta izšķiršanu"
-
 #: qml/components/MenuBar.qml:29
 #, fuzzy
 #| msgctxt "@action:menu"
@@ -461,68 +414,6 @@ msgstr ""
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Iestatījumi"
-
-#: qml/components/TiebreakDelegate.qml:33
-#: qml/components/TiebreakDelegate.qml:38
-msgctxt "@action:button"
-msgid "Configure tiebreak"
-msgstr "Pielāgot neizšķirta izšķiršanu"
-
-#: qml/components/TiebreakDelegate.qml:54
-msgctxt "@action:button Move tiebreak up"
-msgid "Move Up"
-msgstr "Pārvietot augšup"
-
-#: qml/components/TiebreakDelegate.qml:59
-msgctxt "@action:button Move tiebreak up"
-msgid "Move up"
-msgstr "Pārvietot augšup"
-
-#: qml/components/TiebreakDelegate.qml:66
-msgctxt "@action:button Move tiebreak down"
-msgid "Move Down"
-msgstr "Pārvietot lejup"
-
-#: qml/components/TiebreakDelegate.qml:71
-msgctxt "@action:button Move tiebreak down"
-msgid "Move down"
-msgstr "Pārvietot lejup"
-
-#: qml/components/TiebreakDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Tiebreak"
-msgstr "Dzēst neizšķirta izšķiršanu"
-
-#: qml/components/TiebreakDelegate.qml:83
-msgctxt "@action:button"
-msgid "Delete tiebreak"
-msgstr "Dzēst neizšķirta izšķiršanu"
-
-#: qml/components/TimeControlDelegate.qml:37
-#, fuzzy
-#| msgctxt "@action:button Move tiebreak up"
-#| msgid "Move Up"
-msgctxt "@label:textbox Number of moves"
-msgid "Moves"
-msgstr "Pārvietot augšup"
-
-#: qml/components/TimeControlDelegate.qml:51
-msgctxt "@label:textbox Time control period time"
-msgid "Time (minutes)"
-msgstr ""
-
-#: qml/components/TimeControlDelegate.qml:65
-msgctxt "@label:textbox Time control period increment (per second)"
-msgid "Increment (seconds)"
-msgstr ""
-
-#: qml/components/TimeControlDelegate.qml:77
-#, fuzzy
-#| msgctxt "@title:column Name of the White Player"
-#| msgid "White Player"
-msgctxt "@action:button Delete time control period"
-msgid "Delete"
-msgstr "Balto spēlētājs"
 
 #: qml/DeletePairingsDialog.qml:17
 msgctxt "@title"
@@ -800,7 +691,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "Kārtot spēlētājus…"
 
-#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:152
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr ""
@@ -961,7 +852,7 @@ msgstr[0] "Veidot pārus %1. kārtai"
 msgstr[1] "Veidot pārus %1. kārtai"
 msgstr[2] "Veidot pārus %1. kārtai"
 
-#: qml/StandingsPage.qml:165
+#: qml/StandingsPage.qml:173
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr "Rezultātu vēl nav"
@@ -1264,24 +1155,6 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "Vieta"
 
-#: timecontrolmodel.cpp:38
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Blitz."
-msgstr ""
-
-#: timecontrolmodel.cpp:40
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Rapid."
-msgstr ""
-
-#: timecontrolmodel.cpp:42
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Standard."
-msgstr ""
-
 #: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
@@ -1311,6 +1184,24 @@ msgstr ""
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Sākuma rinda"
+
+#: tournament/models/timecontrolmodel.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Blitz."
+msgstr ""
+
+#: tournament/models/timecontrolmodel.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Rapid."
+msgstr ""
+
+#: tournament/models/timecontrolmodel.cpp:42
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Standard."
+msgstr ""
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, fuzzy, kde-format
@@ -1403,6 +1294,53 @@ msgstr "Nederīgs spēlētājs „%1“ pāra izveidošanai „%2“."
 msgctxt "@title:window"
 msgid "Add Tiebreak"
 msgstr "Pievienot neizšķirta izšķiršanu"
+
+#: tournament/qml/ArbiterDelegate.qml:34
+msgctxt "@item:inlistbox Chief Arbiter"
+msgid "Chief"
+msgstr ""
+
+#: tournament/qml/ArbiterDelegate.qml:38
+#, fuzzy
+#| msgctxt "@label:textbox"
+#| msgid "Deputy chief arbiter"
+msgctxt "@item:inlistbox Deputy Chief Arbiter"
+msgid "Deputy Chief"
+msgstr "Galvenā arbitra vietnieks"
+
+#: tournament/qml/ArbiterDelegate.qml:42
+msgctxt "@item:inlistbox"
+msgid "Arbiter"
+msgstr ""
+
+#: tournament/qml/ArbiterDelegate.qml:53
+#, fuzzy
+#| msgctxt "@title:column Player Title"
+#| msgid "Title"
+msgctxt "@info:placeholder Arbiter's Title"
+msgid "Title"
+msgstr "Tituls"
+
+#: tournament/qml/ArbiterDelegate.qml:60
+#, fuzzy
+#| msgctxt "@title:column Player Name"
+#| msgid "Name"
+msgctxt "@info:placeholder Arbiter's Name"
+msgid "Name"
+msgstr "Vārds"
+
+#: tournament/qml/ArbiterDelegate.qml:67
+msgctxt "@info:placeholder Arbiter's ID"
+msgid "ID"
+msgstr ""
+
+#: tournament/qml/ArbiterDelegate.qml:72 tournament/qml/ArbiterDelegate.qml:78
+#, fuzzy
+#| msgctxt "@action:button"
+#| msgid "Delete Tiebreak"
+msgctxt "@action:button"
+msgid "Delete Arbiter"
+msgstr "Dzēst neizšķirta izšķiršanu"
 
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
@@ -1520,7 +1458,7 @@ msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Pievienot neizšķirta izšķiršanu"
 
-#: tournament/qml/SettingsFormatPage.qml:113
+#: tournament/qml/SettingsFormatPage.qml:111
 #, fuzzy
 #| msgctxt "@info:placeholder"
 #| msgid "No players yet"
@@ -1580,10 +1518,52 @@ msgctxt "@title Tournament Listings"
 msgid "Listings"
 msgstr "Pāri"
 
+#: tournament/qml/TiebreakDelegate.qml:67
+#: tournament/qml/TiebreakDelegate.qml:72
+msgctxt "@action:button"
+msgid "Configure tiebreak"
+msgstr "Pielāgot neizšķirta izšķiršanu"
+
+#: tournament/qml/TiebreakDelegate.qml:88
+msgctxt "@action:button"
+msgid "Delete Tiebreak"
+msgstr "Dzēst neizšķirta izšķiršanu"
+
+#: tournament/qml/TiebreakDelegate.qml:93
+msgctxt "@action:button"
+msgid "Delete tiebreak"
+msgstr "Dzēst neizšķirta izšķiršanu"
+
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
 msgid "Edit Tiebreak"
 msgstr "Rediģēt neizšķirtu izšķiršanu"
+
+#: tournament/qml/TimeControlDelegate.qml:37
+#, fuzzy
+#| msgctxt "@action:button Move tiebreak up"
+#| msgid "Move Up"
+msgctxt "@label:textbox Number of moves"
+msgid "Moves"
+msgstr "Pārvietot augšup"
+
+#: tournament/qml/TimeControlDelegate.qml:51
+msgctxt "@label:textbox Time control period time"
+msgid "Time (minutes)"
+msgstr ""
+
+#: tournament/qml/TimeControlDelegate.qml:65
+msgctxt "@label:textbox Time control period increment (per second)"
+msgid "Increment (seconds)"
+msgstr ""
+
+#: tournament/qml/TimeControlDelegate.qml:77
+#, fuzzy
+#| msgctxt "@title:column Name of the White Player"
+#| msgid "White Player"
+msgctxt "@action:button Delete time control period"
+msgid "Delete"
+msgstr "Balto spēlētājs"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
@@ -1812,7 +1792,7 @@ msgstr "Uzvaru skaits"
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Pārojot kārtu, notika kļūda: %1"
 
-#: tournament/tournament.cpp:1258
+#: tournament/tournament.cpp:1260
 #, fuzzy, kde-format
 #| msgid "Couldn't open file"
 msgid "Couldn’t open file"
@@ -1849,6 +1829,22 @@ msgstr "Nezināms rezultāts „%1“, pārojot „%2“."
 #| msgid "Pairing \"%1\" has no opponent."
 msgid "Pairing “%1” has no opponent."
 msgstr "Pārim „%1“ nav pretinieka."
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move Up"
+#~ msgstr "Pārvietot augšup"
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move up"
+#~ msgstr "Pārvietot augšup"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move Down"
+#~ msgstr "Pārvietot lejup"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move down"
+#~ msgstr "Pārvietot lejup"
 
 #, fuzzy
 #~| msgid "Pairings"

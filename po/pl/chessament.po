@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-26 01:01+0000\n"
+"POT-Creation-Date: 2026-12-27 01:00+0000\n"
 "PO-Revision-Date: 2026-03-21 06:45+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -380,53 +380,6 @@ msgctxt "@title:menu"
 msgid "Help"
 msgstr "Pomoc"
 
-#: qml/components/ArbiterDelegate.qml:34
-msgctxt "@item:inlistbox Chief Arbiter"
-msgid "Chief"
-msgstr ""
-
-#: qml/components/ArbiterDelegate.qml:38
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Deputy chief arbiter"
-msgctxt "@item:inlistbox Deputy Chief Arbiter"
-msgid "Deputy Chief"
-msgstr "Upoważniony głównego arbitra"
-
-#: qml/components/ArbiterDelegate.qml:42
-msgctxt "@item:inlistbox"
-msgid "Arbiter"
-msgstr ""
-
-#: qml/components/ArbiterDelegate.qml:53
-#, fuzzy
-#| msgctxt "@title:column Player Title"
-#| msgid "Title"
-msgctxt "@info:placeholder Arbiter's Title"
-msgid "Title"
-msgstr "Tytuł"
-
-#: qml/components/ArbiterDelegate.qml:60
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
-msgctxt "@info:placeholder Arbiter's Name"
-msgid "Name"
-msgstr "Nazwa"
-
-#: qml/components/ArbiterDelegate.qml:67
-msgctxt "@info:placeholder Arbiter's ID"
-msgid "ID"
-msgstr ""
-
-#: qml/components/ArbiterDelegate.qml:72 qml/components/ArbiterDelegate.qml:78
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Delete Tiebreak"
-msgctxt "@action:button"
-msgid "Delete Arbiter"
-msgstr "Usuń przełamanie remisu"
-
 #: qml/components/MenuBar.qml:29
 #, fuzzy
 #| msgctxt "@action:menu"
@@ -464,68 +417,6 @@ msgstr "Widok"
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Ustawienia"
-
-#: qml/components/TiebreakDelegate.qml:33
-#: qml/components/TiebreakDelegate.qml:38
-msgctxt "@action:button"
-msgid "Configure tiebreak"
-msgstr "Ustawienia przełamania remisu"
-
-#: qml/components/TiebreakDelegate.qml:54
-msgctxt "@action:button Move tiebreak up"
-msgid "Move Up"
-msgstr "Przesuń w górę"
-
-#: qml/components/TiebreakDelegate.qml:59
-msgctxt "@action:button Move tiebreak up"
-msgid "Move up"
-msgstr "Przesuń w górę"
-
-#: qml/components/TiebreakDelegate.qml:66
-msgctxt "@action:button Move tiebreak down"
-msgid "Move Down"
-msgstr "Przesuń w dół"
-
-#: qml/components/TiebreakDelegate.qml:71
-msgctxt "@action:button Move tiebreak down"
-msgid "Move down"
-msgstr "Przesuń w dół"
-
-#: qml/components/TiebreakDelegate.qml:78
-msgctxt "@action:button"
-msgid "Delete Tiebreak"
-msgstr "Usuń przełamanie remisu"
-
-#: qml/components/TiebreakDelegate.qml:83
-msgctxt "@action:button"
-msgid "Delete tiebreak"
-msgstr "Usuń przełamanie remisu"
-
-#: qml/components/TimeControlDelegate.qml:37
-#, fuzzy
-#| msgctxt "@action:button Move tiebreak up"
-#| msgid "Move Up"
-msgctxt "@label:textbox Number of moves"
-msgid "Moves"
-msgstr "Przesuń w górę"
-
-#: qml/components/TimeControlDelegate.qml:51
-msgctxt "@label:textbox Time control period time"
-msgid "Time (minutes)"
-msgstr ""
-
-#: qml/components/TimeControlDelegate.qml:65
-msgctxt "@label:textbox Time control period increment (per second)"
-msgid "Increment (seconds)"
-msgstr ""
-
-#: qml/components/TimeControlDelegate.qml:77
-#, fuzzy
-#| msgctxt "@action:button Delete Rating List"
-#| msgid "Delete"
-msgctxt "@action:button Delete time control period"
-msgid "Delete"
-msgstr "Usuń"
 
 #: qml/DeletePairingsDialog.qml:17
 msgctxt "@title"
@@ -816,7 +707,7 @@ msgctxt "@action:intoolbar"
 msgid "Sort Players…"
 msgstr "Uszereguj graczy…"
 
-#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:144
+#: qml/PlayersPage.qml:157 qml/StandingsPage.qml:152
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
 msgstr "Otwórz szczegóły gracza"
@@ -973,7 +864,7 @@ msgstr[0] "Po rundzie %1"
 msgstr[1] "Po rundzie %1"
 msgstr[2] "Po rundzie %1"
 
-#: qml/StandingsPage.qml:165
+#: qml/StandingsPage.qml:173
 msgctxt "@info:placeholder"
 msgid "No standings yet"
 msgstr "Nie ma jeszcze żadnych wyników"
@@ -1275,24 +1166,6 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "Poziom"
 
-#: timecontrolmodel.cpp:38
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Blitz."
-msgstr ""
-
-#: timecontrolmodel.cpp:40
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Rapid."
-msgstr ""
-
-#: timecontrolmodel.cpp:42
-#, kde-format
-msgctxt "@info"
-msgid "The time control is Standard."
-msgstr ""
-
 #: tournament/event.cpp:225 tournament/event.cpp:234
 #, kde-kuit-format
 msgctxt "@info"
@@ -1322,6 +1195,24 @@ msgstr "Walia"
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Początkowy poziom"
+
+#: tournament/models/timecontrolmodel.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Blitz."
+msgstr ""
+
+#: tournament/models/timecontrolmodel.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Rapid."
+msgstr ""
+
+#: tournament/models/timecontrolmodel.cpp:42
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Standard."
+msgstr ""
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
 #, fuzzy, kde-format
@@ -1415,6 +1306,53 @@ msgstr "Nieprawidłowy gracz \"%1\" w parowaniu\"%2\"."
 msgctxt "@title:window"
 msgid "Add Tiebreak"
 msgstr "Dodaj przełamanie remisu"
+
+#: tournament/qml/ArbiterDelegate.qml:34
+msgctxt "@item:inlistbox Chief Arbiter"
+msgid "Chief"
+msgstr ""
+
+#: tournament/qml/ArbiterDelegate.qml:38
+#, fuzzy
+#| msgctxt "@label:textbox"
+#| msgid "Deputy chief arbiter"
+msgctxt "@item:inlistbox Deputy Chief Arbiter"
+msgid "Deputy Chief"
+msgstr "Upoważniony głównego arbitra"
+
+#: tournament/qml/ArbiterDelegate.qml:42
+msgctxt "@item:inlistbox"
+msgid "Arbiter"
+msgstr ""
+
+#: tournament/qml/ArbiterDelegate.qml:53
+#, fuzzy
+#| msgctxt "@title:column Player Title"
+#| msgid "Title"
+msgctxt "@info:placeholder Arbiter's Title"
+msgid "Title"
+msgstr "Tytuł"
+
+#: tournament/qml/ArbiterDelegate.qml:60
+#, fuzzy
+#| msgctxt "@title:column Player Name"
+#| msgid "Name"
+msgctxt "@info:placeholder Arbiter's Name"
+msgid "Name"
+msgstr "Nazwa"
+
+#: tournament/qml/ArbiterDelegate.qml:67
+msgctxt "@info:placeholder Arbiter's ID"
+msgid "ID"
+msgstr ""
+
+#: tournament/qml/ArbiterDelegate.qml:72 tournament/qml/ArbiterDelegate.qml:78
+#, fuzzy
+#| msgctxt "@action:button"
+#| msgid "Delete Tiebreak"
+msgctxt "@action:button"
+msgid "Delete Arbiter"
+msgstr "Usuń przełamanie remisu"
 
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
@@ -1532,7 +1470,7 @@ msgctxt "@action:button"
 msgid "Add Tiebreak"
 msgstr "Dodaj przełamanie remisu"
 
-#: tournament/qml/SettingsFormatPage.qml:113
+#: tournament/qml/SettingsFormatPage.qml:111
 #, fuzzy
 #| msgctxt "@info:placeholder"
 #| msgid "No players yet"
@@ -1592,10 +1530,52 @@ msgctxt "@title Tournament Listings"
 msgid "Listings"
 msgstr "Parowania"
 
+#: tournament/qml/TiebreakDelegate.qml:67
+#: tournament/qml/TiebreakDelegate.qml:72
+msgctxt "@action:button"
+msgid "Configure tiebreak"
+msgstr "Ustawienia przełamania remisu"
+
+#: tournament/qml/TiebreakDelegate.qml:88
+msgctxt "@action:button"
+msgid "Delete Tiebreak"
+msgstr "Usuń przełamanie remisu"
+
+#: tournament/qml/TiebreakDelegate.qml:93
+msgctxt "@action:button"
+msgid "Delete tiebreak"
+msgstr "Usuń przełamanie remisu"
+
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
 msgid "Edit Tiebreak"
 msgstr "Zmień przełamanie remisu"
+
+#: tournament/qml/TimeControlDelegate.qml:37
+#, fuzzy
+#| msgctxt "@action:button Move tiebreak up"
+#| msgid "Move Up"
+msgctxt "@label:textbox Number of moves"
+msgid "Moves"
+msgstr "Przesuń w górę"
+
+#: tournament/qml/TimeControlDelegate.qml:51
+msgctxt "@label:textbox Time control period time"
+msgid "Time (minutes)"
+msgstr ""
+
+#: tournament/qml/TimeControlDelegate.qml:65
+msgctxt "@label:textbox Time control period increment (per second)"
+msgid "Increment (seconds)"
+msgstr ""
+
+#: tournament/qml/TimeControlDelegate.qml:77
+#, fuzzy
+#| msgctxt "@action:button Delete Rating List"
+#| msgid "Delete"
+msgctxt "@action:button Delete time control period"
+msgid "Delete"
+msgstr "Usuń"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
@@ -1828,7 +1808,7 @@ msgstr "Liczba gier wygranych (na szachownicy)"
 msgid "An error ocurred while pairing the round: %1"
 msgstr "Wystąpił błąd podczas parowania rundy: %1"
 
-#: tournament/tournament.cpp:1258
+#: tournament/tournament.cpp:1260
 #, fuzzy, kde-format
 #| msgid "Couldn't open file"
 msgid "Couldn’t open file"
@@ -1865,6 +1845,22 @@ msgstr "Nieznany wynik \"%1\" przy parowaniu \"%2\"."
 #| msgid "Pairing \"%1\" has no opponent."
 msgid "Pairing “%1” has no opponent."
 msgstr "Parowanie \"%1\" nie ma przeciwnika."
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move Up"
+#~ msgstr "Przesuń w górę"
+
+#~ msgctxt "@action:button Move tiebreak up"
+#~ msgid "Move up"
+#~ msgstr "Przesuń w górę"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move Down"
+#~ msgstr "Przesuń w dół"
+
+#~ msgctxt "@action:button Move tiebreak down"
+#~ msgid "Move down"
+#~ msgstr "Przesuń w dół"
 
 #, fuzzy
 #~| msgid "Pairings"
