@@ -6,6 +6,7 @@ target_include_directories(tournament PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 target_sources(tournament PRIVATE
     arbitersmodel.cpp
     listingsmodel.cpp
+    ratinglistmodel.cpp
     roundmodel.cpp
     tiebreakmodel.cpp
     timecontrolmodel.cpp

@@ -7,7 +7,7 @@
 #include <QCoroQmlTask>
 #include <qqmlregistration.h>
 
-#include "tournament/ratinglists/ratinglist.h"
+#include "ratinglists/ratinglist.h"
 
 class RatingListModel : public QAbstractListModel
 {

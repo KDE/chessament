@@ -54,7 +54,6 @@ ecm_add_qml_module(chessament_static
         documents.cpp
         pairingmodel.cpp
         playersmodel.cpp
-        ratinglistmodel.cpp
         searchplayersmodel.cpp
         standingsmodel.cpp
     IMPORTS
@@ -68,7 +67,6 @@ ecm_add_qml_module(chessament_static
 
 kde_source_files_enable_exceptions(
     controller.cpp
-    ratinglistmodel.cpp
     searchplayersmodel.cpp
 )
 

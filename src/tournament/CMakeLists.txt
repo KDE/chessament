@@ -81,6 +81,10 @@ target_link_libraries(tournament PUBLIC
     QCoro6::Qml
 )
 
+kde_source_files_enable_exceptions(
+    ${CMAKE_CURRENT_SOURCE_DIR}/models/ratinglistmodel.cpp
+)
+
 if (BUILD_EXPERIMENTAL)
     kde_source_files_enable_exceptions(
         ${CMAKE_CURRENT_SOURCE_DIR}/sync/account.cpp
