@@ -102,8 +102,15 @@ QHash<int, QByteArray> ArbitersModel::roleNames() const
 
 void ArbitersModel::addArbiter()
 {
-    beginInsertRows({}, rowCount(), rowCount());
-    m_tournament->arbiters().addArbiter(std::make_unique<Arbiter>());
+    const auto count = rowCount();
+
+    auto arbiter = std::make_unique<Arbiter>();
+    if (count == 0) {
+        arbiter->setRole(Arbiter::Role::Chief);
+    }
+
+    beginInsertRows({}, count, count);
+    m_tournament->arbiters().addArbiter(std::move(arbiter));
     endInsertRows();
 
     m_tournament->saveArbiters();
