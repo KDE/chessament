@@ -22,12 +22,12 @@ void RatingList::setId(int id)
 
 RatingList::Format RatingList::format() const
 {
-    return m_format;
+    return RatingList::Format(m_extra["format"_L1].toInt());
 }
 
 void RatingList::setFormat(RatingList::Format format)
 {
-    m_format = format;
+    m_extra["format"_L1] = std::to_underlying(format);
 }
 
 QString RatingList::name() const

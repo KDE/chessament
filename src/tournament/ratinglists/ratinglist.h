@@ -54,7 +54,6 @@ public Q_SLOTS:
 
 private:
     int m_id{};
-    RatingList::Format m_format;
     QString m_name;
     QString m_url;
     QDateTime m_lastModified;
