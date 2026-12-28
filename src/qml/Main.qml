@@ -24,7 +24,9 @@ Actions.StatefulWindow {
     windowName: "Main"
 
     application: Actions.Application {
-        configurationView: Settings.ChessamentConfigurationView {}
+        configurationView: Settings.ChessamentConfigurationView {
+            window: root
+        }
     }
 
     ChessamentActions {
