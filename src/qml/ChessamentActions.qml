@@ -21,7 +21,7 @@ Item {
         Actions.ActionData {
             name: "new_tournament"
             icon.name: "document-new-symbolic"
-            text: KI18n.i18nc("@action:inmenu", "New tournament…")
+            text: KI18n.i18nc("@action:inmenu", "New Tournament…")
             defaultShortcut: "Ctrl+N"
         }
 
@@ -36,14 +36,14 @@ Item {
         Actions.ActionData {
             name: "import_trf"
             icon.name: "document-import-symbolic"
-            text: KI18n.i18nc("@action:inmenu", "Import tournament report…")
+            text: KI18n.i18nc("@action:inmenu", "Import Tournament Report…")
             defaultShortcut: "Ctrl+I"
         }
 
         Actions.ActionData {
             name: "export_trf"
             icon.name: "document-export-symbolic"
-            text: KI18n.i18nc("@action:inmenu", "Export tournament report…")
+            text: KI18n.i18nc("@action:inmenu", "Export Tournament Report…")
         }
     }
 
@@ -80,7 +80,7 @@ Item {
 
         Actions.ActionData {
             name: "hide_finished_games"
-            text: KI18n.i18nc("@option:check", "Hide finished games")
+            text: KI18n.i18nc("@option:check", "Hide Finished Games")
             checkable: true
         }
     }

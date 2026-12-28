@@ -47,7 +47,7 @@ Kirigami.Page {
 
                 FormCard.FormButtonDelegate {
                     action: root.newEventAction
-                    text: KI18n.i18nc("@action:inmenu", "New tournament…")
+                    text: KI18n.i18nc("@action:inmenu", "New Tournament…")
                 }
 
                 FormCard.FormButtonDelegate {
