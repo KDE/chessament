@@ -10,9 +10,12 @@
 class RatingList : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_UNCREATABLE("")
 
 public:
     enum class Format {
+        Unknown,
         International,
         Andalusia,
         Catalonia,
@@ -36,6 +39,10 @@ public:
     QJsonObject &extra();
 
     [[nodiscard]] QByteArray extraString() const;
+
+    static QList<RatingList::Format> availableFormats();
+
+    static QString formatString(RatingList::Format format);
 
     static bool isSupportedUrl(const QString &location);
 

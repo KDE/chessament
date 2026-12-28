@@ -19,6 +19,7 @@ class RatingListModel : public QAbstractListModel
 public:
     enum RatingListRole {
         ListIDRole = Qt::UserRole,
+        Description,
     };
     Q_ENUM(RatingListRole);
 
@@ -35,6 +36,10 @@ public:
     Q_INVOKABLE QCoro::QmlTask deleteList(int row);
 
     Q_INVOKABLE static bool isSupportedUrl(const QString &location);
+
+    Q_INVOKABLE static QList<RatingList::Format> availableFormats();
+
+    Q_INVOKABLE static QString formatString(RatingList::Format format);
 
 public Q_SLOTS:
     void setStatus(const QString &status);

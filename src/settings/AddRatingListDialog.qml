@@ -17,7 +17,7 @@ import org.kde.kirigamiaddons.formcard as FormCard
 import org.kde.chessament.tournament
 
 FormCard.FormCardDialog {
-    id: dialog
+    id: root
 
     required property RatingListModel model
 
@@ -29,7 +29,7 @@ FormCard.FormCardDialog {
             State {
                 name: "importing"
                 PropertyChanges {
-                    dialog.closePolicy: Controls.Dialog.NoAutoClose
+                    root.closePolicy: Controls.Dialog.NoAutoClose
                     nameField.visible: false
                     urlField.visible: false
                     formatField.visible: false
@@ -38,7 +38,7 @@ FormCard.FormCardDialog {
                         visible: true
                         textItem.horizontalAlignment: Text.AlignHCenter
                     }
-                    dialog.footer.visible: false
+                    root.footer.visible: false
                     importButton.visible: false
                 }
             },
@@ -75,9 +75,9 @@ FormCard.FormCardDialog {
     function importList(): void {
         stateGroup.state = "importing";
 
-        dialog.model.importRatingList(formatField.currentValue, nameField.text, urlField.text).then(error => {
+        root.model.importRatingList(formatField.currentValue, nameField.text, urlField.text).then(error => {
             if (error) {
-                dialog.error = error;
+                root.error = error;
             }
             stateGroup.state = "finished";
         });
@@ -109,26 +109,18 @@ FormCard.FormCardDialog {
             Controls.ToolTip.delay: Kirigami.Units.toolTipDelay
         }
         status: Kirigami.MessageType.Error
-        statusMessage: urlField.text.length > 0 && !dialog.model.isSupportedUrl(urlField.text) ? KI18n.i18nc("@info", "File not supported.") : ""
+        statusMessage: urlField.text.length > 0 && !root.model.isSupportedUrl(urlField.text) ? KI18n.i18nc("@info", "File not supported.") : ""
     }
 
     FormCard.FormComboBoxDelegate {
         id: formatField
         text: KI18n.i18nc("@label:listbox", "File format")
-        model: [
-            {
-                type: 0,
-                name: KI18n.i18nc("@item:inlistbox", "International Chess Federation")
-            },
-            {
-                type: 1,
-                name: KI18n.i18nc("@item:inlistbox", "Andalusian Chess Federation")
-            },
-            {
-                type: 2,
-                name: KI18n.i18nc("@item:inlistbox", "Catalan Chess Federation")
-            },
-        ]
+        model: root.model.availableFormats().map(function (format: int): var {
+            return {
+                type: format,
+                name: root.model.formatString(format)
+            };
+        })
         textRole: "name"
         valueRole: "type"
     }
@@ -146,7 +138,7 @@ FormCard.FormCardDialog {
 
     FormCard.FormTextDelegate {
         id: label
-        text: dialog.error.length > 0 ? dialog.error : dialog.model.status
+        text: root.error.length > 0 ? root.error : root.model.status
         textItem {
             elide: Text.ElideNone
             wrapMode: Text.Wrap
@@ -167,8 +159,8 @@ FormCard.FormCardDialog {
             id: importButton
             text: KI18n.i18nc("@action:button", "Import")
             icon.name: "document-import-symbolic"
-            enabled: nameField.text.trim().length > 0 && formatField.currentIndex >= 0 && dialog.model.isSupportedUrl(urlField.text)
-            onClicked: dialog.importList()
+            enabled: nameField.text.trim().length > 0 && formatField.currentIndex >= 0 && root.model.isSupportedUrl(urlField.text)
+            onClicked: root.importList()
 
             Controls.DialogButtonBox.buttonRole: Controls.DialogButtonBox.ActionRole
         }

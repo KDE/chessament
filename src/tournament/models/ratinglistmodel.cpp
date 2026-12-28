@@ -33,6 +33,12 @@ QVariant RatingListModel::data(const QModelIndex &index, int role) const
         return list->name();
     case RatingListModel::RatingListRole::ListIDRole:
         return list->id();
+    case RatingListModel::RatingListRole::Description:
+        if (list->format() != RatingList::Format::Unknown) {
+            const auto locale = QLocale{};
+            const auto lastModified = locale.toString(list->lastModified(), locale.dateTimeFormat(QLocale::FormatType::ShortFormat));
+            return i18nc("@info %2 is a date and time", "%1 · Last updated: %2", RatingList::formatString(list->format()), lastModified);
+        }
     }
 
     return {};
@@ -43,6 +49,7 @@ QHash<int, QByteArray> RatingListModel::roleNames() const
     return {
         {Qt::DisplayRole, "name"},
         {RatingListModel::RatingListRole::ListIDRole, "listId"},
+        {RatingListModel::RatingListRole::Description, "description"},
     };
 }
 
@@ -107,6 +114,16 @@ QCoro::Task<> RatingListModel::remove(int row)
 bool RatingListModel::isSupportedUrl(const QString &location)
 {
     return RatingList::isSupportedUrl(location);
+}
+
+QList<RatingList::Format> RatingListModel::availableFormats()
+{
+    return RatingList::availableFormats();
+}
+
+QString RatingListModel::formatString(RatingList::Format format)
+{
+    return RatingList::formatString(format);
 }
 
 #include "moc_ratinglistmodel.cpp"

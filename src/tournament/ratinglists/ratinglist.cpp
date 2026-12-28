@@ -3,6 +3,8 @@
 
 #include "ratinglist.h"
 
+#include <KLocalizedString>
+
 using namespace Qt::StringLiterals;
 
 RatingList::RatingList(QString name)
@@ -78,6 +80,29 @@ void RatingList::setExtra(const QByteArray &extra)
     Q_ASSERT(doc.isObject());
 
     m_extra = doc.object();
+}
+
+QList<RatingList::Format> RatingList::availableFormats()
+{
+    return {
+        RatingList::Format::International,
+        RatingList::Format::Andalusia,
+        RatingList::Format::Catalonia,
+    };
+}
+
+QString RatingList::formatString(RatingList::Format format)
+{
+    switch (format) {
+    case RatingList::Format::International:
+        return i18nc("@item:inlistbox", "International Chess Federation");
+    case RatingList::Format::Andalusia:
+        return i18nc("@item:inlistbox", "Andalusian Chess Federation");
+    case RatingList::Format::Catalonia:
+        return i18nc("@item:inlistbox", "Catalan Chess Federation");
+    default:
+        return {};
+    }
 }
 
 bool RatingList::isSupportedUrl(const QString &location)

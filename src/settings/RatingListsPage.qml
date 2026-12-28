@@ -41,8 +41,10 @@ FormCard.FormCardPage {
             delegate: FormCard.FormTextDelegate {
                 id: listDelegate
 
-                required property string name
                 required property int row
+
+                required property string name
+                required description
 
                 text: listDelegate.name
                 trailing: Controls.Button {
