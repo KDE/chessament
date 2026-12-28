@@ -85,7 +85,7 @@
     <p xml:lang="it">Chessament è un gestore di tornei di scacchi. Attualmente supporta tornei individuali con sistema svizzero.</p>
     <p xml:lang="ka">Chessament ჭადრაკის ტურნამენტის მმართველია. მას ამჟამად ინდივიდუალური შვეიცარიული სისტემის ტურნამენტების მხარდაჭერა გააჩნია.</p>
     <p xml:lang="ko">Chessament는 체스 토너먼트 관리자입니다. 개인 스위스식 토너먼트를 지원합니다.</p>
-    <p xml:lang="lv">„Chessament“ ir šaha turnīru pārvaldnieks. Šī programma šobrīd atbalsta dažāda veida Šveices sistēmas turnīrus.</p>
+    <p xml:lang="lv">„Chessament“ ir šaha turnīru pārvaldnieks. Šī lietotne šobrīd atbalsta individuālos Šveices sistēmas turnīrus.</p>
     <p xml:lang="nl">Chessament is een beheerder van schaaktoernooien. Het ondersteunt op dit moment individuele toernooien volgens het Zwitserse systeem.</p>
     <p xml:lang="pl">Chessament jest programem do zarządzania turniejami szachowymi. Obecnie obsługuje pojedyncze turnieje w systemie szwajcarskim.</p>
     <p xml:lang="pt-BR">Chessament é um gerenciador de torneios de xadrez. Atualmente, ele suporta torneios individuais no sistema suíço.</p>
@@ -140,6 +140,7 @@
       <caption xml:lang="he">תצוגת שחקנים</caption>
       <caption xml:lang="it">Vista giocatori</caption>
       <caption xml:lang="ka">მოთამაშის ფერი</caption>
+      <caption xml:lang="lv">Spēlētāju skats</caption>
       <caption xml:lang="nl">Weergave van spelers</caption>
       <caption xml:lang="pt-BR">Visão dos jogadores</caption>
       <caption xml:lang="ru">Список игроков</caption>
@@ -167,6 +168,7 @@
       <caption xml:lang="he">תצוגת שיבוצים</caption>
       <caption xml:lang="it">Vista abbinamenti</caption>
       <caption xml:lang="ka">დაწყვილებების ხედი</caption>
+      <caption xml:lang="lv">Pāru skats</caption>
       <caption xml:lang="nl">Weergave van paren</caption>
       <caption xml:lang="pt-BR">Visão dos pares</caption>
       <caption xml:lang="ru">Пары</caption>
@@ -194,6 +196,7 @@
       <caption xml:lang="he">תצוגת עמדות</caption>
       <caption xml:lang="it">Vista posizioni</caption>
       <caption xml:lang="ka">შედეგების ხედი</caption>
+      <caption xml:lang="lv">Rezultātu skats</caption>
       <caption xml:lang="nl">Weergave van standen</caption>
       <caption xml:lang="pt-BR">Visão da pontuação</caption>
       <caption xml:lang="ru">Турнирная таблица</caption>
@@ -222,6 +225,7 @@
         <p xml:lang="cs">Tato verze opravuje některé problémy s importem určitých žebříčků a s otevíráním příručky v rámci Flatpaku.</p>
         <p xml:lang="it">Questo rilascio corregge alcuni problemi di importazione di determinati elenchi e di apertura del manuale all'interno di un file Flatpak.</p>
         <p xml:lang="ka">ამ გამოცემაში გასწორდა ზოგიერთი რეიტინგის სიების შემოტანისა და წიგნის Flatpak-ში გახსნის შეცდომა.</p>
+        <p xml:lang="lv">Šajā laidienā novērstas dažas problēmas ar noteiktu vērtējumu sarakstu importēšanu un rokasgrāmatas atvēršanu „Flatpak“ vidē.</p>
         <p xml:lang="nl">Deze uitgave lost enkele problemen op bij het importeren van bepaalde beoordelingslijsten en het openen van het handboek binnen een Flatpak.</p>
         <p xml:lang="pt-BR">Esta versão corrige alguns problemas na importação de determinadas listas de classificação e na abertura do manual dentro de um Flatpak.</p>
         <p xml:lang="ru">В этом выпуске исправлены ошибки импорта некоторых списков рейтингов и открытия руководства пользователя в пакете Flatpak.</p>
@@ -249,6 +253,7 @@
         <p xml:lang="he">המהדורה הראשונית.</p>
         <p xml:lang="it">Rilascio iniziale.</p>
         <p xml:lang="ka">საწყისი რელიზი.</p>
+        <p xml:lang="lv">Pirmais laidiens.</p>
         <p xml:lang="nl">Initiële uitgave.</p>
         <p xml:lang="pt-BR">Versão inicial.</p>
         <p xml:lang="ru">Первый выпуск.</p>
