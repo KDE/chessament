@@ -67,7 +67,8 @@ Actions.StatefulWindow {
     pageStack {
         defaultColumnWidth: root.width
         initialPage: WelcomePage {
-            newTournamentAction: appMenuBar.newTournamentAction
+            newEventAction: appMenuBar.newEventAction
+            openEventAction: appMenuBar.openEventAction
         }
     }
 

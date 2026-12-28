@@ -15,7 +15,8 @@ import org.kde.chessament
 Controls.MenuBar {
     id: root
 
-    property alias newTournamentAction: newTournamentAction
+    property alias newEventAction: newEventAction
+    property alias openEventAction: openEventAction
 
     Component {
         id: fileDialog
@@ -29,7 +30,7 @@ Controls.MenuBar {
         title: KI18n.i18nc("@title:menu", "File")
 
         Kirigami.Action {
-            id: newTournamentAction
+            id: newEventAction
             ActionCollection.action: "new_tournament"
             ActionCollection.collection: "org.kde.chessament.file"
             onTriggered: {
@@ -42,6 +43,7 @@ Controls.MenuBar {
         }
 
         Kirigami.Action {
+            id: openEventAction
             ActionCollection.action: "file_open"
             ActionCollection.collection: "org.kde.chessament.file"
             onTriggered: {
