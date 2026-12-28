@@ -1577,19 +1577,3 @@ msgstr ""
 #, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr ""
-
-#~ msgctxt "@action:button Move tiebreak up"
-#~ msgid "Move Up"
-#~ msgstr "上移"
-
-#~ msgctxt "@action:button Move tiebreak up"
-#~ msgid "Move up"
-#~ msgstr "上移"
-
-#~ msgctxt "@action:button Move tiebreak down"
-#~ msgid "Move Down"
-#~ msgstr "下移"
-
-#~ msgctxt "@action:button Move tiebreak down"
-#~ msgid "Move down"
-#~ msgstr "下移"

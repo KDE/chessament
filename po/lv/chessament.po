@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the chessament package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 01:00+0000\n"
-"PO-Revision-Date: 2025-11-09 11:05+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,17 +17,16 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: byesmodel.cpp:85
 #, kde-format
 msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
-msgstr ""
+msgstr "%1 · %2"
 
 #: controller.cpp:197
-#, fuzzy, kde-format
-#| msgid "Couldn't export tournament."
+#, kde-format
 msgid "Couldn’t export tournament."
 msgstr "Turnīru eksportēt neizdevās."
 
@@ -34,12 +34,10 @@ msgstr "Turnīru eksportēt neizdevās."
 #, kde-format
 msgctxt "@title"
 msgid "Starting Rank"
-msgstr "Sākuma rinda"
+msgstr "Starta numurs"
 
 #: documents.cpp:62
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Round %1 Pairings"
+#, kde-format
 msgctxt "@title %1 is a number"
 msgid "Round %1 Pairings"
 msgid_plural "Round %1 Pairings"
@@ -48,43 +46,39 @@ msgstr[1] "%1. kārtas pāri"
 msgstr[2] "%1. kārtas pāri"
 
 #: documents.cpp:103
-#, fuzzy, kde-format
-#| msgid "Pair Round %1"
+#, kde-format
 msgctxt "@title"
 msgid "Standings After Round %1"
 msgid_plural "Standings After Round %1"
-msgstr[0] "Veidot pārus %1. kārtai"
-msgstr[1] "Veidot pārus %1. kārtai"
-msgstr[2] "Veidot pārus %1. kārtai"
+msgstr[0] "Rezultāti pēc %1. kārtas"
+msgstr[1] "Rezultāti pēc %1. kārtas"
+msgstr[2] "Rezultāti pēc %1. kārtas"
 
 #: documents.cpp:105
 #, kde-format
 msgctxt "@title"
 msgid "Provisional Standings After Round %1"
 msgid_plural "Provisional Standings After Round %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Provizoriskie rezultāti pēc %1. kārtas"
+msgstr[1] "Provizoriskie rezultāti pēc %1. kārtas"
+msgstr[2] "Provizoriskie rezultāti pēc %1. kārtas"
 
 #: documents.cpp:109
-#, fuzzy, kde-format
-#| msgid "Standings"
+#, kde-format
 msgctxt "@title"
 msgid "Final Standings"
-msgstr "Rezultāti"
+msgstr "Gala rezultāti"
 
 #: documents.cpp:111
-#, fuzzy, kde-format
-#| msgid "Standings"
+#, kde-format
 msgctxt "@title"
 msgid "Provisional Final Standings"
-msgstr "Rezultāti"
+msgstr "Provizoriskie gala rezultāti"
 
 #: main.cpp:59
-#, fuzzy, kde-format
-#| msgid "© 2024 Manuel Alcaraz Zambrano"
+#, kde-format
 msgid "© 2024–2026 Manuel Alcaraz Zambrano"
-msgstr "© 2024 Manuel Alcaraz Zambrano"
+msgstr "© 2024–2026 Manuel Alcaraz Zambrano"
 
 #: main.cpp:61
 #, kde-format
@@ -113,7 +107,7 @@ msgstr "toms.trasuns@posteo.net"
 #: main.cpp:67
 #, kde-format
 msgid "Swiss-system chess tournament pairing engine."
-msgstr ""
+msgstr "Šveices sistēmas šaha turnīru pāru veidošanas dzinis."
 
 #: main.cpp:78
 #, kde-format
@@ -125,19 +119,19 @@ msgstr "Importēt turnīra ziņojuma datni."
 #, kde-format
 msgctxt "@info:shell Command line option description"
 msgid "Event to open."
-msgstr ""
+msgstr "Atveramais pasākums."
 
 #: main.cpp:100
 #, kde-format
 msgctxt "@info:shell"
 msgid "Error: Can’t open an event when importing a TRF"
-msgstr ""
+msgstr "Kļūda: importējot TRF, nevar atvērt pasākumu"
 
 #: main.cpp:109
 #, kde-format
 msgctxt "@info:shell"
 msgid "Error: Can’t open more than one event"
-msgstr ""
+msgstr "Kļūda: nevar atvērt vairāk nekā vienu pasākumu"
 
 #: pairingmodel.cpp:108 tournament/listing.cpp:57
 #, kde-format
@@ -197,13 +191,13 @@ msgstr "Vārds"
 #, kde-format
 msgctxt "@title:column Player Rating"
 msgid "Rating"
-msgstr "Reitings"
+msgstr "Vērtējums"
 
 #: playersmodel.cpp:226 tournament/listing.cpp:34
 #, kde-format
 msgctxt "@title:column Player National Rating"
 msgid "National Rating"
-msgstr "Nacionālais reitings"
+msgstr "Nacionālais vērtējums"
 
 #: playersmodel.cpp:228 tournament/listing.cpp:37
 #, kde-format
@@ -212,12 +206,10 @@ msgid "Player ID"
 msgstr "Spēlētāja ID"
 
 #: playersmodel.cpp:230 tournament/listing.cpp:40
-#, fuzzy, kde-format
-#| msgctxt "@title:column Player National Rating"
-#| msgid "National Rating"
+#, kde-format
 msgctxt "@title:column Player National ID"
 msgid "National ID"
-msgstr "Nacionālais reitings"
+msgstr "Nacionālais ID"
 
 #: playersmodel.cpp:232 tournament/listing.cpp:43
 #, kde-format
@@ -241,7 +233,7 @@ msgstr "Izcelsme"
 #, kde-format
 msgctxt "@title:column Player Gender"
 msgid "Gender"
-msgstr ""
+msgstr "Dzimums"
 
 #: qml/AddPlayerDialog.qml:19
 msgctxt "@title:window"
@@ -251,7 +243,7 @@ msgstr "Pievienot spēlētāju"
 #: qml/AddPlayerDialog.qml:48
 msgctxt "@label:textbox"
 msgid "Title"
-msgstr "Uzruna"
+msgstr "Tituls"
 
 #: qml/AddPlayerDialog.qml:55
 msgctxt "@label:textbox"
@@ -261,12 +253,12 @@ msgstr "Vārds"
 #: qml/AddPlayerDialog.qml:96
 msgctxt "@label:textbox"
 msgid "Rating"
-msgstr "Reitings"
+msgstr "Vērtējums"
 
 #: qml/AddPlayerDialog.qml:103
 msgctxt "@label:textbox"
 msgid "National rating"
-msgstr "Nacionālais reitings"
+msgstr "Nacionālais vērtējums"
 
 #: qml/AddPlayerDialog.qml:110
 msgctxt "@label:textbox"
@@ -280,12 +272,9 @@ msgid "Optional"
 msgstr "Pēc izvēles"
 
 #: qml/AddPlayerDialog.qml:116
-#, fuzzy
-#| msgctxt "@title:column Player National Rating"
-#| msgid "National Rating"
 msgctxt "@label:textbox Player National ID"
 msgid "National ID"
-msgstr "Nacionālais reitings"
+msgstr "Nacionālais ID"
 
 #: qml/AddPlayerDialog.qml:122
 msgctxt "@label:textbox"
@@ -305,7 +294,7 @@ msgstr "Izcelsme"
 #: qml/AddPlayerDialog.qml:140
 msgctxt "@label:textbox Player Gender"
 msgid "Gender"
-msgstr ""
+msgstr "Dzimums"
 
 #: qml/ChessamentActions.qml:18
 msgctxt "@title"
@@ -328,12 +317,9 @@ msgid "Export tournament report…"
 msgstr "Eksportēt turnīra ziņojumu…"
 
 #: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:118
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Tournament name"
 msgctxt "@title:menu"
 msgid "Tournament"
-msgstr "Turnīra nosaukums"
+msgstr "Turnīrs"
 
 #: qml/ChessamentActions.qml:58
 msgctxt "@action:intoolbar"
@@ -348,11 +334,9 @@ msgstr "Drukāt…"
 #: qml/ChessamentActions.qml:72
 msgctxt "@action Update players ratings"
 msgid "Update ratings…"
-msgstr ""
+msgstr "Atjaunināt vērtējumus…"
 
 #: qml/ChessamentActions.qml:78
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title:menu"
 msgid "Pairings"
 msgstr "Pāri"
@@ -365,52 +349,40 @@ msgstr "Slēpt pabeigtās partijas"
 #: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:132
 msgctxt "@title:menu"
 msgid "Tools"
-msgstr ""
+msgstr "Rīki"
 
 #: qml/ChessamentActions.qml:95
 msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
-msgstr ""
+msgstr "Vērtējuma izmaiņu kalkulators"
 
 #: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:159
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "Help"
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Palīdzība"
 
 #: qml/components/MenuBar.qml:29
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "File"
 msgctxt "@title:menu"
 msgid "File"
 msgstr "Datne"
 
 #: qml/components/MenuBar.qml:49 qml/components/MenuBar.qml:64
 #: qml/NewTournamentDialog.qml:51
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "Chessament is a chess tournament manager"
 msgctxt "@label:listbox"
 msgid "Chessament event (*.chessament)"
-msgstr "„Chessament“ ir šaha turnīru pārvaldnieks"
+msgstr "„Chessament“ pasākums (*.chessament)"
 
 #: qml/components/MenuBar.qml:77 qml/components/MenuBar.qml:92
 msgctxt "@label:listbox"
 msgid "TRF files (*.trf *.txt)"
-msgstr ""
+msgstr "TRF datnes (*.trf *.txt)"
 
 #: qml/components/MenuBar.qml:109
 msgctxt "@title:menu"
 msgid "View"
-msgstr ""
+msgstr "Skats"
 
 #: qml/components/MenuBar.qml:145
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "Settings"
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Iestatījumi"
@@ -423,7 +395,7 @@ msgstr "Noņemt pārus"
 #: qml/DeletePairingsDialog.qml:25
 msgctxt "@action:check"
 msgid "Keep byes"
-msgstr "Paturēt „bye“"
+msgstr "Paturēt brīvās kārtas"
 
 #: qml/DeletePairingsDialog.qml:33
 msgctxt "@action:button Remove pairings"
@@ -431,30 +403,24 @@ msgid "Remove"
 msgstr "Noņemt"
 
 #: qml/DeletePlayerDialog.qml:19
-#, fuzzy
-#| msgctxt "@title:column Name of the White Player"
-#| msgid "White Player"
 msgctxt "@title"
 msgid "Delete Player"
-msgstr "Balto spēlētājs"
+msgstr "Dzēst spēlētāju"
 
 #: qml/DeletePlayerDialog.qml:20
 msgctxt "@label"
 msgid "Permanently delete player “%1”?"
-msgstr ""
+msgstr "Neatgriezeniski dzēst spēlētāju „%1“?"
 
 #: qml/DeletePlayerDialog.qml:26
 msgctxt "@action:button Delete Player"
 msgid "Delete"
-msgstr ""
+msgstr "Dzēst"
 
 #: qml/Main.qml:20
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Chessament"
 msgctxt "@title:window"
 msgid "%1 — Chessament"
-msgstr "Chessament"
+msgstr "%1 — Chessament"
 
 #: qml/Main.qml:20
 msgctxt "@title:window"
@@ -494,7 +460,7 @@ msgstr "Kārtu skaits"
 #: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
 msgid "PDF document (*.pdf)"
-msgstr ""
+msgstr "PDF dokuments (*.pdf)"
 
 #: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:81
 msgctxt "@action:intoolbar"
@@ -502,8 +468,6 @@ msgid "Export as PDF…"
 msgstr "Eksportēt kā PDF…"
 
 #: qml/PairingsPage.qml:86 qml/PairingsPage.qml:91
-#, fuzzy
-#| msgid "Round %1"
 msgid "Round %1"
 msgid_plural "Round %1"
 msgstr[0] "%1. kārta"
@@ -518,33 +482,25 @@ msgstr "Noņemt pārus no šīs un turpmākajām kārtām…"
 #: qml/PairingsPage.qml:117
 msgctxt "@info"
 msgid "The tournament hasn’t started yet."
-msgstr ""
+msgstr "Turnīrs vēl nav sācies."
 
 #: qml/PairingsPage.qml:117
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "All games of round %1 have finished"
 msgctxt "@info"
 msgid "Round %1 has finished."
 msgid_plural "Round %1 has finished."
-msgstr[0] "Visas %1. kārtas spēles ir pabeigtas"
-msgstr[1] "Visas %1. kārtas spēles ir pabeigtas"
-msgstr[2] "Visas %1. kārtas spēles ir pabeigtas"
+msgstr[0] "%1. kārta ir beigusies."
+msgstr[1] "%1. kārta ir beigusies."
+msgstr[2] "%1. kārta ir beigusies."
 
 #: qml/PairingsPage.qml:121
-#, fuzzy
-#| msgid "Pair Round %1"
 msgctxt "@action:button"
 msgid "Pair Round %1…"
 msgid_plural "Pair Round %1…"
-msgstr[0] "Veidot pārus %1. kārtai"
-msgstr[1] "Veidot pārus %1. kārtai"
-msgstr[2] "Veidot pārus %1. kārtai"
+msgstr[0] "Veidot %1. kārtas pārus…"
+msgstr[1] "Veidot %1. kārtas pārus…"
+msgstr[2] "Veidot %1. kārtas pārus…"
 
 #: qml/PairingsPage.qml:165
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No pairings for round %1 yet"
 msgctxt "@info:placeholder"
 msgid "No pairings for Round %1 yet"
 msgid_plural "No pairings for Round %1 yet"
@@ -553,39 +509,33 @@ msgstr[1] "%1. kārtai vēl nav pāru"
 msgstr[2] "%1. kārtai vēl nav pāru"
 
 #: qml/PairingsPage.qml:167
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "All games of round %1 have finished"
 msgctxt "@info:placeholder"
 msgid "All games of Round %1 have finished"
 msgid_plural "All games of Round %1 have finished"
-msgstr[0] "Visas %1. kārtas spēles ir pabeigtas"
-msgstr[1] "Visas %1. kārtas spēles ir pabeigtas"
-msgstr[2] "Visas %1. kārtas spēles ir pabeigtas"
+msgstr[0] "Visas %1. kārtas partijas ir pabeigtas"
+msgstr[1] "Visas %1. kārtas partijas ir pabeigtas"
+msgstr[2] "Visas %1. kārtas partijas ir pabeigtas"
 
 #: qml/PairRoundDialog.qml:23
-#, fuzzy
-#| msgctxt "@title %1 is a number >= 1"
-#| msgid "Pair Round %1"
 msgctxt "@title %1 is a number >= 1"
 msgid "Pair Round %1"
 msgid_plural "Pair Round %1"
-msgstr[0] "Pāru veidošana %1. kārtai"
-msgstr[1] "Pāru veidošana %1. kārtai"
-msgstr[2] "Pāru veidošana %1. kārtai"
+msgstr[0] "%1. kārtas pāru veidošana"
+msgstr[1] "%1. kārtas pāru veidošana"
+msgstr[2] "%1. kārtas pāru veidošana"
 
 #: qml/PairRoundDialog.qml:31
 msgctxt "@info"
 msgid "All players will be paired."
-msgstr ""
+msgstr "Pāri tiks izveidoti visiem spēlētājiem."
 
 #: qml/PairRoundDialog.qml:31
 msgctxt "@info %1 is a number"
 msgid "The following player won’t be paired: %2"
 msgid_plural "The following %1 players won’t be paired: %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Šim %1 spēlētājam netiks izveidots pāris: %2"
+msgstr[1] "Šiem %1 spēlētājiem netiks izveidoti pāri: %2"
+msgstr[2] "Šiem %1 spēlētājiem netiks izveidoti pāri: %2"
 
 #: qml/PairRoundDialog.qml:41
 msgctxt "@option:check"
@@ -620,50 +570,41 @@ msgid ""
 "Retire players that have forfeited the previous round before pairing this "
 "round"
 msgstr ""
+"Pirms šīs kārtas pāru veidošanas izņemt spēlētājus, kuri iepriekšējā kārtā "
+"zaudēja neierašanās dēļ"
 
 #: qml/player/PlayerDetails.qml:17
 msgctxt "@title:window"
 msgid "Details of player “%1”"
-msgstr ""
+msgstr "Sīkāka informācija par spēlētāju „%1“"
 
 #: qml/player/PlayerDetails.qml:22
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@action:button"
 msgid "Pairings"
 msgstr "Pāri"
 
 #: qml/player/PlayerPairingsPage.qml:21
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title"
 msgid "Pairings"
 msgstr "Pāri"
 
 #: qml/player/PlayerPairingsPage.qml:26
-#, fuzzy
-#| msgctxt "@title:column Name of the White Player"
-#| msgid "White Player"
 msgctxt ""
 "@action:button Removes all the voluntary byes of the player for the upcoming "
 "rounds"
 msgid "Reinstate Player"
-msgstr "Balto spēlētājs"
+msgstr "Atjaunot spēlētāju"
 
 #: qml/player/PlayerPairingsPage.qml:35
-#, fuzzy
-#| msgctxt "@info:status Number of players"
-#| msgid "1 player"
-#| msgid_plural "%1 players"
 msgctxt ""
 "@action:button Sets a zero-point bye for all remaining rounds for the player"
 msgid "Retire Player"
-msgstr "%1 spēlētājs"
+msgstr "Izņemt spēlētāju"
 
 #: qml/player/PlayerPairingsPage.qml:55
 msgctxt "@item:inlistbox Available to play"
 msgid "Available"
-msgstr ""
+msgstr "Pieejams"
 
 #: qml/player/PlayerPairingsPage.qml:92
 #: tournament/qml/SettingsFormatPage.qml:47
@@ -672,8 +613,6 @@ msgid "Pairings"
 msgstr "Pāri"
 
 #: qml/player/PlayerPairingsPage.qml:119
-#, fuzzy
-#| msgid "Round %1"
 msgctxt "@info:label"
 msgid "Round %1"
 msgid_plural "Round %1"
@@ -684,7 +623,7 @@ msgstr[2] "%1. kārta"
 #: qml/PlayersPage.qml:120
 msgctxt "@action:intoolbar Open player details"
 msgid "Details…"
-msgstr ""
+msgstr "Sīkāka informācija…"
 
 #: qml/PlayersPage.qml:126
 msgctxt "@action:intoolbar"
@@ -694,23 +633,17 @@ msgstr "Kārtot spēlētājus…"
 #: qml/PlayersPage.qml:157 qml/StandingsPage.qml:152
 msgctxt "@action:inmenu"
 msgid "Open Player Details"
-msgstr ""
+msgstr "Atvērt sīkāku informāciju par spēlētāju"
 
 #: qml/PlayersPage.qml:163
-#, fuzzy
-#| msgctxt "@action:intoolbar"
-#| msgid "Sort Players…"
 msgctxt "@action:inmenu"
 msgid "Delete Player…"
-msgstr "Kārtot spēlētājus…"
+msgstr "Dzēst spēlētāju…"
 
 #: qml/PlayersPage.qml:183
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No players yet"
 msgctxt "@info:placeholder"
 msgid "No players found"
-msgstr "Spēlētāju vēl nav"
+msgstr "Neviens spēlētājs nav atrasts"
 
 #: qml/PlayersPage.qml:183
 msgctxt "@info:placeholder"
@@ -734,72 +667,69 @@ msgstr[2] "%1 spēlētāju"
 msgctxt "@info:status Number of rated players"
 msgid "1 rated"
 msgid_plural "%1 rated"
-msgstr[0] "%1 ar reitingu"
-msgstr[1] "%1 ar reitingu"
-msgstr[2] "%1 ar reitingu"
+msgstr[0] "%1 ar vērtējumu"
+msgstr[1] "%1 ar vērtējumu"
+msgstr[2] "%1 ar vērtējumu"
 
 #: qml/PlayersPage.qml:209
 msgctxt "@info:status Total number of players (Number of players rated)"
 msgid "%1 (%2)"
-msgstr ""
+msgstr "%1 (%2)"
 
 #: qml/RatingCalculator.qml:15
 msgctxt "@title:window"
 msgid "Rating Variation Calculator"
-msgstr ""
+msgstr "Vērtējuma izmaiņu kalkulators"
 
 #: qml/RatingCalculator.qml:22
 msgctxt "@item Game result"
 msgid "Win"
-msgstr ""
+msgstr "Uzvara"
 
 #: qml/RatingCalculator.qml:26
 msgctxt "@item Game result"
 msgid "Draw"
-msgstr ""
+msgstr "Neizšķirts"
 
 #: qml/RatingCalculator.qml:30
 msgctxt "@item Game result"
 msgid "Lost"
-msgstr ""
+msgstr "Zaudējums"
 
 #: qml/RatingCalculator.qml:57
 msgctxt "@label:spinbox"
 msgid "Player’s rating:"
-msgstr ""
+msgstr "Spēlētāja vērtējums:"
 
 #: qml/RatingCalculator.qml:66
 msgctxt "@label:spinbox"
 msgid "Opponent’s rating:"
-msgstr ""
+msgstr "Pretinieka vērtējums:"
 
 #: qml/RatingCalculator.qml:75
 msgctxt "@label:spinbox"
 msgid "K factor:"
-msgstr ""
+msgstr "K koeficients:"
 
 #: qml/RatingCalculator.qml:99
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "National rating"
 msgctxt "@label"
 msgid "Rating variation:"
-msgstr "Nacionālais reitings"
+msgstr "Vērtējuma izmaiņa:"
 
 #: qml/RatingCalculator.qml:111
 msgctxt "@label"
 msgid "Expected score:"
-msgstr ""
+msgstr "Sagaidāmais rezultāts:"
 
 #: qml/RatingCalculator.qml:116
 msgctxt "@label"
 msgid "Rating difference:"
-msgstr ""
+msgstr "Vērtējumu starpība:"
 
 #: qml/ResultsFooter.qml:103
 msgctxt "@action:intoolbar Other game results"
 msgid "Other"
-msgstr ""
+msgstr "Citi"
 
 #: qml/Sidebar.qml:50 tournament/listing.cpp:110
 #, kde-format
@@ -832,25 +762,21 @@ msgid ""
 "Changing the initial ranking after the fourth round has been paired is not "
 "allowed in official tournaments."
 msgstr ""
-"Oficiālos turnīros nav atļauts mainīt sākotnējo reitingu pēc pāru "
-"izveidošanas ceturtajā kārtā."
+"Oficiālos turnīros pēc ceturtās kārtas pāru izveidošanas nav atļauts mainīt "
+"starta numurus."
 
 #: qml/StandingsPage.qml:94 qml/StandingsPage.qml:104
-#, fuzzy
-#| msgid "Standings"
 msgctxt "@item:inlistbox"
 msgid "Final Standings"
-msgstr "Rezultāti"
+msgstr "Gala rezultāti"
 
 #: qml/StandingsPage.qml:96 qml/StandingsPage.qml:106
-#, fuzzy
-#| msgid "Pair Round %1"
 msgctxt "@item:inlistbox Standings After Round %1"
 msgid "After Round %1"
 msgid_plural "After Round %1"
-msgstr[0] "Veidot pārus %1. kārtai"
-msgstr[1] "Veidot pārus %1. kārtai"
-msgstr[2] "Veidot pārus %1. kārtai"
+msgstr[0] "Pēc %1. kārtas"
+msgstr[1] "Pēc %1. kārtas"
+msgstr[2] "Pēc %1. kārtas"
 
 #: qml/StandingsPage.qml:173
 msgctxt "@info:placeholder"
@@ -858,38 +784,29 @@ msgid "No standings yet"
 msgstr "Rezultātu vēl nav"
 
 #: qml/UpdateRatingsDialog.qml:18
-#, fuzzy
-#| msgctxt "@title:column Player National Rating"
-#| msgid "National Rating"
 msgctxt "@title"
 msgid "Update Ratings"
-msgstr "Nacionālais reitings"
+msgstr "Atjaunināt vērtējumus"
 
 #: qml/UpdateRatingsDialog.qml:26
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No standings yet"
 msgctxt "@info"
 msgid "No rating lists available."
-msgstr "Rezultātu vēl nav"
+msgstr "Nav pieejamu vērtējumu sarakstu."
 
 #: qml/UpdateRatingsDialog.qml:34
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No standings yet"
 msgctxt "@label:listbox"
 msgid "Choose a rating list:"
-msgstr "Rezultātu vēl nav"
+msgstr "Izvēlieties vērtējumu sarakstu:"
 
 #: qml/UpdateRatingsDialog.qml:45
 msgctxt "@action:button Update players ratings"
 msgid "Update"
-msgstr ""
+msgstr "Atjaunināt"
 
 #: qml/WelcomePage.qml:19
 msgctxt "@title"
 msgid "Welcome to Chessament"
-msgstr "Laipni lūgti „Chessament“"
+msgstr "Laipni lūdzam „Chessament“"
 
 #: qml/WelcomePage.qml:20
 msgctxt "@info"
@@ -897,257 +814,211 @@ msgid "Chessament is a chess tournament manager"
 msgstr "„Chessament“ ir šaha turnīru pārvaldnieks"
 
 #: searchplayersmodel.cpp:41
-#, fuzzy, kde-format
-#| msgctxt "@title:column Player Rating"
-#| msgid "Rating"
+#, kde-format
 msgctxt "%1 is the player's rating"
 msgid "Rating: %1"
-msgstr "Reitings"
+msgstr "Vērtējums: %1"
 
 #: searchplayersmodel.cpp:43
 #, kde-format
 msgctxt "%1 is the player's rating, %2 is the player's origin"
 msgid "Rating: %1 · %2"
-msgstr ""
+msgstr "Vērtējums: %1 · %2"
 
 #: settings/AccountsPage.qml:19
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Account"
 msgctxt "@title"
 msgid "Accounts"
-msgstr "Konts"
+msgstr "Konti"
 
 #: settings/AccountsPage.qml:22
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Account"
 msgctxt "@title:group"
 msgid "Accounts"
-msgstr "Konts"
+msgstr "Konti"
 
 #: settings/AccountsPage.qml:29
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No players yet"
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Spēlētāju vēl nav"
+msgstr "Kontu vēl nav."
 
 #: settings/AccountsPage.qml:51
-#, fuzzy
-#| msgid "Logout"
 msgctxt "@action:button"
 msgid "Logout"
 msgstr "Izrakstīties"
 
 #: settings/AccountsPage.qml:60
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Account"
 msgctxt "@action:button"
 msgid "Add Account"
-msgstr "Konts"
+msgstr "Pievienot kontu"
 
 #: settings/AddAccountDialog.qml:16
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Account"
 msgctxt "@title"
 msgid "Add Account"
-msgstr "Konts"
+msgstr "Pievienot kontu"
 
 #: settings/AddAccountDialog.qml:34
 msgctxt "@label:textbox"
 msgid "Server URL"
-msgstr ""
+msgstr "Servera URL"
 
 #: settings/AddAccountDialog.qml:44
 msgctxt "@info"
 msgid "Follow the instructions in you web browser."
-msgstr ""
+msgstr "Izpildiet norādījumus tīmekļa pārlūkā."
 
 #: settings/AddAccountDialog.qml:57
 msgctxt "@action:button"
 msgid "Continue"
-msgstr ""
+msgstr "Turpināt"
 
 #: settings/AddRatingListDialog.qml:64
 msgctxt "@title:window"
 msgid "Importing Rating List"
-msgstr ""
+msgstr "Importē vērtējumu sarakstu"
 
 #: settings/AddRatingListDialog.qml:67
-#, fuzzy
-#| msgctxt "@title:column Player Rating"
-#| msgid "Rating"
 msgctxt "@title:window"
 msgid "Rating List Imported"
-msgstr "Reitings"
+msgstr "Vērtējumu saraksts importēts"
 
 #: settings/AddRatingListDialog.qml:69
 msgctxt "@title:window"
 msgid "Add Rating List"
-msgstr ""
+msgstr "Pievienot vērtējumu sarakstu"
 
 #: settings/AddRatingListDialog.qml:88
 msgctxt "@label:listbox"
 msgid "All Supported Files (*.zip *.xls)"
-msgstr ""
+msgstr "Visas atbalstītās datnes (*.zip *.xls)"
 
 #: settings/AddRatingListDialog.qml:95
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@info:label"
 msgid "Name"
-msgstr "Vārds"
+msgstr "Nosaukums"
 
 #: settings/AddRatingListDialog.qml:100
 msgctxt "@info:label"
 msgid "Rating list file or URL"
-msgstr ""
+msgstr "Vērtējumu saraksta datne vai URL"
 
 #: settings/AddRatingListDialog.qml:103
 msgctxt "@action:button"
 msgid "Select file"
-msgstr ""
+msgstr "Izvēlēties datni"
 
 #: settings/AddRatingListDialog.qml:112
 msgctxt "@info"
 msgid "File not supported."
-msgstr ""
+msgstr "Datne netiek atbalstīta."
 
 #: settings/AddRatingListDialog.qml:117
-#, fuzzy
-#| msgctxt "@label"
-#| msgid "Format"
 msgctxt "@label:listbox"
 msgid "File format"
-msgstr "Formāts"
+msgstr "Datnes formāts"
 
 #: settings/AddRatingListDialog.qml:121
 msgctxt "@item:inlistbox"
 msgid "International Chess Federation"
-msgstr ""
+msgstr "Starptautiskā šaha federācija"
 
 #: settings/AddRatingListDialog.qml:125
 msgctxt "@item:inlistbox"
 msgid "Andalusian Chess Federation"
-msgstr ""
+msgstr "Andalūzijas šaha federācija"
 
 #: settings/AddRatingListDialog.qml:129
 msgctxt "@item:inlistbox"
 msgid "Catalan Chess Federation"
-msgstr ""
+msgstr "Katalonijas šaha federācija"
 
 #: settings/AddRatingListDialog.qml:168
 msgctxt "@action:button"
 msgid "Import"
-msgstr ""
+msgstr "Importēt"
 
 #: settings/ChessamentConfigurationView.qml:19
 msgctxt "@action:button"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: settings/ChessamentConfigurationView.qml:25
-#, fuzzy
-#| msgctxt "@title:group"
-#| msgid "Account"
 msgctxt "@action:button"
 msgid "Accounts"
-msgstr "Konts"
+msgstr "Konti"
 
 #: settings/ChessamentConfigurationView.qml:32
-#, fuzzy
-#| msgctxt "@title:column Player Rating"
-#| msgid "Rating"
 msgctxt "@action:button"
 msgid "Rating Lists"
-msgstr "Reitings"
+msgstr "Vērtējumu saraksti"
 
 #: settings/DeleteRatingListDialog.qml:24
 msgctxt "@title"
 msgid "Delete Rating List"
-msgstr ""
+msgstr "Dzēst vērtējumu sarakstu"
 
 #: settings/DeleteRatingListDialog.qml:53
 msgctxt "@label"
 msgid "Permanently delete rating list “%1”?"
-msgstr ""
+msgstr "Neatgriezeniski dzēst vērtējumu sarakstu „%1“?"
 
 #: settings/DeleteRatingListDialog.qml:62
 msgctxt "@action:button Delete Rating List"
 msgid "Delete"
-msgstr ""
+msgstr "Dzēst"
 
 #: settings/GeneralPage.qml:14
 msgctxt "@title"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: settings/GeneralPage.qml:17
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "General"
 msgctxt "@title:group"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: settings/GeneralPage.qml:22
 msgctxt "@option:check"
 msgid "Automatically open exported PDF files"
-msgstr ""
+msgstr "Automātiski atvērt eksportētās PDF datnes"
 
 #: settings/GeneralPage.qml:32
-#, fuzzy
-#| msgctxt "@title:column Game Result"
-#| msgid "Result"
 msgctxt "@title:group"
 msgid "Result Entry"
-msgstr "Rezultāts"
+msgstr "Rezultātu ievade"
 
 #: settings/GeneralPage.qml:39
 msgctxt "@option:radio"
 msgid "Use 1-2-3 keys"
-msgstr ""
+msgstr "Lietot taustiņus 1-2-3"
 
 #: settings/GeneralPage.qml:50
 msgctxt "@option:radio"
 msgid "Use 1-5-0 keys"
-msgstr ""
+msgstr "Lietot taustiņus 1-5-0"
 
 #: settings/RatingListsPage.qml:19 settings/RatingListsPage.qml:22
-#, fuzzy
-#| msgctxt "@title:column Player Rating"
-#| msgid "Rating"
 msgctxt "@title"
 msgid "Rating Lists"
-msgstr "Reitings"
+msgstr "Vērtējumu saraksti"
 
 #: settings/RatingListsPage.qml:29
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No standings yet"
 msgctxt "@info:status"
 msgid "No rating lists yet."
-msgstr "Rezultātu vēl nav"
+msgstr "Vērtējumu sarakstu vēl nav."
 
 #: settings/RatingListsPage.qml:49
 msgctxt "@action:button"
 msgid "Delete Rating List"
-msgstr ""
+msgstr "Dzēst vērtējumu sarakstu"
 
 #: settings/RatingListsPage.qml:61
 msgctxt "@action:button"
 msgid "Delete rating list"
-msgstr ""
+msgstr "Dzēst vērtējumu sarakstu"
 
 #: settings/RatingListsPage.qml:69
 msgctxt "@action:button"
 msgid "Add rating list"
-msgstr ""
+msgstr "Pievienot vērtējumu sarakstu"
 
 #: standingsmodel.cpp:96 tournament/listing.cpp:77
 #, kde-format
@@ -1159,69 +1030,65 @@ msgstr "Vieta"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
-msgstr ""
+msgstr "Datne nav <application>Chessament</application> pasākums."
 
 #: tournament/federations.h:175
 msgctxt "FIDE Federation"
 msgid "Scotland"
-msgstr ""
+msgstr "Skotija"
 
 #: tournament/federations.h:203
 msgctxt "FIDE Federation"
 msgid "Chinese Taipei"
-msgstr ""
+msgstr "Ķīnas Taipeja"
 
 #: tournament/federations.h:217
 msgctxt "FIDE Federation"
 msgid "Wales"
-msgstr ""
+msgstr "Velsa"
 
 #: tournament/listing.cpp:22 tournament/listing.cpp:60
 #: tournament/listing.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Starting Rank"
+#, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
-msgstr "Sākuma rinda"
+msgstr "Starta numurs"
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format
 msgctxt "@info"
 msgid "The time control is Blitz."
-msgstr ""
+msgstr "Laika kontrole: zibensšahs."
 
 #: tournament/models/timecontrolmodel.cpp:40
 #, kde-format
 msgctxt "@info"
 msgid "The time control is Rapid."
-msgstr ""
+msgstr "Laika kontrole: ātrais šahs."
 
 #: tournament/models/timecontrolmodel.cpp:42
 #, kde-format
 msgctxt "@info"
 msgid "The time control is Standard."
-msgstr ""
+msgstr "Laika kontrole: klasiskais šahs."
 
 #: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "½-0"
+#, kde-format
 msgctxt "@item Game result: draw"
 msgid "½"
-msgstr "½-0"
+msgstr "½"
 
 #: tournament/pairing.h:316
 #, kde-format
 msgctxt "@item Game result: win by forfeit"
 msgid "+"
-msgstr ""
+msgstr "+"
 
 #: tournament/pairing.h:318
 #, kde-format
 msgctxt "@item Game result: lost by forfeit"
 msgid "-"
-msgstr ""
+msgstr "-"
 
 #: tournament/pairing.h:321
 #, kde-format
@@ -1229,7 +1096,7 @@ msgctxt ""
 "@item Game result. %1 is the points obtained, but the game is unrated. The "
 "'U' is the initial for 'Unrated'"
 msgid "%1U"
-msgstr ""
+msgstr "%1U"
 
 #: tournament/pairing.h:325 tournament/pairing.h:329
 #, kde-format
@@ -1237,20 +1104,19 @@ msgctxt ""
 "@item Game result: %1 is the points obtained, but the game is unrated. The "
 "'U' is the initial for 'Unrated'"
 msgid "%1U"
-msgstr ""
+msgstr "%1U"
 
 #: tournament/pairing.h:333 tournament/pairing.h:337 tournament/pairing.h:341
 #, kde-format
 msgctxt "@item Game result, %1 is the points awarded for the bye"
 msgid "Bye (%1)"
-msgstr ""
+msgstr "Brīvā kārta (%1)"
 
 #: tournament/pairing.h:344
-#, fuzzy, kde-format
-#| msgid "Pairings"
+#, kde-format
 msgctxt "@item Game result: pairing-allocated bye. Keep it short"
 msgid "Bye (Pairing)"
-msgstr "Pāri"
+msgstr "Brīvā kārta (pāri)"
 
 #: tournament/pairingengine.cpp:28
 #, kde-format
@@ -1261,14 +1127,13 @@ msgstr "Pārošanas dzini „bbpPairings“ neizdevās atrast. Vai tas ir instal
 #: tournament/pairingengine.cpp:36
 #, kde-format
 msgid "Could not create temporary file."
-msgstr "Neizdevās izveidot pagaidu datni"
+msgstr "Neizdevās izveidot pagaidu datni."
 
 #: tournament/pairingengine.cpp:61
-#, fuzzy, kde-format
-#| msgid "Invalid pairing \"%1\"."
+#, kde-format
 msgctxt "@info"
 msgid "No valid pairing exists."
-msgstr "Nederīgs pāris „%1“."
+msgstr "Derīgu pāru sadalījumu izveidot nav iespējams."
 
 #: tournament/pairingengine.cpp:64
 #, kde-format
@@ -1277,54 +1142,43 @@ msgid "bbpPairings terminated with a non zero exit code: %1"
 msgstr "„bbpPairings“ ir izbeigts ar ne nulles izejas kodu: %1"
 
 #: tournament/pairingengine.cpp:81 tournament/trf/reader.cpp:243
-#, fuzzy, kde-format
-#| msgid "Invalid pairing \"%1\"."
+#, kde-format
 msgid "Invalid pairing “%1”."
 msgstr "Nederīgs pāris „%1“."
 
 #: tournament/pairingengine.cpp:87 tournament/pairingengine.cpp:91
 #: tournament/pairingengine.cpp:95 tournament/pairingengine.cpp:99
 #: tournament/trf/reader.cpp:256
-#, fuzzy, kde-format
-#| msgid "Invalid player \"%1\" on pairing \"%2\"."
+#, kde-format
 msgid "Invalid player “%1” on pairing “%2”."
-msgstr "Nederīgs spēlētājs „%1“ pāra izveidošanai „%2“."
+msgstr "Nederīgs spēlētājs „%1“ pārī „%2“."
 
 #: tournament/qml/AddTiebreakDialog.qml:22
 msgctxt "@title:window"
 msgid "Add Tiebreak"
-msgstr "Pievienot neizšķirta izšķiršanu"
+msgstr "Pievienot papildrādītāju"
 
 #: tournament/qml/ArbiterDelegate.qml:34
 msgctxt "@item:inlistbox Chief Arbiter"
 msgid "Chief"
-msgstr ""
+msgstr "Galvenais tiesnesis"
 
 #: tournament/qml/ArbiterDelegate.qml:38
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Deputy chief arbiter"
 msgctxt "@item:inlistbox Deputy Chief Arbiter"
 msgid "Deputy Chief"
-msgstr "Galvenā arbitra vietnieks"
+msgstr "Galvenā tiesneša vietnieks"
 
 #: tournament/qml/ArbiterDelegate.qml:42
 msgctxt "@item:inlistbox"
 msgid "Arbiter"
-msgstr ""
+msgstr "Tiesnesis"
 
 #: tournament/qml/ArbiterDelegate.qml:53
-#, fuzzy
-#| msgctxt "@title:column Player Title"
-#| msgid "Title"
 msgctxt "@info:placeholder Arbiter's Title"
 msgid "Title"
 msgstr "Tituls"
 
 #: tournament/qml/ArbiterDelegate.qml:60
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@info:placeholder Arbiter's Name"
 msgid "Name"
 msgstr "Vārds"
@@ -1332,43 +1186,37 @@ msgstr "Vārds"
 #: tournament/qml/ArbiterDelegate.qml:67
 msgctxt "@info:placeholder Arbiter's ID"
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #: tournament/qml/ArbiterDelegate.qml:72 tournament/qml/ArbiterDelegate.qml:78
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Delete Tiebreak"
 msgctxt "@action:button"
 msgid "Delete Arbiter"
-msgstr "Dzēst neizšķirta izšķiršanu"
+msgstr "Dzēst tiesnesi"
 
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
 msgid "Customize Listing"
-msgstr ""
+msgstr "Pielāgot sarakstu"
 
 #: tournament/qml/CustomizeListingPage.qml:30
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@label Listing's Name"
 msgid "Name"
-msgstr "Vārds"
+msgstr "Nosaukums"
 
 #: tournament/qml/CustomizeListingPage.qml:37
 msgctxt "@title Listing's Columns"
 msgid "Columns"
-msgstr ""
+msgstr "Kolonnas"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Hide Column"
-msgstr ""
+msgstr "Slēpt kolonnu"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Show Column"
-msgstr ""
+msgstr "Rādīt kolonnu"
 
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
@@ -1376,9 +1224,6 @@ msgid "Calendar"
 msgstr "Kalendārs"
 
 #: tournament/qml/SettingsCalendarPage.qml:32
-#, fuzzy
-#| msgctxt "round number"
-#| msgid "Round %1"
 msgctxt "round number"
 msgid "Round %1"
 msgid_plural "Round %1"
@@ -1402,12 +1247,9 @@ msgid "Calendar"
 msgstr "Kalendārs"
 
 #: tournament/qml/SettingsDialog.qml:52
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Settings"
 msgctxt "@action:button"
 msgid "Listings"
-msgstr "Iestatījumi"
+msgstr "Saraksti"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1438,33 +1280,27 @@ msgstr "bbpPairings"
 #: tournament/qml/SettingsFormatPage.qml:58
 msgctxt "@title:group"
 msgid "Time Control"
-msgstr ""
+msgstr "Laika kontrole"
 
 #: tournament/qml/SettingsFormatPage.qml:62
-#, fuzzy
-#| msgctxt "@action:intoolbar"
-#| msgid "Add Player…"
 msgctxt "@action:button Add time control period"
 msgid "Add Period"
-msgstr "Pievienot spēlētāju…"
+msgstr "Pievienot periodu"
 
 #: tournament/qml/SettingsFormatPage.qml:91
 msgctxt "@title:group"
 msgid "Tiebreaks"
-msgstr "Neizšķirta izšķiršana"
+msgstr "Papildrādītāji"
 
 #: tournament/qml/SettingsFormatPage.qml:94
 msgctxt "@action:button"
 msgid "Add Tiebreak"
-msgstr "Pievienot neizšķirta izšķiršanu"
+msgstr "Pievienot papildrādītāju"
 
 #: tournament/qml/SettingsFormatPage.qml:111
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No players yet"
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
-msgstr "Spēlētāju vēl nav"
+msgstr "Papildrādītāji vēl nav iestatīti."
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"
@@ -1482,120 +1318,99 @@ msgid "Tournament name"
 msgstr "Turnīra nosaukums"
 
 #: tournament/qml/SettingsInformationPage.qml:37
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Information"
 msgctxt "@label:textbox"
 msgid "Location"
-msgstr "Informācija"
+msgstr "Norises vieta"
 
 #: tournament/qml/SettingsInformationPage.qml:55
 msgctxt "@title:group"
 msgid "Arbiters"
-msgstr ""
+msgstr "Tiesneši"
 
 #: tournament/qml/SettingsInformationPage.qml:59
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Add Tiebreak"
 msgctxt "@action:button"
 msgid "Add Arbiter"
-msgstr "Pievienot neizšķirta izšķiršanu"
+msgstr "Pievienot tiesnesi"
 
 #: tournament/qml/SettingsInformationPage.qml:68
-#, fuzzy
-#| msgctxt "@info:placeholder"
-#| msgid "No players yet"
 msgctxt "@info:status"
 msgid "No arbiters yet."
-msgstr "Spēlētāju vēl nav"
+msgstr "Tiesnešu vēl nav."
 
 #: tournament/qml/SettingsListingsPage.qml:20
 #: tournament/qml/SettingsListingsPage.qml:23
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title Tournament Listings"
 msgid "Listings"
-msgstr "Pāri"
+msgstr "Saraksti"
 
 #: tournament/qml/TiebreakDelegate.qml:67
 #: tournament/qml/TiebreakDelegate.qml:72
 msgctxt "@action:button"
 msgid "Configure tiebreak"
-msgstr "Pielāgot neizšķirta izšķiršanu"
+msgstr "Konfigurēt papildrādītāju"
 
 #: tournament/qml/TiebreakDelegate.qml:88
 msgctxt "@action:button"
 msgid "Delete Tiebreak"
-msgstr "Dzēst neizšķirta izšķiršanu"
+msgstr "Dzēst papildrādītāju"
 
 #: tournament/qml/TiebreakDelegate.qml:93
 msgctxt "@action:button"
 msgid "Delete tiebreak"
-msgstr "Dzēst neizšķirta izšķiršanu"
+msgstr "Dzēst papildrādītāju"
 
 #: tournament/qml/TiebreakDialog.qml:18
 msgctxt "@title:window"
 msgid "Edit Tiebreak"
-msgstr "Rediģēt neizšķirtu izšķiršanu"
+msgstr "Rediģēt papildrādītāju"
 
 #: tournament/qml/TimeControlDelegate.qml:37
-#, fuzzy
-#| msgctxt "@action:button Move tiebreak up"
-#| msgid "Move Up"
 msgctxt "@label:textbox Number of moves"
 msgid "Moves"
-msgstr "Pārvietot augšup"
+msgstr "Gājieni"
 
 #: tournament/qml/TimeControlDelegate.qml:51
 msgctxt "@label:textbox Time control period time"
 msgid "Time (minutes)"
-msgstr ""
+msgstr "Laiks (minūtes)"
 
 #: tournament/qml/TimeControlDelegate.qml:65
 msgctxt "@label:textbox Time control period increment (per second)"
 msgid "Increment (seconds)"
-msgstr ""
+msgstr "Laika pielikums (sekundes)"
 
 #: tournament/qml/TimeControlDelegate.qml:77
-#, fuzzy
-#| msgctxt "@title:column Name of the White Player"
-#| msgid "White Player"
 msgctxt "@action:button Delete time control period"
 msgid "Delete"
-msgstr "Balto spēlētājs"
+msgstr "Dzēst"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
-#, fuzzy, kde-format
-#| msgid "Couldn't open file"
+#, kde-format
 msgctxt "@info"
 msgid "Could not open file."
-msgstr "Datni atvērt neizdevās"
+msgstr "Neizdevās atvērt datni."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:215
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Sort players"
+#, kde-format
 msgctxt "@info:progress"
 msgid "Imported one player."
 msgid_plural "Imported %1 players."
-msgstr[0] "Kārtot spēlētājus"
-msgstr[1] "Kārtot spēlētājus"
-msgstr[2] "Kārtot spēlētājus"
+msgstr[0] "Importēts %1 spēlētājs."
+msgstr[1] "Importēti %1 spēlētāji."
+msgstr[2] "Importēts %1 spēlētāju."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:224
-#, fuzzy, kde-format
-#| msgid "Couldn't open file"
+#, kde-format
 msgctxt "@info"
 msgid "Could not open file: the file does not exist."
-msgstr "Datni atvērt neizdevās"
+msgstr "Neizdevās atvērt datni: datne neeksistē."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:243
 #, kde-format
 msgctxt "@info:progress"
 msgid "Downloading file…"
-msgstr ""
+msgstr "Lejupielādē datni…"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:259
 #, kde-format
@@ -1606,25 +1421,27 @@ msgid ""
 "Downloading file…\n"
 "%1 / %2 (%3%)"
 msgstr ""
+"Lejupielādē datni…\n"
+"%1 / %2 (%3%)"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:271
 #, kde-format
 msgctxt "@info"
 msgid "Could not download rating list: %1"
-msgstr ""
+msgstr "Neizdevās lejupielādēt vērtējumu sarakstu: %1"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:280
 #, kde-format
 msgctxt "@info"
 msgid "Could not download rating list from %1 (unsupported protocol)."
 msgstr ""
+"Neizdevās lejupielādēt vērtējumu sarakstu no %1 (neatbalstīts protokols)."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:294
-#, fuzzy, kde-format
-#| msgid "Couldn't open file"
+#, kde-format
 msgctxt "@info"
 msgid "Could not extract file."
-msgstr "Datni atvērt neizdevās"
+msgstr "Neizdevās atspiest datni."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:299
 #: tournament/ratinglists/ratinglistsmanager.cpp:304
@@ -1632,90 +1449,79 @@ msgstr "Datni atvērt neizdevās"
 #, kde-format
 msgctxt "@info"
 msgid "File format not supported."
-msgstr ""
+msgstr "Datnes formāts netiek atbalstīts."
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:515
-#, fuzzy, kde-format
-#| msgctxt "@info:status Number of players"
-#| msgid "1 player"
-#| msgid_plural "%1 players"
+#, kde-format
 msgctxt "@info:progress"
 msgid "Saved 1 player."
 msgid_plural "Saved %1 players."
-msgstr[0] "%1 spēlētājs"
-msgstr[1] "%1 spēlētāji"
-msgstr[2] "%1 spēlētāju"
+msgstr[0] "Saglabāts %1 spēlētājs."
+msgstr[1] "Saglabāti %1 spēlētāji."
+msgstr[2] "Saglabāts %1 spēlētāju."
 
 #: tournament/sync/syncengine.h:26
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Bezsaistē"
 
 #: tournament/sync/syncengine.h:28
-#, fuzzy, kde-format
-#| msgctxt "@label:button"
-#| msgid "Connect Account"
+#, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr "Pievienot kontu"
+msgstr "Savienojas"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "Tiešsaistē"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Brīdinājums"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:544
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Buchholz of Opponents"
-msgstr ""
+msgstr "Pretinieku vidējais Buhholca koeficients"
 
 #: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:560
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
-msgstr ""
+msgstr "Pretinieku vidējais vērtējums"
 
 #: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:520
 #, kde-format
 msgctxt "Buchholz tiebreak"
 msgid "Buchholz"
-msgstr "Buhholca sistēma"
+msgstr "Buhholca koeficients"
 
 #: tournament/tiebreaks/buchholz.h:27
-#, fuzzy, kde-format
-#| msgctxt "Buchholz tiebreak"
-#| msgid "Buchholz"
+#, kde-format
 msgctxt "Buchholz N tiebreak, N is a number < 0"
 msgid "Buchholz %1"
 msgid_plural "Buchholz %1"
-msgstr[0] "Buhholca sistēma"
-msgstr[1] "Buhholca sistēma"
-msgstr[2] "Buhholca sistēma"
+msgstr[0] "Buhholca koeficients %1"
+msgstr[1] "Buhholca koeficients %1"
+msgstr[2] "Buhholca koeficients %1"
 
 #: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:540
-#, fuzzy, kde-format
-#| msgctxt "Number of Wins tiebreak"
-#| msgid "Number of Wins"
+#, kde-format
 msgctxt "Tiebreak"
 msgid "Number of Games Won with Black (over the board)"
-msgstr "Uzvaru skaits"
+msgstr "Ar melnajiem uzvarēto partiju skaits (pie galdiņa)"
 
 #: tournament/tiebreaks/dummy.h:23
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure tiebreak"
+#, kde-format
 msgctxt "@info"
 msgid "Unsupported tiebreak"
-msgstr "Pielāgot neizšķirta izšķiršanu"
+msgstr "Neatbalstīts papildrādītājs"
 
 #: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:524
 #, kde-format
@@ -1727,7 +1533,7 @@ msgstr "Uzvaru skaits"
 #, kde-format
 msgctxt "Number of Games Played with Black (over the board) tiebreak"
 msgid "Number of Games Played with Black (over the board)"
-msgstr ""
+msgstr "Ar melnajiem nospēlēto partiju skaits (pie galdiņa)"
 
 #: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
 #: tournament/tournament.cpp:516
@@ -1740,13 +1546,13 @@ msgstr "Punkti"
 #, kde-format
 msgctxt "Progressive Scores tiebreak"
 msgid "Progressive"
-msgstr ""
+msgstr "Progresīvie punkti"
 
 #: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:556
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Rounds one Elected to Play"
-msgstr ""
+msgstr "Kārtas, kurās spēlētājs izvēlējies spēlēt"
 
 #: tournament/tiebreaks/sb.cpp:15
 #, kde-format
@@ -1755,37 +1561,33 @@ msgid "Exclude the lowest scores:"
 msgstr "Izņemot zemākos rezultātus:"
 
 #: tournament/tiebreaks/sb.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure tiebreak"
+#, kde-format
 msgctxt "@info"
 msgid "Unsupported tiebreak option “%1”"
-msgstr "Pielāgot neizšķirta izšķiršanu"
+msgstr "Neatbalstīta papildrādītāja opcija „%1“"
 
 #: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:552
 #, kde-format
 msgctxt "Tiebreak"
 msgid "Sonneborn-Berger"
-msgstr ""
+msgstr "Zonneborna-Bergera koeficients"
 
 #: tournament/tiebreaks/sb.h:60
 #, kde-format
 msgctxt "Tiebreak modifier, N is a number < 0"
 msgid "Sonneborn-Berger %1"
 msgid_plural "Sonneborn-Berger %1"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Zonneborna-Bergera koeficients %1"
+msgstr[1] "Zonneborna-Bergera koeficients %1"
+msgstr[2] "Zonneborna-Bergera koeficients %1"
 
 #: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:531
-#, fuzzy, kde-format
-#| msgctxt "Number of Wins tiebreak"
-#| msgid "Number of Wins"
+#, kde-format
 msgctxt ""
 "Number of Games Won (over the board) tiebreak. Different from the 'Number of "
 "Wins' tiebreak, which includes games won by forfeit."
 msgid "Number of Games Won (over the board)"
-msgstr "Uzvaru skaits"
+msgstr "Uzvarēto partiju skaits (pie galdiņa)"
 
 #: tournament/tournament.cpp:1016
 #, kde-format
@@ -1793,40 +1595,33 @@ msgid "An error ocurred while pairing the round: %1"
 msgstr "Pārojot kārtu, notika kļūda: %1"
 
 #: tournament/tournament.cpp:1260
-#, fuzzy, kde-format
-#| msgid "Couldn't open file"
+#, kde-format
 msgid "Couldn’t open file"
-msgstr "Datni atvērt neizdevās"
+msgstr "Neizdevās atvērt datni"
 
 #: tournament/trf/reader.cpp:54 tournament/trf/reader.cpp:61
-#, fuzzy, kde-format
-#| msgid "Player \"%1\" not found."
+#, kde-format
 msgid "Player “%1” not found."
 msgstr "Spēlētājs „%1“ nav atrasts."
 
 #: tournament/trf/reader.cpp:67
-#, fuzzy, kde-format
-#| msgid "Unknown result on pairing \"%1\" with \"%2\"."
+#, kde-format
 msgid "Unknown result on pairing “%1” with “%2”."
-msgstr "Nezināms rezultāts pāra „%1“ izveidošanai ar „%2“."
+msgstr "Nezināms rezultāts pārī „%1“ pret „%2“."
 
 #: tournament/trf/reader.cpp:189
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Date \"%1\" is invalid."
+#, kde-format
 msgctxt "@info"
 msgid "Date “%1” is invalid."
 msgstr "Datums „%1“ nav derīgs."
 
 #: tournament/trf/reader.cpp:263
-#, fuzzy, kde-format
-#| msgid "Unknown result \"%1\" on pairing \"%2\"."
+#, kde-format
 msgid "Unknown result “%1” on pairing “%2”."
-msgstr "Nezināms rezultāts „%1“, pārojot „%2“."
+msgstr "Nezināms rezultāts „%1“ pārī „%2“."
 
 #: tournament/trf/reader.cpp:266
-#, fuzzy, kde-format
-#| msgid "Pairing \"%1\" has no opponent."
+#, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr "Pārim „%1“ nav pretinieka."
 
@@ -1847,7 +1642,6 @@ msgstr "Pārim „%1“ nav pretinieka."
 #~ msgstr "Pārvietot lejup"
 
 #, fuzzy
-#~| msgid "Pairings"
 #~ msgctxt "@action:menu"
 #~ msgid "Pairings"
 #~ msgstr "Pāri"
@@ -1860,15 +1654,11 @@ msgstr "Pārim „%1“ nav pretinieka."
 #~ msgstr "Šaha turnīru pārvaldnieks"
 
 #, fuzzy
-#~| msgctxt "@title:column Player National Rating"
-#~| msgid "National Rating"
 #~ msgctxt "@label:textbox"
 #~ msgid "National ID"
 #~ msgstr "Nacionālais reitings"
 
 #, fuzzy
-#~| msgctxt "@title:column Name of the White Player"
-#~| msgid "White Player"
 #~ msgctxt "@action:button"
 #~ msgid "Delete arbiter"
 #~ msgstr "Balto spēlētājs"
@@ -1975,8 +1765,6 @@ msgstr "Pārim „%1“ nav pretinieka."
 #~ msgstr "Uzvārds"
 
 #, fuzzy
-#~| msgctxt "@title:column"
-#~| msgid "Name"
 #~ msgctxt "@title:column"
 #~ msgid "Full Name"
 #~ msgstr "Vārds"
