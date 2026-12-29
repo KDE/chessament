@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2026-12-24 08:08+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -297,22 +297,31 @@ msgctxt "@title"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/ChessamentActions.qml:24
+#: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "New tournament…"
 msgctxt "@action:inmenu"
-msgid "New tournament…"
+msgid "New Tournament…"
 msgstr "ახალი ტურნირი…"
 
 #: qml/ChessamentActions.qml:39
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
-msgid "Import tournament report…"
+msgid "Import Tournament Report…"
 msgstr "ტურნირის ანგარიშის შემოტანა…"
 
 #: qml/ChessamentActions.qml:46
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Export tournament report…"
 msgctxt "@action:inmenu"
-msgid "Export tournament report…"
+msgid "Export Tournament Report…"
 msgstr "ტურნირის ანგარიშის გატანა…"
 
-#: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:118
+#: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:120
 msgctxt "@title:menu"
 msgid "Tournament"
 msgstr "ტურნირი"
@@ -338,11 +347,14 @@ msgid "Pairings"
 msgstr "დაწყვილებები"
 
 #: qml/ChessamentActions.qml:83
+#, fuzzy
+#| msgctxt "@option:check"
+#| msgid "Hide finished games"
 msgctxt "@option:check"
-msgid "Hide finished games"
+msgid "Hide Finished Games"
 msgstr "დასრულებული თამაშების დამალვა"
 
-#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:132
+#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:134
 msgctxt "@title:menu"
 msgid "Tools"
 msgstr "ხელსაწყოები"
@@ -352,33 +364,33 @@ msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
 msgstr "რეიტინგის ვარიაციის კალკულატორი"
 
-#: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:159
+#: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:161
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "დახმარება"
 
-#: qml/components/MenuBar.qml:29
+#: qml/components/MenuBar.qml:30
 msgctxt "@title:menu"
 msgid "File"
 msgstr "ფაილი"
 
-#: qml/components/MenuBar.qml:49 qml/components/MenuBar.qml:64
+#: qml/components/MenuBar.qml:51 qml/components/MenuBar.qml:66
 #: qml/NewTournamentDialog.qml:51
 msgctxt "@label:listbox"
 msgid "Chessament event (*.chessament)"
 msgstr "Chessament-ის მოვლენა (*.chessament)"
 
-#: qml/components/MenuBar.qml:77 qml/components/MenuBar.qml:92
+#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:94
 msgctxt "@label:listbox"
 msgid "TRF files (*.trf *.txt)"
 msgstr "TRF ფაილები (*.trf *.txt)"
 
-#: qml/components/MenuBar.qml:109
+#: qml/components/MenuBar.qml:111
 msgctxt "@title:menu"
 msgid "View"
 msgstr "ხედი"
 
-#: qml/components/MenuBar.qml:145
+#: qml/components/MenuBar.qml:147
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "მორგება"
@@ -423,7 +435,7 @@ msgctxt "@title:window"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/Main.qml:56 settings/AddRatingListDialog.qml:61
+#: qml/Main.qml:58 settings/AddRatingListDialog.qml:61
 msgctxt "@title"
 msgid "Error"
 msgstr "შეცდომა"
@@ -788,15 +800,20 @@ msgctxt "@action:button Update players ratings"
 msgid "Update"
 msgstr "განახლება"
 
-#: qml/WelcomePage.qml:19
+#: qml/WelcomePage.qml:32
 msgctxt "@title"
 msgid "Welcome to Chessament"
 msgstr "მოგესალმებათ Chessament"
 
-#: qml/WelcomePage.qml:20
+#: qml/WelcomePage.qml:37
 msgctxt "@info"
 msgid "Chessament is a chess tournament manager"
 msgstr "Chessament ჭადრაკის ტურნირის მმართველია"
+
+#: qml/WelcomePage.qml:55
+msgctxt "@action:inmenu"
+msgid "Open Event…"
+msgstr ""
 
 #: searchplayersmodel.cpp:41
 #, kde-format
@@ -900,22 +917,7 @@ msgctxt "@label:listbox"
 msgid "File format"
 msgstr "ფაილის ფორმატი"
 
-#: settings/AddRatingListDialog.qml:121
-msgctxt "@item:inlistbox"
-msgid "International Chess Federation"
-msgstr "ჭადრაკის საერთაშორისო ფედერაცია"
-
-#: settings/AddRatingListDialog.qml:125
-msgctxt "@item:inlistbox"
-msgid "Andalusian Chess Federation"
-msgstr "ანდალუსიის ჭადრაკის ფედერაცია"
-
-#: settings/AddRatingListDialog.qml:129
-msgctxt "@item:inlistbox"
-msgid "Catalan Chess Federation"
-msgstr "კატალონიის ჭადრაკის ფედერაცია"
-
-#: settings/AddRatingListDialog.qml:168
+#: settings/AddRatingListDialog.qml:160
 msgctxt "@action:button"
 msgid "Import"
 msgstr "შემოტანა"
@@ -990,17 +992,17 @@ msgctxt "@info:status"
 msgid "No rating lists yet."
 msgstr "რეიტინგის სიების გარეშე."
 
-#: settings/RatingListsPage.qml:49
+#: settings/RatingListsPage.qml:51
 msgctxt "@action:button"
 msgid "Delete Rating List"
 msgstr "რეიტინგის სიის წაშლა"
 
-#: settings/RatingListsPage.qml:61
+#: settings/RatingListsPage.qml:63
 msgctxt "@action:button"
 msgid "Delete rating list"
 msgstr "რეიტინგის სიის წაშლა"
 
-#: settings/RatingListsPage.qml:69
+#: settings/RatingListsPage.qml:71
 msgctxt "@action:button"
 msgid "Add rating list"
 msgstr "რეიტინგის სიის დამატება"
@@ -1038,6 +1040,12 @@ msgstr "უელსი"
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "საწყისი რანგი"
+
+#: tournament/models/ratinglistmodel.cpp:40
+#, kde-format
+msgctxt "@info %2 is a date and time"
+msgid "%1 · Last updated: %2"
+msgstr ""
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format
@@ -1367,6 +1375,24 @@ msgstr "ზრდა (წმ)"
 msgctxt "@action:button Delete time control period"
 msgid "Delete"
 msgstr "წაშლა"
+
+#: tournament/ratinglists/ratinglist.cpp:98
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "International Chess Federation"
+msgstr "ჭადრაკის საერთაშორისო ფედერაცია"
+
+#: tournament/ratinglists/ratinglist.cpp:100
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Andalusian Chess Federation"
+msgstr "ანდალუსიის ჭადრაკის ფედერაცია"
+
+#: tournament/ratinglists/ratinglist.cpp:102
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Catalan Chess Federation"
+msgstr "კატალონიის ჭადრაკის ფედერაცია"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229

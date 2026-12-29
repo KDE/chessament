@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-29 00:55+0000\n"
 "PO-Revision-Date: 2025-06-22 16:06+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -323,22 +323,31 @@ msgctxt "@title"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/ChessamentActions.qml:24
+#: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "New tournament…"
 msgctxt "@action:inmenu"
-msgid "New tournament…"
+msgid "New Tournament…"
 msgstr "Novo torneo…"
 
 #: qml/ChessamentActions.qml:39
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
-msgid "Import tournament report…"
+msgid "Import Tournament Report…"
 msgstr "Importar un informe de torneo…"
 
 #: qml/ChessamentActions.qml:46
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Export tournament report…"
 msgctxt "@action:inmenu"
-msgid "Export tournament report…"
+msgid "Export Tournament Report…"
 msgstr "Exportar un informe de torneo…"
 
-#: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:118
+#: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:120
 #, fuzzy
 #| msgctxt "@label:textbox"
 #| msgid "Tournament name"
@@ -376,10 +385,10 @@ msgstr "Emparellamentos"
 
 #: qml/ChessamentActions.qml:83
 msgctxt "@option:check"
-msgid "Hide finished games"
+msgid "Hide Finished Games"
 msgstr ""
 
-#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:132
+#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:134
 msgctxt "@title:menu"
 msgid "Tools"
 msgstr ""
@@ -389,17 +398,17 @@ msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
 msgstr ""
 
-#: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:159
+#: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:161
 msgctxt "@title:menu"
 msgid "Help"
 msgstr ""
 
-#: qml/components/MenuBar.qml:29
+#: qml/components/MenuBar.qml:30
 msgctxt "@title:menu"
 msgid "File"
 msgstr ""
 
-#: qml/components/MenuBar.qml:49 qml/components/MenuBar.qml:64
+#: qml/components/MenuBar.qml:51 qml/components/MenuBar.qml:66
 #: qml/NewTournamentDialog.qml:51
 #, fuzzy
 #| msgctxt "@info"
@@ -408,17 +417,17 @@ msgctxt "@label:listbox"
 msgid "Chessament event (*.chessament)"
 msgstr "Chessament é un xestor de torneos de xadrez."
 
-#: qml/components/MenuBar.qml:77 qml/components/MenuBar.qml:92
+#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:94
 msgctxt "@label:listbox"
 msgid "TRF files (*.trf *.txt)"
 msgstr ""
 
-#: qml/components/MenuBar.qml:109
+#: qml/components/MenuBar.qml:111
 msgctxt "@title:menu"
 msgid "View"
 msgstr ""
 
-#: qml/components/MenuBar.qml:145
+#: qml/components/MenuBar.qml:147
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Settings"
@@ -472,7 +481,7 @@ msgctxt "@title:window"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/Main.qml:56 settings/AddRatingListDialog.qml:61
+#: qml/Main.qml:58 settings/AddRatingListDialog.qml:61
 msgctxt "@title"
 msgid "Error"
 msgstr "Erro"
@@ -892,15 +901,20 @@ msgctxt "@action:button Update players ratings"
 msgid "Update"
 msgstr ""
 
-#: qml/WelcomePage.qml:19
+#: qml/WelcomePage.qml:32
 msgctxt "@title"
 msgid "Welcome to Chessament"
 msgstr "Benvida a Chessament"
 
-#: qml/WelcomePage.qml:20
+#: qml/WelcomePage.qml:37
 msgctxt "@info"
 msgid "Chessament is a chess tournament manager"
 msgstr "Chessament é un xestor de torneos de xadrez."
+
+#: qml/WelcomePage.qml:55
+msgctxt "@action:inmenu"
+msgid "Open Event…"
+msgstr ""
 
 #: searchplayersmodel.cpp:41
 #, fuzzy, kde-format
@@ -1030,22 +1044,7 @@ msgctxt "@label:listbox"
 msgid "File format"
 msgstr "Formato"
 
-#: settings/AddRatingListDialog.qml:121
-msgctxt "@item:inlistbox"
-msgid "International Chess Federation"
-msgstr ""
-
-#: settings/AddRatingListDialog.qml:125
-msgctxt "@item:inlistbox"
-msgid "Andalusian Chess Federation"
-msgstr ""
-
-#: settings/AddRatingListDialog.qml:129
-msgctxt "@item:inlistbox"
-msgid "Catalan Chess Federation"
-msgstr ""
-
-#: settings/AddRatingListDialog.qml:168
+#: settings/AddRatingListDialog.qml:160
 msgctxt "@action:button"
 msgid "Import"
 msgstr ""
@@ -1138,17 +1137,17 @@ msgctxt "@info:status"
 msgid "No rating lists yet."
 msgstr "Aínda non hai situacións"
 
-#: settings/RatingListsPage.qml:49
+#: settings/RatingListsPage.qml:51
 msgctxt "@action:button"
 msgid "Delete Rating List"
 msgstr ""
 
-#: settings/RatingListsPage.qml:61
+#: settings/RatingListsPage.qml:63
 msgctxt "@action:button"
 msgid "Delete rating list"
 msgstr ""
 
-#: settings/RatingListsPage.qml:69
+#: settings/RatingListsPage.qml:71
 msgctxt "@action:button"
 msgid "Add rating list"
 msgstr ""
@@ -1185,6 +1184,12 @@ msgstr ""
 #, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
+msgstr ""
+
+#: tournament/models/ratinglistmodel.cpp:40
+#, kde-format
+msgctxt "@info %2 is a date and time"
+msgid "%1 · Last updated: %2"
 msgstr ""
 
 #: tournament/models/timecontrolmodel.cpp:38
@@ -1560,6 +1565,24 @@ msgstr ""
 msgctxt "@action:button Delete time control period"
 msgid "Delete"
 msgstr "Brancas"
+
+#: tournament/ratinglists/ratinglist.cpp:98
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "International Chess Federation"
+msgstr ""
+
+#: tournament/ratinglists/ratinglist.cpp:100
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Andalusian Chess Federation"
+msgstr ""
+
+#: tournament/ratinglists/ratinglist.cpp:102
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Catalan Chess Federation"
+msgstr ""
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
