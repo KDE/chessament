@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 00:55+0000\n"
-"PO-Revision-Date: 2026-12-24 17:02+0300\n"
+"PO-Revision-Date: 2026-12-29 17:27+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -297,25 +297,16 @@ msgid "Chessament"
 msgstr "Chessament"
 
 #: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
 msgctxt "@action:inmenu"
 msgid "New Tournament…"
 msgstr "Yeni Turnuva…"
 
 #: qml/ChessamentActions.qml:39
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
 msgstr "Turnuva Raporu İçe Aktar…"
 
 #: qml/ChessamentActions.qml:46
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Export tournament report…"
 msgctxt "@action:inmenu"
 msgid "Export Tournament Report…"
 msgstr "Turnuva Raporunu Dışa Aktar…"
@@ -346,9 +337,6 @@ msgid "Pairings"
 msgstr "Eşleşmeler"
 
 #: qml/ChessamentActions.qml:83
-#, fuzzy
-#| msgctxt "@option:check"
-#| msgid "Hide finished games"
 msgctxt "@option:check"
 msgid "Hide Finished Games"
 msgstr "Biten oyunları gizle"
@@ -812,7 +800,7 @@ msgstr "Chessament bir satranç turnuvası yöneticisidir."
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
-msgstr ""
+msgstr "Etkinlik Aç…"
 
 #: searchplayersmodel.cpp:41
 #, kde-format
@@ -1044,7 +1032,7 @@ msgstr "Başlangıç Derecesi"
 #, kde-format
 msgctxt "@info %2 is a date and time"
 msgid "%1 · Last updated: %2"
-msgstr ""
+msgstr "%1 · Son güncelleme: %2"
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format
@@ -1291,7 +1279,7 @@ msgstr "Eşitlik Bozma Ekle"
 #: tournament/qml/SettingsFormatPage.qml:111
 msgctxt "@info:status"
 msgid "No tiebreaks set up yet."
-msgstr "Henüz bir eşitliği bozan set olmadı."
+msgstr "Henüz eşitlik bozma ayarlanmadı."
 
 #: tournament/qml/SettingsInformationPage.qml:19
 msgctxt "@title"

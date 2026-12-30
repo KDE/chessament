@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 00:55+0000\n"
-"PO-Revision-Date: 2026-12-24 11:34+0100\n"
+"PO-Revision-Date: 2026-12-29 10:54+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: byesmodel.cpp:85
 #, kde-format
@@ -302,25 +302,16 @@ msgid "Chessament"
 msgstr "Chessament"
 
 #: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
 msgctxt "@action:inmenu"
 msgid "New Tournament…"
 msgstr "Nový turnaj…"
 
 #: qml/ChessamentActions.qml:39
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
 msgstr "Importovat hlášení z turnaje…"
 
 #: qml/ChessamentActions.qml:46
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Export tournament report…"
 msgctxt "@action:inmenu"
 msgid "Export Tournament Report…"
 msgstr "Exportovat hlášení z turnaje…"
@@ -351,9 +342,6 @@ msgid "Pairings"
 msgstr "Páry"
 
 #: qml/ChessamentActions.qml:83
-#, fuzzy
-#| msgctxt "@option:check"
-#| msgid "Hide finished games"
 msgctxt "@option:check"
 msgid "Hide Finished Games"
 msgstr "Skrýt dokončené hry"
@@ -828,7 +816,7 @@ msgstr "Chessament je správce turnajů v šachu"
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
-msgstr ""
+msgstr "Otevřít událost…"
 
 #: searchplayersmodel.cpp:41
 #, kde-format
@@ -1060,7 +1048,7 @@ msgstr "Počáteční hodnocení"
 #, kde-format
 msgctxt "@info %2 is a date and time"
 msgid "%1 · Last updated: %2"
-msgstr ""
+msgstr "%1 · Naposledy aktualizováno: %2"
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format

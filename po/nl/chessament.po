@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 00:55+0000\n"
-"PO-Revision-Date: 2026-12-24 15:49+0100\n"
+"PO-Revision-Date: 2026-12-29 14:31+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -297,25 +297,16 @@ msgid "Chessament"
 msgstr "Chessament"
 
 #: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
 msgctxt "@action:inmenu"
 msgid "New Tournament…"
 msgstr "Nieuw toernooi…"
 
 #: qml/ChessamentActions.qml:39
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
 msgstr "Toernooirapport importeren…"
 
 #: qml/ChessamentActions.qml:46
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Export tournament report…"
 msgctxt "@action:inmenu"
 msgid "Export Tournament Report…"
 msgstr "Toernooirapport exporteren…"
@@ -346,12 +337,9 @@ msgid "Pairings"
 msgstr "Paringen"
 
 #: qml/ChessamentActions.qml:83
-#, fuzzy
-#| msgctxt "@option:check"
-#| msgid "Hide finished games"
 msgctxt "@option:check"
 msgid "Hide Finished Games"
-msgstr "Verberg beëindigde spelen"
+msgstr "Beëindigde spelen verbergen"
 
 #: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:134
 msgctxt "@title:menu"
@@ -812,7 +800,7 @@ msgstr "Chessament is een beheerder van een schaaktoernooi"
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
-msgstr ""
+msgstr "Evenement openen…"
 
 #: searchplayersmodel.cpp:41
 #, kde-format
@@ -1045,7 +1033,7 @@ msgstr "Ranking wordt gestart"
 #, kde-format
 msgctxt "@info %2 is a date and time"
 msgid "%1 · Last updated: %2"
-msgstr ""
+msgstr "%1 · Laatst bijgewerkt: %2"
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format
