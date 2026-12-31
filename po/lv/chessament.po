@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 00:55+0000\n"
-"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -302,25 +302,16 @@ msgid "Chessament"
 msgstr "Chessament"
 
 #: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
 msgctxt "@action:inmenu"
 msgid "New Tournament…"
 msgstr "Jauns turnīrs…"
 
 #: qml/ChessamentActions.qml:39
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
 msgstr "Importēt turnīra ziņojumu…"
 
 #: qml/ChessamentActions.qml:46
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Export tournament report…"
 msgctxt "@action:inmenu"
 msgid "Export Tournament Report…"
 msgstr "Eksportēt turnīra ziņojumu…"
@@ -351,9 +342,6 @@ msgid "Pairings"
 msgstr "Pāri"
 
 #: qml/ChessamentActions.qml:83
-#, fuzzy
-#| msgctxt "@option:check"
-#| msgid "Hide finished games"
 msgctxt "@option:check"
 msgid "Hide Finished Games"
 msgstr "Slēpt pabeigtās partijas"
@@ -828,7 +816,7 @@ msgstr "„Chessament“ ir šaha turnīru pārvaldnieks"
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
-msgstr ""
+msgstr "Atvērt pasākumu…"
 
 #: searchplayersmodel.cpp:41
 #, kde-format
@@ -1060,7 +1048,7 @@ msgstr "Starta numurs"
 #, kde-format
 msgctxt "@info %2 is a date and time"
 msgid "%1 · Last updated: %2"
-msgstr ""
+msgstr "%1 · Pēdējo reizi atjaunināts: %2"
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format
