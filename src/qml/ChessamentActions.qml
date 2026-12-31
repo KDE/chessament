@@ -19,10 +19,16 @@ Item {
         application: root.application
 
         Actions.ActionData {
-            name: "new_tournament"
+            name: "new_event"
             icon.name: "document-new-symbolic"
-            text: KI18n.i18nc("@action:inmenu", "New Tournament…")
+            text: KI18n.i18nc("@action:inmenu", "New Event…")
             defaultShortcut: "Ctrl+N"
+        }
+
+        Actions.ActionData {
+            name: "add_tournament"
+            icon.name: "list-add-symbolic"
+            text: KI18n.i18nc("@action:inmenu", "Add Tournament…")
         }
 
         Actions.StandardActionData {
@@ -39,12 +45,6 @@ Item {
             text: KI18n.i18nc("@action:inmenu", "Import Tournament Report…")
             defaultShortcut: "Ctrl+I"
         }
-
-        Actions.ActionData {
-            name: "export_trf"
-            icon.name: "document-export-symbolic"
-            text: KI18n.i18nc("@action:inmenu", "Export Tournament Report…")
-        }
     }
 
     Actions.ActionCollection {
@@ -57,6 +57,12 @@ Item {
             icon.name: "list-add-symbolic"
             text: KI18n.i18nc("@action:intoolbar", "Add Player…")
             defaultShortcut: "Ctrl+A"
+        }
+
+        Actions.ActionData {
+            name: "export_trf"
+            icon.name: "document-export-symbolic"
+            text: KI18n.i18nc("@action:inmenu", "Export Tournament Report…")
         }
 
         Actions.ActionData {

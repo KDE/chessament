@@ -12,6 +12,7 @@
 #include "standingsmodel.h"
 #include "tournament/event.h"
 #include "tournament/tournament.h"
+#include "tournamentsmodel.h"
 
 class Controller : public QObject
 {
@@ -21,12 +22,14 @@ class Controller : public QObject
 
     Q_PROPERTY(Event *event READ getEvent NOTIFY eventChanged)
     Q_PROPERTY(Tournament *tournament READ tournament WRITE setTournament NOTIFY tournamentChanged)
+
     Q_PROPERTY(bool hasOpenTournament READ hasOpenTournament WRITE setHasOpenTournament NOTIFY hasOpenTournamentChanged)
     Q_PROPERTY(Player *currentPlayer READ currentPlayer WRITE setCurrentPlayer NOTIFY currentPlayerChanged)
     Q_PROPERTY(int currentRound READ currentRound WRITE setCurrentRound NOTIFY currentRoundChanged)
     Q_PROPERTY(bool hasCurrentRoundFinished READ hasCurrentRoundFinished NOTIFY hasCurrentRoundFinishedChanged)
     Q_PROPERTY(bool areStandingsValid READ areStandingsValid WRITE setAreStandingsValid NOTIFY areStandingsValidChanged)
 
+    Q_PROPERTY(TournamentsModel *tournaments READ tournamentsModel CONSTANT)
     Q_PROPERTY(PlayersModel *playersModel READ playersModel CONSTANT)
     Q_PROPERTY(PairingModel *pairingModel READ pairingModel CONSTANT)
     Q_PROPERTY(StandingsModel *standingsModel READ standingsModel CONSTANT)
@@ -59,7 +62,7 @@ public:
 
     void setEvent(std::unique_ptr<Event> event);
     Q_INVOKABLE void sortPlayers();
-    Q_INVOKABLE void newTournament(const QUrl &fileUrl, const QString &name, int numberOfRounds);
+    Q_INVOKABLE void newEvent(const QUrl &fileUrl, const QString &name, int numberOfRounds);
     Q_INVOKABLE void openEvent(const QUrl &fileUrl);
     Q_INVOKABLE void saveEventAs(const QUrl &fileUrl);
     Q_INVOKABLE void importTrf(const QUrl &fileUrl);
@@ -79,6 +82,7 @@ public:
     Q_INVOKABLE void saveStandingsDocument(const QUrl &fileUrl, int round);
     Q_INVOKABLE void printStandingsDocument(int round);
 
+    [[nodiscard]] TournamentsModel *tournamentsModel() const;
     [[nodiscard]] PlayersModel *playersModel() const;
     [[nodiscard]] PairingModel *pairingModel() const;
     [[nodiscard]] StandingsModel *standingsModel() const;
@@ -123,6 +127,8 @@ private:
     bool m_areStandingsValid = false;
 
     Player *m_currentPlayer = nullptr;
+
+    TournamentsModel *m_tournamentsModel;
     PlayersModel *m_playersModel;
     PairingModel *m_pairingModel;
     StandingsModel *m_standingsModel;

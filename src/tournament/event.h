@@ -65,7 +65,7 @@ public:
     /*!
      * Returns the tournament with index \a index.
      */
-    Tournament *tournament(uint index);
+    Q_INVOKABLE Tournament *tournament(uint index);
 
     /*!
      * Returns a new tournament.

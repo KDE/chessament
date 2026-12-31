@@ -10,5 +10,6 @@ target_sources(tournament PRIVATE
     roundmodel.cpp
     tiebreakmodel.cpp
     timecontrolmodel.cpp
+    tournamentsmodel.cpp
 )
 

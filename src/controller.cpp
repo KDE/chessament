@@ -5,6 +5,7 @@
 #include "standing.h"
 #include "tournament/pairing.h"
 #include "tournament/state.h"
+#include "tournamentsmodel.h"
 #include "utils.h"
 
 #include <KSandbox>
@@ -22,6 +23,7 @@ using namespace Qt::Literals::StringLiterals;
 
 Controller::Controller(QObject *parent)
     : QObject(parent)
+    , m_tournamentsModel(new TournamentsModel(this))
     , m_playersModel(new PlayersModel(this))
     , m_pairingModel(new PairingModel(this))
     , m_standingsModel(new StandingsModel(this))
@@ -72,10 +74,15 @@ Event *Controller::getEvent() const
 
 void Controller::setEvent(std::unique_ptr<Event> event)
 {
+    Q_ASSERT(event);
+
     if (m_event == event) {
         return;
     }
     m_event = std::move(event);
+
+    m_tournamentsModel->setEvent(m_event.get());
+
     Q_EMIT eventChanged();
 }
 
@@ -86,6 +93,8 @@ Tournament *Controller::tournament() const
 
 void Controller::setTournament(Tournament *tournament)
 {
+    Q_ASSERT(tournament);
+
     if (m_tournament == tournament) {
         return;
     }
@@ -287,7 +296,7 @@ void Controller::sortPlayers()
     m_playersModel->setPlayers(m_tournament->players());
 }
 
-void Controller::newTournament(const QUrl &fileUrl, const QString &name, int numberOfRounds)
+void Controller::newEvent(const QUrl &fileUrl, const QString &name, int numberOfRounds)
 {
     auto fileName = Utils::maybeAddExtension(fileUrl, u".chessament"_s);
     auto event = std::make_unique<Event>();
@@ -337,6 +346,11 @@ void Controller::saveEventAs(const QUrl &fileUrl)
     openEvent(fileName);
 }
 
+TournamentsModel *Controller::tournamentsModel() const
+{
+    return m_tournamentsModel;
+}
+
 PlayersModel *Controller::playersModel() const
 {
     return m_playersModel;
@@ -373,6 +387,7 @@ QString Controller::error() const
 
 void Controller::setError(const QString &error)
 {
+    qWarning() << "Error:" << error;
     m_error = error;
     Q_EMIT errorChanged();
 }

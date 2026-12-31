@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// SPDX-FileCopyrightText: 2024 Manuel Alcaraz Zambrano <manuel@alcarazzam.dev>
+// SPDX-FileCopyrightText: 2026 Manuel Alcaraz Zambrano <manuel@alcarazzam.dev>
 
 import QtCore
 import QtQuick
@@ -14,7 +14,7 @@ FormCard.FormCardDialog {
 
     signal create(fileName: string, name: string, rounds: int)
 
-    title: KI18n.i18nc("@title", "New tournament")
+    title: KI18n.i18nc("@title", "New Event")
     standardButtons: QQC2.Dialog.Save | QQC2.Dialog.Cancel
 
     onAccepted: {
@@ -27,7 +27,7 @@ FormCard.FormCardDialog {
 
     FormCard.FormTextFieldDelegate {
         id: name
-        label: KI18n.i18nc("@label:textbox tournament name", "Name:")
+        label: KI18n.i18nc("@label:textbox", "Tournament Name:")
     }
 
     FormCard.FormTextDelegate {

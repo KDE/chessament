@@ -70,12 +70,20 @@ std::expected<void, QString> Event::open(const QString &fileName)
 
 Tournament *Event::tournament(uint index)
 {
+    if (index >= m_tournaments.size()) {
+        qWarning() << "Requested tournament" << index << "; there are only" << m_tournaments.size();
+        return nullptr;
+    }
+
     return m_tournaments.at(index).get();
 }
 
 std::expected<Tournament *, QString> Event::createTournament()
 {
     auto tournament = std::unique_ptr<Tournament>(new Tournament(this));
+
+    QQmlEngine::setObjectOwnership(tournament.get(), QJSEngine::CppOwnership);
+
     if (const auto ok = tournament->createNewTournament(); !ok) {
         return std::unexpected(ok.error());
     }
@@ -348,6 +356,8 @@ std::expected<void, QString> Event::loadTournaments()
         if (const auto ok = tournament->loadTournament(id); !ok) {
             return ok;
         }
+
+        QQmlEngine::setObjectOwnership(tournament.get(), QJSEngine::CppOwnership);
 
         m_tournaments.push_back(std::move(tournament));
     }

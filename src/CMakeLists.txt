@@ -21,9 +21,10 @@ ecm_add_qml_module(chessament_static
         qml/Main.qml
         qml/ChessamentActions.qml
         qml/AddPlayerDialog.qml
+        qml/AddTournamentDialog.qml
         qml/DeletePairingsDialog.qml
         qml/DeletePlayerDialog.qml
-        qml/NewTournamentDialog.qml
+        qml/NewEventDialog.qml
         qml/RatingCalculator.qml
         qml/ResultsFooter.qml
         qml/Sidebar.qml

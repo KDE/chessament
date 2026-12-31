@@ -4,12 +4,14 @@
 pragma ComponentBehavior: Bound
 
 import QtQuick
+import QtQuick.Controls
 
 import org.kde.ki18n
 import org.kde.kirigami as Kirigami
 import org.kde.kirigamiaddons.actions as Actions
 
 import org.kde.chessament
+import org.kde.chessament.tournament
 import org.kde.chessament.settings as Settings
 
 Actions.StatefulWindow {
@@ -58,6 +60,40 @@ Actions.StatefulWindow {
         title: KI18n.i18nc("@title", "Error")
         subtitle: Controller.error
         standardButtons: Kirigami.Dialog.Ok
+    }
+
+    header: TabBar {
+        visible: tournamentsRepeater.count > 1
+
+        anchors {
+            left: root.menuBar.left
+            right: root.menuBar.right
+        }
+
+        background: Rectangle {
+            color: Kirigami.Theme.backgroundColor
+        }
+
+        Kirigami.Theme.colorSet: Kirigami.Theme.Header
+        Kirigami.Theme.inherit: false
+
+        onCurrentIndexChanged: function (): void {
+            if (currentIndex >= 0) {
+                Controller.tournament = Controller.event.tournament(currentIndex);
+            }
+        }
+
+        Repeater {
+            id: tournamentsRepeater
+
+            model: Controller.tournaments
+
+            TabButton {
+                required property string shortName
+
+                text: shortName
+            }
+        }
     }
 
     globalDrawer: Sidebar {

@@ -31,12 +31,12 @@ Controls.MenuBar {
 
         Kirigami.Action {
             id: newEventAction
-            ActionCollection.action: "new_tournament"
+            ActionCollection.action: "new_event"
             ActionCollection.collection: "org.kde.chessament.file"
             onTriggered: {
-                const dialog = Qt.createComponent("org.kde.chessament", "NewTournamentDialog").createObject(root) as NewTournamentDialog;
+                const dialog = Qt.createComponent("org.kde.chessament", "NewEventDialog").createObject(root) as NewEventDialog;
                 dialog.create.connect((fileUrl, name, rounds) => {
-                    Controller.newTournament(fileUrl, name, rounds);
+                    Controller.newEvent(fileUrl, name, rounds);
                 });
                 dialog.open();
             }
@@ -84,16 +84,19 @@ Controls.MenuBar {
             }
         }
 
+        Controls.MenuSeparator {}
+
         Kirigami.Action {
-            ActionCollection.action: "export_trf"
+            ActionCollection.action: "add_tournament"
             ActionCollection.collection: "org.kde.chessament.file"
             enabled: Controller.hasOpenTournament
             onTriggered: {
-                const dialog = fileDialog.createObject(Controls.Overlay.overlay);
-                dialog.fileMode = Dialogs.FileDialog.SaveFile;
-                dialog.nameFilters = [KI18n.i18nc("@label:listbox", "TRF files (*.trf *.txt)")];
-                dialog.accepted.connect(() => {
-                    Controller.exportTrf(dialog.selectedFile);
+                const dialog = Qt.createComponent("org.kde.chessament", "AddTournamentDialog").createObject(root) as AddTournamentDialog;
+                dialog.create.connect((name, rounds) => {
+                    const tournament = Controller.tournaments.addTournament(name, rounds);
+                    if (tournament) {
+                        Controller.tournament = tournament;
+                    }
                 });
                 dialog.open();
             }
@@ -118,6 +121,23 @@ Controls.MenuBar {
 
     Controls.Menu {
         title: KI18n.i18nc("@title:menu", "Tournament")
+
+        Kirigami.Action {
+            ActionCollection.action: "export_trf"
+            ActionCollection.collection: "org.kde.chessament.tournament"
+            enabled: Controller.hasOpenTournament
+            onTriggered: {
+                const dialog = fileDialog.createObject(Controls.Overlay.overlay);
+                dialog.fileMode = Dialogs.FileDialog.SaveFile;
+                dialog.nameFilters = [KI18n.i18nc("@label:listbox", "TRF files (*.trf *.txt)")];
+                dialog.accepted.connect(() => {
+                    Controller.exportTrf(dialog.selectedFile);
+                });
+                dialog.open();
+            }
+        }
+
+        Controls.MenuSeparator {}
 
         Kirigami.Action {
             ActionCollection.action: "update_players"

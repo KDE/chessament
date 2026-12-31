@@ -6,6 +6,7 @@ import QtQuick
 import org.kde.ki18n
 import org.kde.kirigamiaddons.settings as KirigamiSettings
 
+import org.kde.chessament
 import org.kde.chessament.tournament
 
 KirigamiSettings.ConfigurationView {
