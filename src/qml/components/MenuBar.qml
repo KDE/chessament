@@ -94,9 +94,6 @@ Controls.MenuBar {
                 const dialog = Qt.createComponent("org.kde.chessament", "AddTournamentDialog").createObject(root) as AddTournamentDialog;
                 dialog.create.connect((name, rounds) => {
                     const tournament = Controller.tournaments.addTournament(name, rounds);
-                    if (tournament) {
-                        Controller.tournament = tournament;
-                    }
                 });
                 dialog.open();
             }

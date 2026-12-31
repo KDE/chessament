@@ -39,6 +39,8 @@ public Q_SLOTS:
 Q_SIGNALS:
     void eventChanged();
 
+    void tournamentAdded();
+
 private:
     Event *m_event = nullptr;
 };

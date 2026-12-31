@@ -75,6 +75,8 @@ Tournament *TournamentsModel::addTournament(const QString &name, int numberOfRou
 
     endInsertRows();
 
+    Q_EMIT tournamentAdded();
+
     return *tournament;
 }
 

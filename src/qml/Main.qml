@@ -63,13 +63,14 @@ Actions.StatefulWindow {
     }
 
     header: TabBar {
-        visible: tournamentsRepeater.count > 1
+        id: tabBar
 
         anchors {
             left: root.menuBar.left
             right: root.menuBar.right
         }
 
+        visible: tournamentsRepeater.count > 1
         background: Rectangle {
             color: Kirigami.Theme.backgroundColor
         }
@@ -80,6 +81,14 @@ Actions.StatefulWindow {
         onCurrentIndexChanged: function (): void {
             if (currentIndex >= 0) {
                 Controller.tournament = Controller.event.tournament(currentIndex);
+            }
+        }
+
+        Connections {
+            target: Controller.tournaments
+
+            function onTournamentAdded(): void {
+                tabBar.setCurrentIndex(tournamentsRepeater.count - 1);
             }
         }
 
