@@ -1,0 +1,569 @@
+<?xml version="1.0" ?>
+<!--
+SPDX-FileCopyrightText: 2026 Manuel Alcaraz Zambrano <manuel@alcarazzam.dev>
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+    <!ENTITY chessament "<application
+>Chessament</application
+>">
+    <!ENTITY % addindex "IGNORE">
+    <!ENTITY % Turkish "INCLUDE">
+    <!ENTITY Manuel.Alcaraz.Zambrano "<personname
+><firstname
+>Manuel</firstname
+><surname
+>Alcaraz Zambrano</surname
+></personname
+>">
+    <!ENTITY Manuel.Alcaraz.Zambrano.mail "<email
+>manuel@alcarazzam.dev</email
+>">
+]>
+<book id="chessament" lang="&language;">
+  <bookinfo>
+    <title
+>&chessament; El Kitabı</title>
+    <authorgroup>
+      <author
+>&Manuel.Alcaraz.Zambrano; &Manuel.Alcaraz.Zambrano.mail;</author>
+      <othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+    </authorgroup>
+    <copyright>
+      <year
+>2026</year>
+      <holder
+>&Manuel.Alcaraz.Zambrano;</holder>
+    </copyright>
+    <legalnotice
+>&CCBYSA4Notice;</legalnotice>
+    <date
+>2026‒11‒08</date>
+    <releaseinfo
+>Chessament 1.0</releaseinfo>
+      <abstract>
+        <para
+>&chessament;, bir satranç turnuvası yöneticisidir. </para>
+      </abstract>
+    <keywordset>
+      <keyword
+>KDE</keyword>
+      <keyword
+>Chessament</keyword>
+			<keyword
+>satranç</keyword>
+			<keyword
+>turnuva</keyword>
+    </keywordset>
+  </bookinfo>
+
+	<chapter id="introduction">
+		<title
+>Giriş</title>
+		<para
+>&chessament;, bir satranç turnuvası yöneticisidir. Bireysel İsviçre sistemi turnuvalarını destekler. </para>
+		<para
+>&chessament; uygulamasının ana özellikleri: </para>
+		<itemizedlist>
+			<listitem>
+				<para
+>Oyuncuları kaydetme.</para>
+			</listitem>
+			<listitem>
+				<para
+>Rauntları eşleştirme.</para>
+			</listitem>
+			<listitem>
+				<para
+>Puan durumunu hesaplama.</para>
+			</listitem>
+		</itemizedlist>
+	</chapter>
+
+	<chapter id="basic-usage">
+		<title
+>Temel Kullanım</title>
+		<sect1 id="opening">
+			<title
+>Yeni Bir Turnuva Oluşturma</title>
+			<para
+>Yeni bir &chessament; turnuvası oluşturmak için <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Yeni…</guimenuitem
+></menuchoice
+> ögesini seçin, bir ad girin, raunt sayısını seçin ve <guibutton
+>Kaydet</guibutton
+> düğmesine tıklayın. Turnuvayı kaydetmek istediğiniz konumu seçmeniz istenir. </para>
+		</sect1>
+
+		<sect1 id="registering-players">
+			<title
+>Oyuncuları Kaydetme</title>
+			<para
+>Turnuvaya yeni bir oyuncu eklemek için araç çubuğundaki <guibutton
+>Oyuncu Ekle…</guibutton
+> düğmesine tıklayın. </para>
+		</sect1>
+
+		<sect1 id="making-pairings">
+			<title
+>Eşleşmeler ve Sonuçlar</title>
+			<para
+>Turnuvanın tüm oyuncularını kaydetmeyi bitirdikten sonra ilk raunt için eşleştirmeleri yapabilirsiniz. <guibutton
+>Eşleşmeler</guibutton
+> görünümüne gidin ve <guibutton
+>Eşleştir: 1. Raunt…</guibutton
+> düğmesine tıklayın. İlk raunt için bazı seçenekleri özelleştirebileceğiniz bir iletişim kutusu görüntülenir. <guibutton
+>Oyuncuları sırala</guibutton
+> seçeneğini etkin bırakmanız önerilir. En üst sıradaki oyuncunun taşlarının rengini kendiniz seçebilir veya &chessament; uygulamasının rastgele bir renk seçmesine izin verebilirsiniz. </para>
+			<para
+>Sonuçları girmek için bir eşleşmeye tıklayın ve alttaki desteklenen sonuçlardan birini seçin. Sonuçları klavyeyle de girebilirsiniz. <keycap
+>1</keycap
+> düğmesine basmak sonucu Beyaz kazanır, <keycap
+>0</keycap
+> Siyah kazanır ve <keycap
+>5</keycap
+> berabere olarak ayarlar. Bir sonuç girdikten sonra, sonucu olmayan bir sonraki eşleşme kendiliğinden seçilir. </para>
+		</sect1>
+
+		<sect1 id="viewing-standings">
+			<title
+>Puan Durumunu Görüntüleme</title>
+			<para
+>Turnuvanın puan durumunu görüntülemek için <guibutton
+>Puan Durumu</guibutton
+> görünümüne gidin. Buradan son puan durumunu veya önceki bir raundun puan durumunu görüntülemeyi seçebilirsiniz. </para>
+		</sect1>
+	</chapter>
+
+	<chapter id="tournaments">
+		<title
+>Turnuvalar</title>
+		<sect1 id="tournament-settings">
+			<title
+>Ayarlar</title>
+			<para
+>Bir turnuvanın ayarlar penceresini açmak için &chessament; penceresinin altındaki <guibutton
+>Ayarlar</guibutton
+> düğmesine tıklayın. Bu bölümde, kullanılabilir seçenekler ayrıntılı olarak açıklanır. </para>
+			<sect2 id="tournament-settings-information">
+				<title
+>Bilgi</title>
+				<para
+>Bu bölümde turnuvanın adı, konumu ve hakemleri gibi bazı temel bilgileri ayarlayabilirsiniz. </para>
+			</sect2>
+			<sect2 id="tournament-settings-format">
+				<title
+>Biçim</title>
+				<para
+>Bu bölümde turnuvanın raunt sayısını ve puan durumunu hesaplamak için kullanılan eşitlik bozmaları yapılandırabilirsiniz. Eşitlik bozmalar hakkında daha fazla bilgi <link linkend="tournament-tiebreaks"
+>Eşitlik Bozmalar</link
+> bölümünde bulunabilir. </para>
+			</sect2>
+			<sect2 id="tournament-settings-calendar">
+				<title
+>Takvim</title>
+				<para
+>Bu bölümde turnuvanın zaman çizelgesini ayarlayabilirsiniz. </para>
+			</sect2>
+		</sect1>
+		<sect1 id="tournament-tiebreaks">
+			<title
+>Eşitlik Bozmalar</title>
+			<para
+>&chessament;, <ulink url="https://handbook.fide.com/"
+><acronym
+>FIDE</acronym
+> El Kitabı</ulink
+>’nda açıklanan aşağıdaki eşitlik bozmaları destekler: </para>
+			<itemizedlist>
+				<listitem>
+					<para
+>Rakiplerin Ortalama Buchholz Puanı (<acronym
+>AOB</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Buchholz (<acronym
+>BH</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Siyahla Oynanan Oyun Sayısı (<acronym
+>BPG</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Kazanılan Oyun Sayısı (tahta başında) (<acronym
+>WON</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Siyahla Kazanılan Oyun Sayısı (tahta başında) (<acronym
+>BWG</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Galibiyet Sayısı (<acronym
+>WIN</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Oynanması Seçilen Rauntlar (<acronym
+>REP</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Sonneborn-Berger (<acronym
+>SB</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Puanlar (<acronym
+>PTS</acronym
+>)</para>
+				</listitem>
+				<listitem>
+					<para
+>Artan Puan (<acronym
+>PS</acronym
+>)</para>
+				</listitem>
+			</itemizedlist>
+		</sect1>
+	</chapter>
+
+	<chapter id="rating-lists">
+		<title
+>Derecelendirme Listeleri</title>
+
+		<para
+>Bir turnuvaya yeni oyuncu girişini kolaylaştırmak için derecelendirme listelerini kullanabilirsiniz. &chessament; uygulamasına yeni bir derecelendirme listesi eklemek için <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Chessament Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesini seçin ve <guibutton
+>Derecelendirme Listeleri</guibutton
+> bölümüne gidin. </para>
+		<para
+>&chessament;, aşağıdaki derecelendirme listelerini destekler: </para>
+		<itemizedlist>
+			<listitem>
+				<para
+>Uluslararası Satranç Federasyonu (<acronym
+>FIDE</acronym
+>): birleşik liste, <acronym
+>TXT</acronym
+> biçimi.</para>
+			</listitem>
+		</itemizedlist>
+	</chapter>
+
+	<chapter id="reference">
+		<title
+>Başvuru</title>
+
+		<sect1 id="reference-menus">
+			<title
+>Menü Çubuğu</title>
+			<sect2 id="reference-menus-file">
+				<title
+>Dosya Menüsü</title>
+				<variablelist>
+					<varlistentry id="menu-file-new">
+						<term>
+							<menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Yeni Turnuva…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Yeni bir turnuva <action
+>oluşturur</action
+>. Hâlihazırda açık bir turnuva varsa kapatılır. </para>
+						</listitem>
+					</varlistentry>
+					<varlistentry id="menu-file-open">
+						<term>
+							<menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>O</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Aç…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Bir &chessament; dosyası <action
+>açar</action
+>. </para>
+						</listitem>
+					</varlistentry>
+					<varlistentry id="menu-file-save-as">
+						<term>
+							<menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>S</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Farklı Kaydet…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Turnuvayı yeni bir adla <action
+>kaydeder</action
+>. </para>
+						</listitem>
+					</varlistentry>
+					<varlistentry id="menu-file-import-trf">
+						<term>
+							<menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;<keycap
+>I</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Turnuva Raporu İçe Aktar…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Bir Turnuva Raporu Dosyasını (<acronym
+>TRF</acronym
+>) <action
+>içe aktarır</action
+>. Hâlihazırda açık bir turnuva varsa kapatılır. </para>
+						</listitem>
+					</varlistentry>
+					<varlistentry id="menu-file-export-trf">
+						<term>
+							<menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Turnuva Raporunu Dışa Aktar…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Geçerli turnuvayı bir Turnuva Raporu Dosyasına (<acronym
+>TRF</acronym
+>) <action
+>dışa aktarır</action
+>. </para>
+						</listitem>
+					</varlistentry>
+				</variablelist>
+			</sect2>
+			<sect2 id="reference-menus-view">
+				<title
+>Görünüm Menüsü</title>
+				<variablelist>
+					<varlistentry id="menu-view-hide-finished-games">
+						<term>
+							<menuchoice
+><guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Biten oyunları gizle</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Sonucu girilmiş oyunları <action
+>gizler</action
+>. </para>
+						</listitem>
+					</varlistentry>
+				</variablelist>
+			</sect2>
+			<sect2 id="reference-menus-tournament">
+				<title
+>Turnuva Menüsü</title>
+				<variablelist>
+					<varlistentry id="menu-tournament-update-ratings">
+						<term>
+							<menuchoice
+><guimenu
+>Turnuva</guimenu
+> <guimenuitem
+>Derecelendirmeleri Güncelle…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Oyuncuların derecelendirmelerini güncellemenizi sağlayan bir iletişim kutusu <action
+>açar</action
+>. </para>
+						</listitem>
+					</varlistentry>
+				</variablelist>
+			</sect2>
+			<sect2 id="reference-menus-settings">
+				<title
+>Ayarlar Menüsü</title>
+				<variablelist>
+					<varlistentry id="menu-settings-keyboard-shortcuts">
+						<term>
+							<menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>,</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Klavye Kısayollarını Yapılandır…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Klavye Kısayolları penceresini <action
+>açar</action
+>. </para>
+						</listitem>
+					</varlistentry>
+					<varlistentry id="menu-settings-chessament">
+						<term>
+							<menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>,</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Chessament Uygulamasını Yapılandır…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>&chessament; Ayarları penceresini <action
+>açar</action
+>. </para>
+						</listitem>
+					</varlistentry>
+				</variablelist>
+			</sect2>
+			<sect2 id="reference-menus-help">
+				<title
+>Yardım Menüsü</title>
+				<variablelist>
+					<varlistentry id="menu-help-commandbar">
+						<term>
+							<menuchoice
+><shortcut
+> <keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>I</keycap
+></keycombo
+> </shortcut
+> <guimenu
+>Yardım</guimenu
+> <guimenuitem
+>Eylem Bul…</guimenuitem
+> </menuchoice>
+						</term>
+						<listitem>
+							<para
+>Komut çubuğunu <action
+>açar</action
+>. </para>
+						</listitem>
+					</varlistentry>
+				</variablelist>
+			</sect2>
+		</sect1>
+
+		<sect1 id="reference-command-line-options">
+			<title
+>Komut Satırı Seçenekleri</title>
+			<variablelist>
+			  <varlistentry>
+					<term>
+						<userinput
+><command
+>chessament</command
+> <option
+>--import-trf <replaceable
+>dosya</replaceable
+></option
+> </userinput>
+					</term>
+					<listitem>
+						<para
+>Bir Turnuva Raporu Dosyasını (<acronym
+>TRF</acronym
+>) yeni bir turnuva olarak içe aktar. </para>
+					</listitem>
+			  </varlistentry>
+			</variablelist>
+		</sect1>
+	</chapter>
+
+	<chapter id="credits">
+		<title
+>Emeği Geçenler ve Lisans</title>
+		<para
+>Belgelendirme telif hakkı &copy; &Manuel.Alcaraz.Zambrano; &Manuel.Alcaraz.Zambrano.mail;</para>
+		<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underCCBYSA4; &underGPL; </chapter>
+
+	&documentation.index;
+
+</book>
+<!--
+// vim:ts=2:sw=2:tw=78:noet
+-->
