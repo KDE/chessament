@@ -56,7 +56,7 @@ int main(int argc, char *argv[])
 
     auto aboutData = KAboutData::fromAppStreamForApplication();
     aboutData.setVersion(QByteArrayLiteral(CHESSAMENT_VERSION_STRING));
-    aboutData.setCopyrightStatement(i18n("© 2024–2026 Manuel Alcaraz Zambrano"));
+    aboutData.setCopyrightStatement(i18nc("@info", "© 2024–2027 Manuel Alcaraz Zambrano"));
 
     aboutData.addAuthor(i18nc("@info:credit", "Manuel Alcaraz Zambrano"),
                         i18nc("@info:credit", "Author & Maintainer"),
