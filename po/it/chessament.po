@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:57+0000\n"
 "PO-Revision-Date: 2026-12-27 14:32+0100\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -24,7 +24,7 @@ msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
 msgstr "%1 · %2"
 
-#: controller.cpp:197
+#: controller.cpp:206
 #, kde-format
 msgid "Couldn’t export tournament."
 msgstr "Impossibile esportare il torneo."
@@ -292,34 +292,62 @@ msgctxt "@label:textbox Player Gender"
 msgid "Gender"
 msgstr "Genere"
 
+#: qml/AddTournamentDialog.qml:15
+#, fuzzy
+#| msgctxt "@title:menu"
+#| msgid "Tournament"
+msgctxt "@title"
+msgid "Add Tournament"
+msgstr "Torneo"
+
+#: qml/AddTournamentDialog.qml:22
+msgctxt "@label:textbox tournament name"
+msgid "Name:"
+msgstr "Nome:"
+
+#: qml/AddTournamentDialog.qml:26 qml/NewEventDialog.qml:34
+msgctxt "@label"
+msgid "Format"
+msgstr "Formato"
+
+#: qml/AddTournamentDialog.qml:27 qml/NewEventDialog.qml:35
+msgctxt "@label"
+msgid "Swiss system"
+msgstr "Sistema svizzero"
+
+#: qml/AddTournamentDialog.qml:32 qml/NewEventDialog.qml:40
+msgctxt "@label"
+msgid "Number of rounds"
+msgstr "Numero di turni"
+
 #: qml/ChessamentActions.qml:18
 msgctxt "@title"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
+#: qml/ChessamentActions.qml:24
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "New tournament…"
 msgctxt "@action:inmenu"
-msgid "New Tournament…"
+msgid "New Event…"
 msgstr "Nuovo torneo…"
 
-#: qml/ChessamentActions.qml:39
+#: qml/ChessamentActions.qml:31
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "New tournament…"
+msgctxt "@action:inmenu"
+msgid "Add Tournament…"
+msgstr "Nuovo torneo…"
+
+#: qml/ChessamentActions.qml:45
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
 msgstr "Importa resoconto del torneo..."
-
-#: qml/ChessamentActions.qml:46
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Export tournament report…"
-msgctxt "@action:inmenu"
-msgid "Export Tournament Report…"
-msgstr "Esporta resoconto del torneo..."
 
 #: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:120
 msgctxt "@title:menu"
@@ -332,21 +360,29 @@ msgid "Add Player…"
 msgstr "Aggiunta giocatore…"
 
 #: qml/ChessamentActions.qml:65
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Export tournament report…"
+msgctxt "@action:inmenu"
+msgid "Export Tournament Report…"
+msgstr "Esporta resoconto del torneo..."
+
+#: qml/ChessamentActions.qml:71
 msgctxt "@action:intoolbar"
 msgid "Print…"
 msgstr "Stampa..."
 
-#: qml/ChessamentActions.qml:72
+#: qml/ChessamentActions.qml:78
 msgctxt "@action Update players ratings"
 msgid "Update ratings…"
 msgstr "Aggiorna valutazioni…"
 
-#: qml/ChessamentActions.qml:78
+#: qml/ChessamentActions.qml:84
 msgctxt "@title:menu"
 msgid "Pairings"
 msgstr "Abbinamenti"
 
-#: qml/ChessamentActions.qml:83
+#: qml/ChessamentActions.qml:89
 #, fuzzy
 #| msgctxt "@option:check"
 #| msgid "Hide finished games"
@@ -354,17 +390,17 @@ msgctxt "@option:check"
 msgid "Hide Finished Games"
 msgstr "Nascondi le partite terminate"
 
-#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:134
+#: qml/ChessamentActions.qml:96 qml/components/MenuBar.qml:151
 msgctxt "@title:menu"
 msgid "Tools"
 msgstr "Strumenti"
 
-#: qml/ChessamentActions.qml:95
+#: qml/ChessamentActions.qml:101
 msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
 msgstr "Calcolatrice di variazione valutazione"
 
-#: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:161
+#: qml/ChessamentActions.qml:107 qml/components/MenuBar.qml:178
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Aiuto"
@@ -375,12 +411,12 @@ msgid "File"
 msgstr "File"
 
 #: qml/components/MenuBar.qml:51 qml/components/MenuBar.qml:66
-#: qml/NewTournamentDialog.qml:51
+#: qml/NewEventDialog.qml:51
 msgctxt "@label:listbox"
 msgid "Chessament event (*.chessament)"
 msgstr "Evento di Chessament (*.chessament)"
 
-#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:94
+#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:129
 msgctxt "@label:listbox"
 msgid "TRF files (*.trf *.txt)"
 msgstr "File TRF (*.trf *.txt)"
@@ -390,7 +426,7 @@ msgctxt "@title:menu"
 msgid "View"
 msgstr "Visualizza"
 
-#: qml/components/MenuBar.qml:147
+#: qml/components/MenuBar.qml:164
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Impostazioni"
@@ -425,45 +461,36 @@ msgctxt "@action:button Delete Player"
 msgid "Delete"
 msgstr "Elimina"
 
-#: qml/Main.qml:20
+#: qml/Main.qml:22
 msgctxt "@title:window"
 msgid "%1 — Chessament"
 msgstr "%1 — Chessament"
 
-#: qml/Main.qml:20
+#: qml/Main.qml:22
 msgctxt "@title:window"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/Main.qml:58 settings/AddRatingListDialog.qml:61
+#: qml/Main.qml:60 settings/AddRatingListDialog.qml:61
 msgctxt "@title"
 msgid "Error"
 msgstr "Errore"
 
-#: qml/NewTournamentDialog.qml:17
+#: qml/NewEventDialog.qml:17
+#, fuzzy
+#| msgctxt "@title"
+#| msgid "New tournament"
 msgctxt "@title"
-msgid "New tournament"
+msgid "New Event"
 msgstr "Nuovo torneo"
 
-#: qml/NewTournamentDialog.qml:30
-msgctxt "@label:textbox tournament name"
-msgid "Name:"
-msgstr "Nome:"
-
-#: qml/NewTournamentDialog.qml:34
-msgctxt "@label"
-msgid "Format"
-msgstr "Formato"
-
-#: qml/NewTournamentDialog.qml:35
-msgctxt "@label"
-msgid "Swiss system"
-msgstr "Sistema svizzero"
-
-#: qml/NewTournamentDialog.qml:40
-msgctxt "@label"
-msgid "Number of rounds"
-msgstr "Numero di turni"
+#: qml/NewEventDialog.qml:30
+#, fuzzy
+#| msgctxt "@label:textbox"
+#| msgid "Tournament name"
+msgctxt "@label:textbox"
+msgid "Tournament Name:"
+msgstr "Nome del torneo"
 
 #: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
@@ -810,6 +837,14 @@ msgctxt "@info"
 msgid "Chessament is a chess tournament manager"
 msgstr "Chessament è un gestore di tornei di scacchi"
 
+#: qml/WelcomePage.qml:50
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "New tournament…"
+msgctxt "@action:inmenu"
+msgid "New Tournament…"
+msgstr "Nuovo torneo…"
+
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
@@ -1013,7 +1048,7 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "Posizione"
 
-#: tournament/event.cpp:225 tournament/event.cpp:234
+#: tournament/event.cpp:233 tournament/event.cpp:242
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
@@ -1224,22 +1259,22 @@ msgid_plural "Round %1"
 msgstr[0] "Turno %1"
 msgstr[1] "Turno %1"
 
-#: tournament/qml/SettingsDialog.qml:19
+#: tournament/qml/SettingsDialog.qml:20
 msgctxt "@action:button"
 msgid "Information"
 msgstr "Informazioni"
 
-#: tournament/qml/SettingsDialog.qml:30
+#: tournament/qml/SettingsDialog.qml:31
 msgctxt "@action:button"
 msgid "Format"
 msgstr "Formato"
 
-#: tournament/qml/SettingsDialog.qml:41
+#: tournament/qml/SettingsDialog.qml:42
 msgctxt "@action:button"
 msgid "Calendar"
 msgstr "Calendario"
 
-#: tournament/qml/SettingsDialog.qml:52
+#: tournament/qml/SettingsDialog.qml:53
 msgctxt "@action:button"
 msgid "Listings"
 msgstr "Elenchi"

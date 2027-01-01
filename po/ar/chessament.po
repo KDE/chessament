@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:55+0000\n"
-"PO-Revision-Date: 2026-12-10 09:46+0400\n"
+"POT-Creation-Date: 2027-01-01 00:57+0000\n"
+"PO-Revision-Date: 2026-12-31 09:40+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -24,7 +24,7 @@ msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
 msgstr "%1 · %2"
 
-#: controller.cpp:197
+#: controller.cpp:206
 #, kde-format
 msgid "Couldn’t export tournament."
 msgstr "تعذر تصدير البطولة."
@@ -304,34 +304,59 @@ msgctxt "@label:textbox Player Gender"
 msgid "Gender"
 msgstr "الجنس"
 
+#: qml/AddTournamentDialog.qml:15
+#, fuzzy
+#| msgctxt "@title:menu"
+#| msgid "Tournament"
+msgctxt "@title"
+msgid "Add Tournament"
+msgstr "البطولة"
+
+#: qml/AddTournamentDialog.qml:22
+msgctxt "@label:textbox tournament name"
+msgid "Name:"
+msgstr "الاسم:"
+
+#: qml/AddTournamentDialog.qml:26 qml/NewEventDialog.qml:34
+msgctxt "@label"
+msgid "Format"
+msgstr "التنسيق"
+
+#: qml/AddTournamentDialog.qml:27 qml/NewEventDialog.qml:35
+msgctxt "@label"
+msgid "Swiss system"
+msgstr "النظام السويسري"
+
+#: qml/AddTournamentDialog.qml:32 qml/NewEventDialog.qml:40
+msgctxt "@label"
+msgid "Number of rounds"
+msgstr "عدد الجولات"
+
 #: qml/ChessamentActions.qml:18
 msgctxt "@title"
 msgid "Chessament"
 msgstr "شطرنج"
 
-#: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
+#: qml/ChessamentActions.qml:24
 #, fuzzy
 #| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
+#| msgid "Open Event…"
 msgctxt "@action:inmenu"
-msgid "New Tournament…"
-msgstr "بطولة جديدة…"
+msgid "New Event…"
+msgstr "فتح حدث…"
 
-#: qml/ChessamentActions.qml:39
+#: qml/ChessamentActions.qml:31
 #, fuzzy
 #| msgctxt "@action:inmenu"
-#| msgid "Import tournament report…"
+#| msgid "New Tournament…"
+msgctxt "@action:inmenu"
+msgid "Add Tournament…"
+msgstr "دورة جديدة…"
+
+#: qml/ChessamentActions.qml:45
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
-msgstr "استورد دليل بطولة…"
-
-#: qml/ChessamentActions.qml:46
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Export tournament report…"
-msgctxt "@action:inmenu"
-msgid "Export Tournament Report…"
-msgstr "صدر دليل بطولة…"
+msgstr "استيراد تقرير الدورة…"
 
 #: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:120
 msgctxt "@title:menu"
@@ -344,39 +369,41 @@ msgid "Add Player…"
 msgstr "أضف لاعبًا…"
 
 #: qml/ChessamentActions.qml:65
+msgctxt "@action:inmenu"
+msgid "Export Tournament Report…"
+msgstr "تصدير تقرير الدورة…"
+
+#: qml/ChessamentActions.qml:71
 msgctxt "@action:intoolbar"
 msgid "Print…"
 msgstr "اطبع…"
 
-#: qml/ChessamentActions.qml:72
+#: qml/ChessamentActions.qml:78
 msgctxt "@action Update players ratings"
 msgid "Update ratings…"
 msgstr "حدّث التقييمات…"
 
-#: qml/ChessamentActions.qml:78
+#: qml/ChessamentActions.qml:84
 msgctxt "@title:menu"
 msgid "Pairings"
 msgstr "الإقرانات"
 
-#: qml/ChessamentActions.qml:83
-#, fuzzy
-#| msgctxt "@option:check"
-#| msgid "Hide finished games"
+#: qml/ChessamentActions.qml:89
 msgctxt "@option:check"
 msgid "Hide Finished Games"
-msgstr "أخفِ الألعاب المنتهية"
+msgstr "إخفاء المباريات المنتهية"
 
-#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:134
+#: qml/ChessamentActions.qml:96 qml/components/MenuBar.qml:151
 msgctxt "@title:menu"
 msgid "Tools"
 msgstr "أدوات"
 
-#: qml/ChessamentActions.qml:95
+#: qml/ChessamentActions.qml:101
 msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
 msgstr "حاسبة تغير التصنيف"
 
-#: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:161
+#: qml/ChessamentActions.qml:107 qml/components/MenuBar.qml:178
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "مساعدة"
@@ -387,12 +414,12 @@ msgid "File"
 msgstr "ملف"
 
 #: qml/components/MenuBar.qml:51 qml/components/MenuBar.qml:66
-#: qml/NewTournamentDialog.qml:51
+#: qml/NewEventDialog.qml:51
 msgctxt "@label:listbox"
 msgid "Chessament event (*.chessament)"
 msgstr "حدث شطرنج (*.chessament)"
 
-#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:94
+#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:129
 msgctxt "@label:listbox"
 msgid "TRF files (*.trf *.txt)"
 msgstr "ملفات TRF (*.trf *.txt)"
@@ -402,7 +429,7 @@ msgctxt "@title:menu"
 msgid "View"
 msgstr "اعرض"
 
-#: qml/components/MenuBar.qml:147
+#: qml/components/MenuBar.qml:164
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "إعدادات"
@@ -437,45 +464,36 @@ msgctxt "@action:button Delete Player"
 msgid "Delete"
 msgstr "احذف"
 
-#: qml/Main.qml:20
+#: qml/Main.qml:22
 msgctxt "@title:window"
 msgid "%1 — Chessament"
 msgstr "%1 — شطرنج"
 
-#: qml/Main.qml:20
+#: qml/Main.qml:22
 msgctxt "@title:window"
 msgid "Chessament"
 msgstr "شطرنج"
 
-#: qml/Main.qml:58 settings/AddRatingListDialog.qml:61
+#: qml/Main.qml:60 settings/AddRatingListDialog.qml:61
 msgctxt "@title"
 msgid "Error"
 msgstr "خطأ"
 
-#: qml/NewTournamentDialog.qml:17
+#: qml/NewEventDialog.qml:17
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Open Event…"
 msgctxt "@title"
-msgid "New tournament"
-msgstr "بطولة جديدة"
+msgid "New Event"
+msgstr "فتح حدث…"
 
-#: qml/NewTournamentDialog.qml:30
-msgctxt "@label:textbox tournament name"
-msgid "Name:"
-msgstr "الاسم:"
-
-#: qml/NewTournamentDialog.qml:34
-msgctxt "@label"
-msgid "Format"
-msgstr "التنسيق"
-
-#: qml/NewTournamentDialog.qml:35
-msgctxt "@label"
-msgid "Swiss system"
-msgstr "النظام السويسري"
-
-#: qml/NewTournamentDialog.qml:40
-msgctxt "@label"
-msgid "Number of rounds"
-msgstr "عدد الجولات"
+#: qml/NewEventDialog.qml:30
+#, fuzzy
+#| msgctxt "@label:textbox"
+#| msgid "Tournament name"
+msgctxt "@label:textbox"
+msgid "Tournament Name:"
+msgstr "اسم البطولة"
 
 #: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
@@ -864,10 +882,15 @@ msgctxt "@info"
 msgid "Chessament is a chess tournament manager"
 msgstr "تطبيق شطرنج هو مدير بطولة شطرنج"
 
+#: qml/WelcomePage.qml:50
+msgctxt "@action:inmenu"
+msgid "New Tournament…"
+msgstr "دورة جديدة…"
+
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
-msgstr ""
+msgstr "فتح حدث…"
 
 #: searchplayersmodel.cpp:41
 #, kde-format
@@ -1067,7 +1090,7 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "الرتبة"
 
-#: tournament/event.cpp:225 tournament/event.cpp:234
+#: tournament/event.cpp:233 tournament/event.cpp:242
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
@@ -1090,18 +1113,16 @@ msgstr "ويلز"
 
 #: tournament/listing.cpp:22 tournament/listing.cpp:60
 #: tournament/listing.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Starting Rank"
+#, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
-msgstr "الرتبة المبدئية"
+msgstr "الرتبة الابتدائية"
 
 #: tournament/models/ratinglistmodel.cpp:40
 #, kde-format
 msgctxt "@info %2 is a date and time"
 msgid "%1 · Last updated: %2"
-msgstr ""
+msgstr "%1 · آخر تحديث: %2"
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format
@@ -1245,12 +1266,9 @@ msgstr "احذف المحكم"
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
 msgid "Customize Listing"
-msgstr ""
+msgstr "تخصيص القائمة"
 
 #: tournament/qml/CustomizeListingPage.qml:30
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@label Listing's Name"
 msgid "Name"
 msgstr "الاسم"
@@ -1258,17 +1276,17 @@ msgstr "الاسم"
 #: tournament/qml/CustomizeListingPage.qml:37
 msgctxt "@title Listing's Columns"
 msgid "Columns"
-msgstr ""
+msgstr "الأعمدة"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Hide Column"
-msgstr ""
+msgstr "اخف العمود"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Show Column"
-msgstr ""
+msgstr "أظهر العمود"
 
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
@@ -1286,28 +1304,25 @@ msgstr[3] "الجولة %1"
 msgstr[4] "الجولة %1"
 msgstr[5] "الجولة %1"
 
-#: tournament/qml/SettingsDialog.qml:19
+#: tournament/qml/SettingsDialog.qml:20
 msgctxt "@action:button"
 msgid "Information"
 msgstr "معلومات"
 
-#: tournament/qml/SettingsDialog.qml:30
+#: tournament/qml/SettingsDialog.qml:31
 msgctxt "@action:button"
 msgid "Format"
 msgstr "التنسيق"
 
-#: tournament/qml/SettingsDialog.qml:41
+#: tournament/qml/SettingsDialog.qml:42
 msgctxt "@action:button"
 msgid "Calendar"
 msgstr "التقويم"
 
-#: tournament/qml/SettingsDialog.qml:52
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Settings"
+#: tournament/qml/SettingsDialog.qml:53
 msgctxt "@action:button"
 msgid "Listings"
-msgstr "الإعدادات"
+msgstr "القوائم"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1397,11 +1412,9 @@ msgstr "لا يوجد محكمون بعد."
 
 #: tournament/qml/SettingsListingsPage.qml:20
 #: tournament/qml/SettingsListingsPage.qml:23
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title Tournament Listings"
 msgid "Listings"
-msgstr "الإقرانات"
+msgstr "القوائم"
 
 #: tournament/qml/TiebreakDelegate.qml:67
 #: tournament/qml/TiebreakDelegate.qml:72
@@ -1713,6 +1726,10 @@ msgstr "نتيجة غير معروفة ”%1“ على الإقران ”%2“."
 #, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr "الإقران ”%1“ ليس له خصم."
+
+#~ msgctxt "@title"
+#~ msgid "New tournament"
+#~ msgstr "بطولة جديدة"
 
 #~ msgctxt "@action:button Move tiebreak up"
 #~ msgid "Move Up"

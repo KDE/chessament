@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 00:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:57+0000\n"
 "PO-Revision-Date: 2026-12-29 10:54+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -24,7 +24,7 @@ msgctxt "Pieces Color · Player Name"
 msgid "%1 · %2"
 msgstr "%1 · %2"
 
-#: controller.cpp:197
+#: controller.cpp:206
 #, kde-format
 msgid "Couldn’t export tournament."
 msgstr "Turnaj se nepodařilo exportovat."
@@ -296,25 +296,59 @@ msgctxt "@label:textbox Player Gender"
 msgid "Gender"
 msgstr "Pohlaví"
 
+#: qml/AddTournamentDialog.qml:15
+#, fuzzy
+#| msgctxt "@title:menu"
+#| msgid "Tournament"
+msgctxt "@title"
+msgid "Add Tournament"
+msgstr "Turnaj"
+
+#: qml/AddTournamentDialog.qml:22
+msgctxt "@label:textbox tournament name"
+msgid "Name:"
+msgstr "Název:"
+
+#: qml/AddTournamentDialog.qml:26 qml/NewEventDialog.qml:34
+msgctxt "@label"
+msgid "Format"
+msgstr "Formát"
+
+#: qml/AddTournamentDialog.qml:27 qml/NewEventDialog.qml:35
+msgctxt "@label"
+msgid "Swiss system"
+msgstr "Švýcarský systém"
+
+#: qml/AddTournamentDialog.qml:32 qml/NewEventDialog.qml:40
+msgctxt "@label"
+msgid "Number of rounds"
+msgstr "Počet kol"
+
 #: qml/ChessamentActions.qml:18
 msgctxt "@title"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/ChessamentActions.qml:24 qml/WelcomePage.qml:50
+#: qml/ChessamentActions.qml:24
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Open Event…"
 msgctxt "@action:inmenu"
-msgid "New Tournament…"
+msgid "New Event…"
+msgstr "Otevřít událost…"
+
+#: qml/ChessamentActions.qml:31
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "New Tournament…"
+msgctxt "@action:inmenu"
+msgid "Add Tournament…"
 msgstr "Nový turnaj…"
 
-#: qml/ChessamentActions.qml:39
+#: qml/ChessamentActions.qml:45
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
 msgstr "Importovat hlášení z turnaje…"
-
-#: qml/ChessamentActions.qml:46
-msgctxt "@action:inmenu"
-msgid "Export Tournament Report…"
-msgstr "Exportovat hlášení z turnaje…"
 
 #: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:120
 msgctxt "@title:menu"
@@ -327,36 +361,41 @@ msgid "Add Player…"
 msgstr "Přidat hráče…"
 
 #: qml/ChessamentActions.qml:65
+msgctxt "@action:inmenu"
+msgid "Export Tournament Report…"
+msgstr "Exportovat hlášení z turnaje…"
+
+#: qml/ChessamentActions.qml:71
 msgctxt "@action:intoolbar"
 msgid "Print…"
 msgstr "Vytisknout…"
 
-#: qml/ChessamentActions.qml:72
+#: qml/ChessamentActions.qml:78
 msgctxt "@action Update players ratings"
 msgid "Update ratings…"
 msgstr "Aktualizace…"
 
-#: qml/ChessamentActions.qml:78
+#: qml/ChessamentActions.qml:84
 msgctxt "@title:menu"
 msgid "Pairings"
 msgstr "Páry"
 
-#: qml/ChessamentActions.qml:83
+#: qml/ChessamentActions.qml:89
 msgctxt "@option:check"
 msgid "Hide Finished Games"
 msgstr "Skrýt dokončené hry"
 
-#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:134
+#: qml/ChessamentActions.qml:96 qml/components/MenuBar.qml:151
 msgctxt "@title:menu"
 msgid "Tools"
 msgstr "Nástroje"
 
-#: qml/ChessamentActions.qml:95
+#: qml/ChessamentActions.qml:101
 msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
 msgstr "Kalkulátor odchylek hodnocení"
 
-#: qml/ChessamentActions.qml:101 qml/components/MenuBar.qml:161
+#: qml/ChessamentActions.qml:107 qml/components/MenuBar.qml:178
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Nápověda"
@@ -367,12 +406,12 @@ msgid "File"
 msgstr "Soubor"
 
 #: qml/components/MenuBar.qml:51 qml/components/MenuBar.qml:66
-#: qml/NewTournamentDialog.qml:51
+#: qml/NewEventDialog.qml:51
 msgctxt "@label:listbox"
 msgid "Chessament event (*.chessament)"
 msgstr "Událost Chessament (*.chessament)"
 
-#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:94
+#: qml/components/MenuBar.qml:79 qml/components/MenuBar.qml:129
 msgctxt "@label:listbox"
 msgid "TRF files (*.trf *.txt)"
 msgstr "Soubory TRF (*.trf *.txt)"
@@ -382,7 +421,7 @@ msgctxt "@title:menu"
 msgid "View"
 msgstr "Pohled"
 
-#: qml/components/MenuBar.qml:147
+#: qml/components/MenuBar.qml:164
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Nastavení"
@@ -417,45 +456,36 @@ msgctxt "@action:button Delete Player"
 msgid "Delete"
 msgstr "Smazat"
 
-#: qml/Main.qml:20
+#: qml/Main.qml:22
 msgctxt "@title:window"
 msgid "%1 — Chessament"
 msgstr "%1 — Chessament"
 
-#: qml/Main.qml:20
+#: qml/Main.qml:22
 msgctxt "@title:window"
 msgid "Chessament"
 msgstr "Chessament"
 
-#: qml/Main.qml:58 settings/AddRatingListDialog.qml:61
+#: qml/Main.qml:60 settings/AddRatingListDialog.qml:61
 msgctxt "@title"
 msgid "Error"
 msgstr "Chyba"
 
-#: qml/NewTournamentDialog.qml:17
+#: qml/NewEventDialog.qml:17
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Open Event…"
 msgctxt "@title"
-msgid "New tournament"
-msgstr "Nový turnaj"
+msgid "New Event"
+msgstr "Otevřít událost…"
 
-#: qml/NewTournamentDialog.qml:30
-msgctxt "@label:textbox tournament name"
-msgid "Name:"
-msgstr "Název:"
-
-#: qml/NewTournamentDialog.qml:34
-msgctxt "@label"
-msgid "Format"
-msgstr "Formát"
-
-#: qml/NewTournamentDialog.qml:35
-msgctxt "@label"
-msgid "Swiss system"
-msgstr "Švýcarský systém"
-
-#: qml/NewTournamentDialog.qml:40
-msgctxt "@label"
-msgid "Number of rounds"
-msgstr "Počet kol"
+#: qml/NewEventDialog.qml:30
+#, fuzzy
+#| msgctxt "@label:textbox"
+#| msgid "Tournament name"
+msgctxt "@label:textbox"
+msgid "Tournament Name:"
+msgstr "Název turnaje"
 
 #: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
@@ -813,6 +843,11 @@ msgctxt "@info"
 msgid "Chessament is a chess tournament manager"
 msgstr "Chessament je správce turnajů v šachu"
 
+#: qml/WelcomePage.qml:50
+msgctxt "@action:inmenu"
+msgid "New Tournament…"
+msgstr "Nový turnaj…"
+
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
@@ -1016,7 +1051,7 @@ msgctxt "@title:column Player Ranking"
 msgid "Rank"
 msgstr "Pořadí"
 
-#: tournament/event.cpp:225 tournament/event.cpp:234
+#: tournament/event.cpp:233 tournament/event.cpp:242
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The file is not a <application>Chessament</application> event."
@@ -1229,22 +1264,22 @@ msgstr[0] "Kolo %1"
 msgstr[1] "Kolo %1"
 msgstr[2] "Kolo %1"
 
-#: tournament/qml/SettingsDialog.qml:19
+#: tournament/qml/SettingsDialog.qml:20
 msgctxt "@action:button"
 msgid "Information"
 msgstr "Informace"
 
-#: tournament/qml/SettingsDialog.qml:30
+#: tournament/qml/SettingsDialog.qml:31
 msgctxt "@action:button"
 msgid "Format"
 msgstr "Formát"
 
-#: tournament/qml/SettingsDialog.qml:41
+#: tournament/qml/SettingsDialog.qml:42
 msgctxt "@action:button"
 msgid "Calendar"
 msgstr "Kalendář"
 
-#: tournament/qml/SettingsDialog.qml:52
+#: tournament/qml/SettingsDialog.qml:53
 msgctxt "@action:button"
 msgid "Listings"
 msgstr "Seznam"
@@ -1637,6 +1672,10 @@ msgstr "Neznámý výsledek \"%1\" při párování \"%2\"."
 #, kde-format
 msgid "Pairing “%1” has no opponent."
 msgstr "V páru \"%1\" není žádný soupeř."
+
+#~ msgctxt "@title"
+#~ msgid "New tournament"
+#~ msgstr "Nový turnaj"
 
 #~ msgctxt "@action:button Move tiebreak up"
 #~ msgid "Move Up"
