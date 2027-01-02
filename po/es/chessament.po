@@ -4,13 +4,13 @@
 # Automatically generated, 2025.
 #
 # SPDX-FileCopyrightText: 2025 Sofía Priego <spriego@darksylvania.net>
-# SPDX-FileCopyrightText: 2025-2026 Manuel Alcaraz Zambrano <manuel@alcarazzam.dev>
+# SPDX-FileCopyrightText: 2025-2027 Manuel Alcaraz Zambrano <manuel@alcarazzam.dev>
 msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 00:57+0000\n"
-"PO-Revision-Date: 2026-10-17 22:32+0100\n"
+"POT-Creation-Date: 2027-01-02 00:56+0000\n"
+"PO-Revision-Date: 2027-01-01 23:05+0100\n"
 "Last-Translator: Manuel Alcaraz Zambrano <manuel@alcarazzam.dev>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -74,8 +74,10 @@ msgid "Provisional Final Standings"
 msgstr "Clasificación final provisional"
 
 #: main.cpp:59
-#, kde-format
-msgid "© 2024–2026 Manuel Alcaraz Zambrano"
+#, fuzzy, kde-format
+#| msgid "© 2024–2026 Manuel Alcaraz Zambrano"
+msgctxt "@info"
+msgid "© 2024–2027 Manuel Alcaraz Zambrano"
 msgstr "© 2024–2026 Manuel Alcaraz Zambrano"
 
 #: main.cpp:61
@@ -295,12 +297,9 @@ msgid "Gender"
 msgstr "Género"
 
 #: qml/AddTournamentDialog.qml:15
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "Tournament"
 msgctxt "@title"
 msgid "Add Tournament"
-msgstr "Torneo"
+msgstr "Añadir torneo"
 
 #: qml/AddTournamentDialog.qml:22
 msgctxt "@label:textbox tournament name"
@@ -323,41 +322,26 @@ msgid "Number of rounds"
 msgstr "Número de rondas"
 
 #: qml/ChessamentActions.qml:18
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Chessament"
 msgctxt "@title"
 msgid "Chessament"
 msgstr "Chessament"
 
 #: qml/ChessamentActions.qml:24
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
 msgctxt "@action:inmenu"
 msgid "New Event…"
-msgstr "Nuevo torneo…"
+msgstr "Nuevo evento…"
 
 #: qml/ChessamentActions.qml:31
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
 msgctxt "@action:inmenu"
 msgid "Add Tournament…"
-msgstr "Nuevo torneo…"
+msgstr "Añadir torneo…"
 
 #: qml/ChessamentActions.qml:45
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Import tournament report…"
 msgctxt "@action:inmenu"
 msgid "Import Tournament Report…"
 msgstr "Importar informe de torneo…"
 
 #: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:120
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "Tournament"
 msgctxt "@title:menu"
 msgid "Tournament"
 msgstr "Torneo"
@@ -368,9 +352,6 @@ msgid "Add Player…"
 msgstr "Añadir jugador…"
 
 #: qml/ChessamentActions.qml:65
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Export tournament report…"
 msgctxt "@action:inmenu"
 msgid "Export Tournament Report…"
 msgstr "Exportar informe de torneo…"
@@ -386,16 +367,11 @@ msgid "Update ratings…"
 msgstr "Actualizar valoraciones…"
 
 #: qml/ChessamentActions.qml:84
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title:menu"
 msgid "Pairings"
 msgstr "Emparejamientos"
 
 #: qml/ChessamentActions.qml:89
-#, fuzzy
-#| msgctxt "@option:check"
-#| msgid "Hide finished games"
 msgctxt "@option:check"
 msgid "Hide Finished Games"
 msgstr "Ocultar partidas terminadas"
@@ -403,25 +379,19 @@ msgstr "Ocultar partidas terminadas"
 #: qml/ChessamentActions.qml:96 qml/components/MenuBar.qml:151
 msgctxt "@title:menu"
 msgid "Tools"
-msgstr ""
+msgstr "Herramientas"
 
 #: qml/ChessamentActions.qml:101
 msgctxt "@action:inmenu"
 msgid "Rating Variation Calculator"
-msgstr ""
+msgstr "Calculadora de variación de la valoración"
 
 #: qml/ChessamentActions.qml:107 qml/components/MenuBar.qml:178
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "Help"
 msgctxt "@title:menu"
 msgid "Help"
 msgstr "Ayuda"
 
 #: qml/components/MenuBar.qml:30
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "File"
 msgctxt "@title:menu"
 msgid "File"
 msgstr "Archivo"
@@ -438,17 +408,11 @@ msgid "TRF files (*.trf *.txt)"
 msgstr "Archivos TRF (*.trf *.txt)"
 
 #: qml/components/MenuBar.qml:111
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "View"
 msgctxt "@title:menu"
 msgid "View"
 msgstr "Ver"
 
 #: qml/components/MenuBar.qml:164
-#, fuzzy
-#| msgctxt "@action:menu"
-#| msgid "Settings"
 msgctxt "@title:menu"
 msgid "Settings"
 msgstr "Preferencias"
@@ -499,20 +463,14 @@ msgid "Error"
 msgstr "Error"
 
 #: qml/NewEventDialog.qml:17
-#, fuzzy
-#| msgctxt "@title"
-#| msgid "New tournament"
 msgctxt "@title"
 msgid "New Event"
-msgstr "Nuevo torneo"
+msgstr "Nuevo evento"
 
 #: qml/NewEventDialog.qml:30
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Tournament name"
 msgctxt "@label:textbox"
 msgid "Tournament Name:"
-msgstr "Nombre del torneo"
+msgstr "Nombre del torneo:"
 
 #: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"
@@ -620,6 +578,8 @@ msgid ""
 "Retire players that have forfeited the previous round before pairing this "
 "round"
 msgstr ""
+"Retirar jugadores que no se han presentado a la ronda anterior antes de "
+"emparejar esta ronda"
 
 #: qml/player/PlayerDetails.qml:17
 msgctxt "@title:window"
@@ -724,55 +684,52 @@ msgstr "%1 (%2)"
 #: qml/RatingCalculator.qml:15
 msgctxt "@title:window"
 msgid "Rating Variation Calculator"
-msgstr ""
+msgstr "Calculadora de variación de la valoración"
 
 #: qml/RatingCalculator.qml:22
 msgctxt "@item Game result"
 msgid "Win"
-msgstr ""
+msgstr "Victoria"
 
 #: qml/RatingCalculator.qml:26
 msgctxt "@item Game result"
 msgid "Draw"
-msgstr ""
+msgstr "Tablas"
 
 #: qml/RatingCalculator.qml:30
 msgctxt "@item Game result"
 msgid "Lost"
-msgstr ""
+msgstr "Derrota"
 
 #: qml/RatingCalculator.qml:57
 msgctxt "@label:spinbox"
 msgid "Player’s rating:"
-msgstr ""
+msgstr "Valoración del jugador:"
 
 #: qml/RatingCalculator.qml:66
 msgctxt "@label:spinbox"
 msgid "Opponent’s rating:"
-msgstr ""
+msgstr "Valoración del oponente:"
 
 #: qml/RatingCalculator.qml:75
 msgctxt "@label:spinbox"
 msgid "K factor:"
-msgstr ""
+msgstr "Factor K:"
 
 #: qml/RatingCalculator.qml:99
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "National rating"
 msgctxt "@label"
 msgid "Rating variation:"
-msgstr "Valoración nacional"
+msgstr "Variación de la valoración:"
 
 #: qml/RatingCalculator.qml:111
 msgctxt "@label"
 msgid "Expected score:"
-msgstr ""
+msgstr "Puntuación esperada:"
 
 #: qml/RatingCalculator.qml:116
 msgctxt "@label"
 msgid "Rating difference:"
-msgstr ""
+msgstr "Diferencia de valoración:"
 
 #: qml/ResultsFooter.qml:103
 msgctxt "@action:intoolbar Other game results"
@@ -861,9 +818,6 @@ msgid "Chessament is a chess tournament manager"
 msgstr "Chessament es un gestor de torneos de ajedrez"
 
 #: qml/WelcomePage.qml:50
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New tournament…"
 msgctxt "@action:inmenu"
 msgid "New Tournament…"
 msgstr "Nuevo torneo…"
@@ -871,7 +825,7 @@ msgstr "Nuevo torneo…"
 #: qml/WelcomePage.qml:55
 msgctxt "@action:inmenu"
 msgid "Open Event…"
-msgstr ""
+msgstr "Abrir evento…"
 
 #: searchplayersmodel.cpp:41
 #, kde-format
@@ -896,12 +850,9 @@ msgid "Accounts"
 msgstr "Cuentas"
 
 #: settings/AccountsPage.qml:29
-#, fuzzy
-#| msgctxt "@info:status"
-#| msgid "No arbiters yet."
 msgctxt "@info:status"
 msgid "No accounts yet."
-msgstr "Todavía no hay árbitros"
+msgstr "Todavía no hay cuentas."
 
 #: settings/AccountsPage.qml:51
 msgctxt "@action:button"
@@ -969,20 +920,14 @@ msgid "Select file"
 msgstr "Escoger archivo"
 
 #: settings/AddRatingListDialog.qml:112
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "File format not supported."
 msgctxt "@info"
 msgid "File not supported."
-msgstr "Formato del archivo no admitido."
+msgstr "Archivo no admitido."
 
 #: settings/AddRatingListDialog.qml:117
-#, fuzzy
-#| msgctxt "@label"
-#| msgid "Format"
 msgctxt "@label:listbox"
 msgid "File format"
-msgstr "Formato"
+msgstr "Formato del archivo"
 
 #: settings/AddRatingListDialog.qml:160
 msgctxt "@action:button"
@@ -1103,9 +1048,7 @@ msgstr "Gales"
 
 #: tournament/listing.cpp:22 tournament/listing.cpp:60
 #: tournament/listing.cpp:72
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Starting Rank"
+#, kde-format
 msgctxt "@title:column Player's Starting Rank"
 msgid "Starting Rank"
 msgstr "Ranking inicial"
@@ -1114,7 +1057,7 @@ msgstr "Ranking inicial"
 #, kde-format
 msgctxt "@info %2 is a date and time"
 msgid "%1 · Last updated: %2"
-msgstr ""
+msgstr "%1 · Última actualización: %2"
 
 #: tournament/models/timecontrolmodel.cpp:38
 #, kde-format
@@ -1259,12 +1202,9 @@ msgstr "Eliminar árbitro"
 #: tournament/qml/CustomizeListingPage.qml:24
 msgctxt "@title"
 msgid "Customize Listing"
-msgstr ""
+msgstr "Personalizar listado"
 
 #: tournament/qml/CustomizeListingPage.qml:30
-#, fuzzy
-#| msgctxt "@title:column Player Name"
-#| msgid "Name"
 msgctxt "@label Listing's Name"
 msgid "Name"
 msgstr "Nombre"
@@ -1272,17 +1212,17 @@ msgstr "Nombre"
 #: tournament/qml/CustomizeListingPage.qml:37
 msgctxt "@title Listing's Columns"
 msgid "Columns"
-msgstr ""
+msgstr "Columnas"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Hide Column"
-msgstr ""
+msgstr "Ocultar columna"
 
 #: tournament/qml/CustomizeListingPage.qml:56
 msgctxt "@action:button"
 msgid "Show Column"
-msgstr ""
+msgstr "Mostrar columna"
 
 #: tournament/qml/SettingsCalendarPage.qml:17
 msgctxt "@title"
@@ -1312,12 +1252,9 @@ msgid "Calendar"
 msgstr "Calendario"
 
 #: tournament/qml/SettingsDialog.qml:53
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Settings"
 msgctxt "@action:button"
 msgid "Listings"
-msgstr "Preferencias"
+msgstr "Listados"
 
 #: tournament/qml/SettingsFormatPage.qml:20
 msgctxt "@title"
@@ -1407,11 +1344,9 @@ msgstr "Todavía no hay árbitros"
 
 #: tournament/qml/SettingsListingsPage.qml:20
 #: tournament/qml/SettingsListingsPage.qml:23
-#, fuzzy
-#| msgid "Pairings"
 msgctxt "@title Tournament Listings"
 msgid "Listings"
-msgstr "Emparejamientos"
+msgstr "Listados"
 
 #: tournament/qml/TiebreakDelegate.qml:67
 #: tournament/qml/TiebreakDelegate.qml:72
@@ -1458,19 +1393,19 @@ msgstr "Eliminar"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "International Chess Federation"
-msgstr ""
+msgstr "Federación Internacional de Ajedrez"
 
 #: tournament/ratinglists/ratinglist.cpp:100
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Andalusian Chess Federation"
-msgstr ""
+msgstr "Federación Andaluza de Ajedrez"
 
 #: tournament/ratinglists/ratinglist.cpp:102
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Catalan Chess Federation"
-msgstr ""
+msgstr "Federación Catalana de Ajedrez"
 
 #: tournament/ratinglists/ratinglistsmanager.cpp:198
 #: tournament/ratinglists/ratinglistsmanager.cpp:229
@@ -1550,25 +1485,25 @@ msgstr[1] "Se guardaron %1 jugadores."
 #, kde-format
 msgctxt "@info:status"
 msgid "Offline"
-msgstr ""
+msgstr "Desconectado"
 
 #: tournament/sync/syncengine.h:28
 #, kde-format
 msgctxt "@info:status"
 msgid "Connecting"
-msgstr ""
+msgstr "Conectando"
 
 #: tournament/sync/syncengine.h:30
 #, kde-format
 msgctxt "@info:status"
 msgid "Online"
-msgstr ""
+msgstr "Conectado"
 
 #: tournament/sync/syncengine.h:32
 #, kde-format
 msgctxt "@info:status"
 msgid "Warning"
-msgstr ""
+msgstr "Atención"
 
 #: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:544
 #, kde-format
@@ -1577,12 +1512,10 @@ msgid "Average Buchholz of Opponents"
 msgstr "Buchholz medio de los oponentes"
 
 #: tournament/tiebreaks/aro.h:22 tournament/tournament.cpp:560
-#, fuzzy, kde-format
-#| msgctxt "Tiebreak"
-#| msgid "Average Buchholz of Opponents"
+#, kde-format
 msgctxt "Tiebreak"
 msgid "Average Rating of Opponents"
-msgstr "Buchholz medio de los oponentes"
+msgstr "Valoración media de los oponentes"
 
 #: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:520
 #, kde-format

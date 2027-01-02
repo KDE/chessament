@@ -1,13 +1,13 @@
 # Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the chessament package.
 #
-# SPDX-FileCopyrightText: 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
+# SPDX-FileCopyrightText: 2025, 2026, 2027 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 00:57+0000\n"
-"PO-Revision-Date: 2026-12-29 13:53+0200\n"
+"POT-Creation-Date: 2027-01-02 00:56+0000\n"
+"PO-Revision-Date: 2027-01-01 08:41+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -78,8 +78,10 @@ msgid "Provisional Final Standings"
 msgstr "Попередні остаточні результати"
 
 #: main.cpp:59
-#, kde-format
-msgid "© 2024–2026 Manuel Alcaraz Zambrano"
+#, fuzzy, kde-format
+#| msgid "© 2024–2026 Manuel Alcaraz Zambrano"
+msgctxt "@info"
+msgid "© 2024–2027 Manuel Alcaraz Zambrano"
 msgstr "© Manuel Alcaraz Zambrano, 2024–2026"
 
 #: main.cpp:61
@@ -299,12 +301,9 @@ msgid "Gender"
 msgstr "Стать"
 
 #: qml/AddTournamentDialog.qml:15
-#, fuzzy
-#| msgctxt "@title:menu"
-#| msgid "Tournament"
 msgctxt "@title"
 msgid "Add Tournament"
-msgstr "Турнір"
+msgstr "Додавання турніру"
 
 #: qml/AddTournamentDialog.qml:22
 msgctxt "@label:textbox tournament name"
@@ -332,20 +331,14 @@ msgid "Chessament"
 msgstr "Chessament"
 
 #: qml/ChessamentActions.qml:24
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Open Event…"
 msgctxt "@action:inmenu"
 msgid "New Event…"
-msgstr "Відкрити запис події…"
+msgstr "Створити запис події…"
 
 #: qml/ChessamentActions.qml:31
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "New Tournament…"
 msgctxt "@action:inmenu"
 msgid "Add Tournament…"
-msgstr "Новий турнір…"
+msgstr "Додати турнір…"
 
 #: qml/ChessamentActions.qml:45
 msgctxt "@action:inmenu"
@@ -474,20 +467,14 @@ msgid "Error"
 msgstr "Помилка"
 
 #: qml/NewEventDialog.qml:17
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Open Event…"
 msgctxt "@title"
 msgid "New Event"
-msgstr "Відкрити запис події…"
+msgstr "Нова подія"
 
 #: qml/NewEventDialog.qml:30
-#, fuzzy
-#| msgctxt "@label:textbox"
-#| msgid "Tournament name"
 msgctxt "@label:textbox"
 msgid "Tournament Name:"
-msgstr "Назва турніру"
+msgstr "Назва турніру:"
 
 #: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:55
 msgctxt "@label:listbox"

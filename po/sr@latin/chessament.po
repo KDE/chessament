@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: chessament\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2027-01-01 00:57+0000\n"
+"POT-Creation-Date: 2027-01-02 00:56+0000\n"
 "PO-Revision-Date: 2026-12-24 10:00+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -77,8 +77,10 @@ msgid "Provisional Final Standings"
 msgstr "Privremeni konačni plasman"
 
 #: main.cpp:59
-#, kde-format
-msgid "© 2024–2026 Manuel Alcaraz Zambrano"
+#, fuzzy, kde-format
+#| msgid "© 2024–2026 Manuel Alcaraz Zambrano"
+msgctxt "@info"
+msgid "© 2024–2027 Manuel Alcaraz Zambrano"
 msgstr "© 2024–2026 Manuel Alcaraz Zambrano"
 
 #: main.cpp:61
